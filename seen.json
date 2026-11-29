@@ -199,16 +199,6 @@
   "type": "Article",
   "score": 0.13
  },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)00927-X?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)00927-X?rss=yes",
-  "title": "Endogenous opioid dynamics in the dorsal striatum sculpt neural activity to promote goal-directed action",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)00927-X?rss=yes",
-  "abstract": "Cell-type-specific, time-locked release of the opioid neuropeptide dynorphin in the dorsomedial striatum is both necessary and sufficient for goal-directed behavior. Inputs from the basolateral amygdala trigger dynorphin release that engages retrograde Gi-coupled presynaptic inhibition via the kappa opioid receptor, revealing a rapid neuropeptide mechanism for shaping behavior.",
-  "source": "Cell",
-  "date": "2026-08-31T00:00:00+00:00",
-  "type": "Article",
-  "score": 0.01
- },
  "https://aacrjournals.org/cancerdiscovery/article/16/10/2060/788544/Asynchronous-Evolution-of-Epithelium-and-Stroma": {
   "guid": "https://aacrjournals.org/cancerdiscovery/article/16/10/2060/788544/Asynchronous-Evolution-of-Epithelium-and-Stroma",
   "title": "Asynchronous Evolution of Epithelium and Stroma Differentiates Precursor Lesions from Pancreatic Cancer",
@@ -21418,5 +21408,35 @@
   "date": "2026-11-28T00:00:00+00:00",
   "type": "",
   "score": 1.95
+ },
+ "https://www.nature.com/articles/s41598-026-79321-4": {
+  "guid": "https://www.nature.com/articles/s41598-026-79321-4",
+  "title": "Counting the computational cost of accuracy: seven brain tumour segmentation architectures compared under a shared training pipeline",
+  "link": "https://www.nature.com/articles/s41598-026-79321-4",
+  "abstract": "Glioma segmentation in MRI supports diagnosis and treatment planning, yet competing architectures are often compared on accuracy, with computational cost inferred from parameter count. We compared seven architectures on BraTS 2020 under a shared training and evaluation protocol, holding out 37 of 369 patients for testing. The DeepEnsembled UNet achieved the highest Dice, both overall ($$0.8671$$) and in every tumour region, and the lowest overall HD95 ($$4.4044$$ mm), differing significantly from all six other architectures (Wilcoxon signed-rank tests; all adjusted $$P&lt;0.02$$). Volumetric processing conferred no consistent advantage: the two-dimensional Hybrid UNet and conventional UNet had the second- and third-highest overall Dice. Efficiency metrics favoured different architectures: DeepLabV3+ had the shortest total training time (4,057 s), the conventional UNet the highest Dice per million parameters and lowest peak training memory, and the 3DUNet the lowest inference latency (36.57 ms per patient). The DeepEnsembled UNet, which combines five members under 16 test-time augmentations each, needed about 23 s per patient. Under this configuration, parameter count ranked the architectures differently from both training time and inference latency. Accuracy and computational cost should therefore be reported together, with runtime measured rather than inferred from model size.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-11-29T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.65
+ },
+ "https://www.nature.com/articles/s41598-026-82925-5": {
+  "guid": "https://www.nature.com/articles/s41598-026-82925-5",
+  "title": "Lactobacillus rhamnosus\u2013UC-MSC co-culture alters the biological activity of cell-free supernatants in A549 lung adenocarcinoma cells",
+  "link": "https://www.nature.com/articles/s41598-026-82925-5",
+  "abstract": "Mesenchymal stromal/stem cells (MSCs) and probiotic-derived factors have attracted interest as potential modulators of tumor cell behavior. However, the effects of cell-free preparations obtained following probiotic\u2013MSC co-culture remain insufficiently characterized. This study investigated the responses of A549 lung adenocarcinoma cells to Lactobacillus rhamnosus-derived supernatant, umbilical cord-derived MSC-conditioned medium, and cell-free supernatant obtained following their co-culture under lipopolysaccharide (LPS)-challenged conditions. L. rhamnosus-derived cell-free supernatant (L.R-SN), umbilical cord MSC-conditioned medium (UC-MSC-CM), and cell-free supernatant obtained following L. rhamnosus/UC-MSC co-culture (CoSN) were evaluated. A549 cells were pre-exposed to each preparation at 10% (v/v) for 24 h and subsequently challenged with LPS (100 ng/mL) for an additional 24 h. Cellular morphology was assessed by light microscopy, metabolic activity was measured using the MTT assay, and the expression of the apoptosis-associated genes BAX and BCL2 was evaluated by quantitative real-time PCR. Compared with the LPS control group, L.R-SN significantly reduced A549 cellular metabolic activity and significantly increased BAX mRNA expression, whereas the observed decrease in BCL2 expression was not statistically significant. Morphological alterations, including increased cellular rounding and reduced spreading, were also observed in this group. UC-MSC-CM did not significantly alter cellular metabolic activity or the expression of either gene. In contrast, CoSN significantly increased cellular metabolic activity and BCL2 mRNA expression, whereas the decrease in BAX expression was not statistically significant. The BAX/BCL2 expression ratio was significantly increased in the L.R-SN group and significantly decreased in the CoSN group compared with the LPS control group. The three cell-free preparations were associated with distinct cellular and gene-expression response profiles in LPS-challenged A549 cells. In particular, the co-culture-derived preparation differed from the bacterial supernatant and UC-MSC-conditioned medium in its effects on cellular metabolic activity and apoptosis-associated gene expression. Further studies are required to identify the factors responsible for these responses and to determine their functional significance.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-11-29T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.95
+ },
+ "https://www.nature.com/articles/s41598-026-83072-7": {
+  "guid": "https://www.nature.com/articles/s41598-026-83072-7",
+  "title": "Long-term survival differences of stage I\u2013III hormone receptor-positive breast cancer after surgery in men versus women: a registry-based cohort study",
+  "link": "https://www.nature.com/articles/s41598-026-83072-7",
+  "abstract": "Hormone receptor-positive (HR+) breast cancer accounts for more than 90% of male cases, and its breast cancer-specific mortality (BCSM) risk can persist beyond 20 years post-diagnosis. However, the long-term survival differences between male and female patients and the clinical and demographic factors associated with these disparities have not been fully characterized. Using the Surveillance, Epidemiology, and End Results database (1990 to 2011), we identified 150,740 patients (1075 men and 149,665 women) with stage I to III HR+ breast cancer who underwent surgery. Single-covariate-adjusted and sequentially adjusted Fine\u2013Gray competing-risk and Cox regression models were fitted to estimate male\u2013female hazard ratios and describe percentage changes in these estimates across models. Male patients were older at diagnosis (mean age, 65.4 vs. 60.2 years), more frequently presented with stage II\u2013III disease and grade III\u2013IV tumors, and had a lower rate of breast-conserving surgery and radiotherapy than female patients. A higher 20-year cumulative incidence of breast cancer-specific death was found in men than in women (23.60% vs. 15.32%; P\u2009&lt;\u20090.001). The 20-year all-cause death rate was 72.60% in men versus 49.15% in women. Among the single-covariate-adjusted models, the model including surgery type showed the largest percentage change in the sex-associated hazard ratio estimates for both BCSM and all-cause mortality. After full adjustment, male patients remained at higher risk for BCSM (sHR 1.23; 95% CI, 1.07\u20131.40) and all-cause mortality (HR 1.47; 95% CI, 1.37\u20131.58). Men with stage I\u2013III HR+ breast cancer had a higher cumulative incidence of BCSM and all-cause mortality than women. The type of surgery was associated with the greatest relative change of the sex-associated hazard ratios for BCSM and all-cause mortality. The male\u2013female hazard ratio estimates remained elevated in the fully adjusted models.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-11-29T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.59
  }
 }
