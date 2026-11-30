@@ -21448,5 +21448,45 @@
   "date": "2026-11-29T00:00:00+00:00",
   "type": "Article",
   "score": 1.98
+ },
+ "https://www.nature.com/articles/s41420-026-03482-4": {
+  "guid": "https://www.nature.com/articles/s41420-026-03482-4",
+  "title": "H19 promotes glucose deprivation-induced necrosis and immune escape of gastric cancer cells through p-AMPK/HMGB1 axis",
+  "link": "https://www.nature.com/articles/s41420-026-03482-4",
+  "abstract": "Gastric cancer (GC) microenvironment suffers extremely low levels of glucose at advanced stages. Glucose deprivation (GD) reshapes cell fate, ultimately altering the intricate interplay between metabolism, immune evasion, and tumor progression. Here, we found that GD promotes tumor progression via GD-induced necrosis and immune escape. Mechanistically, GD drives GC cells toward necrosis, a process accompanied by a marked upregulation of lncRNA H19 (H19) under necrotic conditions. Low levels of H19 or H19 knockdown help to escape from GD-induced necrosis, demonstrating that GD-induced necrosis is mediated by H19. The necrotic molecular HMGB1 is a target of H19 and positively regulated by H19 in a p-AMPK-dependent manner. GD-mediated necrosis further mediates M2 polarization of tumor-associated macrophages (TAMs), leading to immune escape. Our study proved that H19 exerted regulatory effects on metabolic stress-induced necrosis and immune evasion in GC and promoted tumor progression. Targeting H19 and glucose metabolism provided candidate therapeutic targets.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-11-30T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.0
+ },
+ "https://www.nature.com/articles/s41598-026-83201-2": {
+  "guid": "https://www.nature.com/articles/s41598-026-83201-2",
+  "title": "Mitophagy activation synergizes sorafenib-induced ferroptosis in non-small cell lung cancer cells",
+  "link": "https://www.nature.com/articles/s41598-026-83201-2",
+  "abstract": "Sorafenib is an approved therapy for advanced hepatocellular carcinoma and renal cell carcinoma, but it remains an investigational agent for non-small cell lung cancer (NSCLC), with no regulatory approval for this indication. Ferroptosis, an iron-dependent regulated cell death, can reverse drug resistance. Mitophagy, a key process for clearing damaged mitochondria, plays an important role in ferroptosis; however, its function in sorafenib resistance remains unclear. This study investigates the role of mitophagy in sorafenib-induced ferroptosis in lung cancer. Cell viability and apoptosis were assessed by CCK-8 assay, crystal violet staining, and flow cytometry. Lipid peroxidation, ferrous iron, and ROS levels were measured using C11-BODIPY, FerroOrange, and DCFH-DA probes. Gene and protein expression were examined by qPCR and Western blot. TCGA data were used for prognostic analysis of PINK1 and Parkin. PINK1-overexpressing stable cell lines were constructed, and a nude mouse xenograft model was established for in vivo validation. Sorafenib failed to induce ferroptosis in NSCLC cells but inhibited mitophagy through downregulation of PINK1 and Parkin. Restoring mitophagy with FCCP or PINK1 overexpression enhanced sorafenib-induced ferroptosis and SLC7A11/GPX4 degradation, effects that were reversed by Fer-1 and CQ. TCGA data showed low PINK1/Parkin expression in lung cancer, with high expression linked to better prognosis. In vivo, PINK1 overexpression combined with sorafenib significantly inhibited tumor growth. In conclusion, sorafenib resistance in NSCLC is driven by ferroptosis tolerance due to impaired mitophagy, and restoring mitophagy offers a novel therapeutic strategy for NSCLC.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-11-30T00:00:00+00:00",
+  "type": "Article",
+  "score": 2.04
+ },
+ "https://www.nature.com/articles/s41392-026-03105-5": {
+  "guid": "https://www.nature.com/articles/s41392-026-03105-5",
+  "title": "Circular RNAs: from functional mechanisms to diagnostic and therapeutic targets",
+  "link": "https://www.nature.com/articles/s41392-026-03105-5",
+  "abstract": "Circular RNAs (circRNAs) are covalently closed transcripts whose resistance to exonucleolytic decay underpins their sustained regulatory functions. Their abundance and localization are governed by back-splicing, nuclear export, and selective decay. Within the nucleus, circRNAs regulate chromatin structure, transcription, and pre-mRNA splicing; in the cytoplasm, selected circRNAs modulate RNA stability and translation through RNA-RNA and RNA-protein interactions. A subset also undergoes cap-independent translation via internal ribosome entry sites, N6-methyladenosine, exon-junction complexes, A-to-I editing, or rolling-circle mechanisms, although their physiological relevance requires stringent validation. These activities converge on post-translational modifications and signaling networks by altering molecular stoichiometry, complex assembly, phosphorylation dynamics, protein stability, and feedback architecture. Their effects are therefore context dependent rather than uniformly oncogenic or protective. By integrating these principles across major disease areas, correlative profiling can be distinguished from experimentally validated mechanisms and preclinical concepts. CircRNAs hold huge promise as liquid-biopsy biomarkers, regulatory agents, vaccines, protein-replacement platforms, and gene-editing guides, with early trials confirming their feasibility. Nevertheless, translation remains constrained by challenges in biomarker validation, tissue-specific delivery, manufacturing consistency, dosing precision, off-target effects, and immunogenicity driven by intrinsic RNA features and in vitro transcription contaminants. This review synthesizes the homeostatic, mechanistic, alongside the signaling logic of circRNAs. Furthermore, it critically evaluates current evidentiary strength as well as clinical readiness. Ultimately, this work establishes key priorities for precision circRNA medicine: standardization, improved purification, advanced delivery methods, AI-guided design, and spatiotemporal tracking.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-11-30T00:00:00+00:00",
+  "type": "Review Article",
+  "score": 1.03
+ },
+ "https://www.nature.com/articles/s41598-026-75818-0": {
+  "guid": "https://www.nature.com/articles/s41598-026-75818-0",
+  "title": "Harnessing solid lipid nanoparticles to amplify the antioxidant and In vitro cytotoxic activity of green coffee bean extract",
+  "link": "https://www.nature.com/articles/s41598-026-75818-0",
+  "abstract": "Green coffee bean extract (GCBE), rich in chlorogenic acid (CGA), exhibits potent antioxidant and emerging repurposed anticancer properties. However, its therapeutic application is limited by its low oral bioavailability, which may restrict its biological effectiveness. This study aimed to develop GCBE-loaded solid lipid nanoparticles (GCBE-SLN) to enhance their delivery and biological performance. A Plackett\u2013Burman design was employed to screen formulation and process variables affecting particle size, polydispersity index (PDI), zeta potential, entrapment efficiency, and drug release. The seven investigated variables included surfactant (SAA) type and concentration, solid lipid type and concentration, co-surfactant (Co-SAA) amount, drug amount, and sonication time. Selected formulations were evaluated for antioxidant activity using the FRAP assay and for cytotoxic activity against melanoma (M10), breast adenocarcinoma (MCF7), epidermoid carcinoma (A431), and hepatocellular carcinoma (HepG2) cell lines. GCBE-SLN were successfully prepared using hot homogenization followed by ultrasonication. Lipid concentration and Co-SAA amount significantly influenced particle size, while lipid type affected entrapment efficiency and release behavior. Encapsulation significantly enhanced antioxidant capacity and markedly improved cytotoxic activity compared to free GCBE, with the geleol-based formulation demonstrating superior efficacy. These findings suggest that SLNs can enhance the biological effectiveness of GCBE and support further investigation of this nano-enabled therapeutic approach.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-11-30T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.99
  }
 }
