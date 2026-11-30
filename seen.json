@@ -29,46 +29,6 @@
   "type": "Preview",
   "score": 1.16
  },
- "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00303-X?rss=yes": {
-  "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00303-X?rss=yes",
-  "title": "TIME in motion: How response takes shape",
-  "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00303-X?rss=yes",
-  "abstract": "Biomarkers for immune checkpoint inhibitors have largely treated the tumor immune microenvironment as a fixed property. In this issue of Cancer Cell, Lin et al. assemble a longitudinal pan-cancer single-cell atlas and show that the direction of immune-state remodeling during therapy is more informative than baseline composition.",
-  "source": "Cancer Cell",
-  "date": "2026-09-01T00:00:00+00:00",
-  "type": "Preview",
-  "score": 1.27
- },
- "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00351-X?rss=yes": {
-  "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00351-X?rss=yes",
-  "title": "Tumor evolution shapes metastatic competence in colorectal cancer",
-  "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00351-X?rss=yes",
-  "abstract": "In this issue of Cancer Cell, Manca et al. investigate the genomic evolution and metastatic tropism of over 7,000 colorectal cancers. Integrating primary tumor location, genomic alterations, and clinical variables, they reveal how distinct patterns of tumor evolution shape metastatic competence and impact organ tropism, offering a framework to refine surveillance.",
-  "source": "Cancer Cell",
-  "date": "2026-09-01T00:00:00+00:00",
-  "type": "Preview",
-  "score": 0.82
- },
- "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00360-0?rss=yes": {
-  "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00360-0?rss=yes",
-  "title": "Integrated clinicogenomic analysis reveals the evolution and metastatic tropisms of advanced colorectal cancer",
-  "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00360-0?rss=yes",
-  "abstract": "Manca et al. analyze >7,000 colorectal cancers, integrating next-generation sequencing and clinical data. They define tumor genomics, clonality and dosage of mutations, and metastatic tropisms and their effects on patient outcomes. Incorporating metastatic sites, primary tumor location, and genomics, they develop an organ-specific risk model for metastasis.",
-  "source": "Cancer Cell",
-  "date": "2026-09-01T00:00:00+00:00",
-  "type": "Article",
-  "score": 0.87
- },
- "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00384-3?rss=yes": {
-  "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00384-3?rss=yes",
-  "title": "Tumor immune microenvironment remodeling predicts response to checkpoint inhibitor therapy",
-  "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00384-3?rss=yes",
-  "abstract": "Lin et al. assemble a longitudinal pan-cancer single-cell atlas that tracks how the tumor immune microenvironment remodels during checkpoint inhibitor therapy. They show that the direction of remodeling, rather than the pre-treatment state, predicts response and translate these dynamics into a baseline gene signature that forecasts outcome across cancer types.",
-  "source": "Cancer Cell",
-  "date": "2026-09-01T00:00:00+00:00",
-  "type": "Article",
-  "score": 1.36
- },
  "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00382-X?rss=yes": {
   "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00382-X?rss=yes",
   "title": "Spatial analysis reveals the evolving organization of IDH-mutant glioma",
@@ -178,26 +138,6 @@
   "date": "2026-09-22T00:00:00+00:00",
   "type": "Short article",
   "score": 0.02
- },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)00932-3?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)00932-3?rss=yes",
-  "title": "Live-cell transcriptomics with engineered virus-like particles",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)00932-3?rss=yes",
-  "abstract": "Najia, Le, Borrajo et al. establish \u201ccellular self-reporting,\u201d a technology to export molecular analytes from cells in virus-like particles. The authors demonstrate how mRNA export enables longitudinal transcriptome-wide profiling of living cells by sampling cell media. This platform transcends the destructive nature of conventional transcriptomic analysis methods and reveals gene expression dynamics in complex biological systems in situ.",
-  "source": "Cell",
-  "date": "2026-09-01T00:00:00+00:00",
-  "type": "Article",
-  "score": 0.77
- },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)00933-5?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)00933-5?rss=yes",
-  "title": "Cross-species single-cell atlas of the striatum defines cell-type and subregion disease vulnerabilities",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)00933-5?rss=yes",
-  "abstract": "Single-nucleus RNA sequencing and spatial validation across human and mouse striatum define principles of neuronal specialization across cell types, subregions, and species. These findings lay the foundation for understanding cell- and subregion-resolved contributions to brain function and disease, including addiction risk, antipsychotic responses, Huntington\u2019s disease vulnerabilities, and pharmacologically relevant species differences.",
-  "source": "Cell",
-  "date": "2026-09-01T00:00:00+00:00",
-  "type": "Article",
-  "score": 0.13
  },
  "https://aacrjournals.org/cancerdiscovery/article/16/10/2060/788544/Asynchronous-Evolution-of-Epithelium-and-Stroma": {
   "guid": "https://aacrjournals.org/cancerdiscovery/article/16/10/2060/788544/Asynchronous-Evolution-of-Epithelium-and-Stroma",
@@ -4408,16 +4348,6 @@
   "date": "2026-10-15T00:00:00+00:00",
   "type": "Article",
   "score": 0.99
- },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)00936-0?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)00936-0?rss=yes",
-  "title": "Ratiometric transcriptional activation by protein degradation",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)00936-0?rss=yes",
-  "abstract": "By tethering a protein of interest to anti-CRISPR, protein degradation is transformed into amplified and programmable transcriptional outputs via Cas-based transcription factors, with sensitivity to protein loss tuned by the anti-CRISPR-Cas ratio. These synthetic circuits can be multiplexed to enable high-throughput discovery of protein-degrading and -destabilizing molecules.",
-  "source": "Cell",
-  "date": "2026-09-01T00:00:00+00:00",
-  "type": "Article",
-  "score": 1.7
  },
  "https://www.cell.com/cell/fulltext/S0092-8674(26)01022-6?rss=yes": {
   "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01022-6?rss=yes",
@@ -9688,16 +9618,6 @@
   "date": "2026-09-02T00:00:00+00:00",
   "type": "Resource",
   "score": 0.69
- },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)00934-7?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)00934-7?rss=yes",
-  "title": "De novo pan-rhodamine binders for fluorescence microscopy from mammalian cells to extremophiles",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)00934-7?rss=yes",
-  "abstract": "We developed an AI-based and principled computational strategy for de novo design of Rhobins, compact pan-rhodamine binders with high brightness, reversible binding, and extreme stability. It enables superior live-/fixed-cell, super-resolution, and single-molecule imaging with properties surpassing existing tags. It also supports extremophile imaging at 75\u00b0C, inaccessible with current tools.",
-  "source": "Cell",
-  "date": "2026-09-01T00:00:00+00:00",
-  "type": "Resource",
-  "score": 0.2
  },
  "https://www.cell.com/cell/fulltext/S0092-8674(26)01217-1?rss=yes": {
   "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01217-1?rss=yes",
@@ -20148,16 +20068,6 @@
   "date": "2026-09-11T00:00:00+00:00",
   "type": "Article",
   "score": 1.29
- },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)00938-4?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)00938-4?rss=yes",
-  "title": "Oxygen-responsive bacterial glycosphingolipid links symbiont fitness and immune development in neonatal host",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)00938-4?rss=yes",
-  "abstract": "How do maternal gut bacteria seed the rapidly developing neonatal gut? Heo et al. show that Bacteroides fragilis produces a distinct membrane lipid that enables this strict anaerobe to tolerate a microaerobic environment. This finding highlights divergent evolutionary strategies among related species, most of which rely on lipids conferring broader fitness.",
-  "source": "Cell",
-  "date": "2026-09-01T00:00:00+00:00",
-  "type": "Article",
-  "score": 0.22
  },
  "https://www.cell.com/cell/fulltext/S0092-8674(26)01004-4?rss=yes": {
   "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01004-4?rss=yes",
