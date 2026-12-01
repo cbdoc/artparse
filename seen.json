@@ -9609,16 +9609,6 @@
   "type": "Resource",
   "score": 0.25
  },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)00937-2?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)00937-2?rss=yes",
-  "title": "Tabula Sapiens 2.0: A comprehensive transcriptomic atlas of human cell types",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)00937-2?rss=yes",
-  "abstract": "An expanded atlas of human cells maps the expression of nearly all human transcription factors across 701 cell-type/tissue combinations and uncovers the heterogeneous nature of senescence across tissues and cell types.",
-  "source": "Cell",
-  "date": "2026-09-02T00:00:00+00:00",
-  "type": "Resource",
-  "score": 0.69
- },
  "https://www.cell.com/cell/fulltext/S0092-8674(26)01217-1?rss=yes": {
   "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01217-1?rss=yes",
   "title": "Root microbiota regulates tiller number in rice",
@@ -21928,5 +21918,115 @@
   "date": "2026-11-30T00:00:00+00:00",
   "type": "",
   "score": 1.08
+ },
+ "https://www.nature.com/articles/s41568-026-01008-9": {
+  "guid": "https://www.nature.com/articles/s41568-026-01008-9",
+  "title": "METTL1 meets its match",
+  "link": "https://www.nature.com/articles/s41568-026-01008-9",
+  "abstract": "Nature Reviews Cancer, Published online: 01 December 2026; doi:10.1038/s41568-026-01008-9 In a recent study, Tzelepis, Rausch and colleagues report on the selective first-in-class METTL1 inhibitor that suppresses translation-dependent oncogenic programmes and shows broad antitumour activity across solid and haematological cancer models.",
+  "source": "Nature Reviews Cancer",
+  "date": "2026-12-01T00:00:00+00:00",
+  "type": "",
+  "score": 1.84
+ },
+ "https://www.nature.com/articles/s41598-026-80197-7": {
+  "guid": "https://www.nature.com/articles/s41598-026-80197-7",
+  "title": "Blood neurofilament light chain levels as a biomarker for chemotherapy-induced peripheral neuropathy in adult cancer patients: a systematic review and meta-analysis",
+  "link": "https://www.nature.com/articles/s41598-026-80197-7",
+  "abstract": "Chemotherapy-induced peripheral neuropathy (CIPN) is a common adverse effect that impairs the quality of life of cancer survivors. Assessment remains challenging because it largely relies on subjective ratings, and predicting onset is difficult. PubMed, EMBASE, and Web of Science were systematically searched from 2015 to 2025. Meta-analysis was performed to estimate the standardized mean difference (SMD) in NfL levels. Fifteen studies (1,039 participants) were included. The pooled analysis showed higher circulating NfL concentrations in patients with CIPN than in comparator groups without CIPN or with mild CIPN (SMD\u2009=\u20090.92, 95% CI: 0.67\u20131.18; P\u2009&lt;\u20090.05). Qualitative evidence from experimental and translational studies further suggested an association between paclitaxel- or oxaliplatin-induced sensory axonal injury and increased NfL release. Serum NfL concentrations were higher in patients with CIPN than in comparator groups without or with mild CIPN. Larger prospective studies using standardized assays, prespecified outcomes, and validated thresholds are needed to determine the predictive and clinical utility of serum NfL.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-01T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.82
+ },
+ "https://www.nature.com/articles/s41392-026-03038-z": {
+  "guid": "https://www.nature.com/articles/s41392-026-03038-z",
+  "title": "Camrelizumab combined with chemotherapy in advanced extra-pulmonary neuroendocrine carcinoma: the phase II CAMEC trial",
+  "link": "https://www.nature.com/articles/s41392-026-03038-z",
+  "abstract": "Extra-pulmonary neuroendocrine carcinoma (EP-NEC) is an uncommon and notably aggressive malignancy. The benefit of immune checkpoint inhibitor addition to platinum-based chemotherapy remains unclear. CAMEC (ChiCTR2100047314) is a single-arm, phase II trial investigating the efficacy, safety, and exploratory predictive biomarkers of first-line camrelizumab plus etoposide and cisplatin/carboplatin in chemotherapy-naive, advanced EP-NEC patients. The primary endpoint was progression-free survival (PFS) rate at 6 months. Key secondary endpoints included objective response rate (ORR), PFS, overall survival (OS), and safety. Exploratory biomarker analyses further examined whether tumor immune features were associated with the durability of clinical benefit. From 2022 to 2025, 22 patients were enrolled and received treatment. PFS rate at 6 months was 59.1%, meeting the primary endpoint. Median PFS was 6.8 months (95% CI: 4.2-9.6). Median OS was 14.9 months (95% CI: 7.3-not reached). The ORR was 72.7%. The most common grade 3-4 treatment-related adverse event was anemia (31.8%), with no reported treatment-related deaths or unexpected adverse events. Durable clinical response was associated with tumor-margin lymphocyte enrichment (CTLs, Th cells, B cells) and concurrent spatial interactions among these cell types. Overall, camrelizumab plus platinum-based chemotherapy met prespecified endpoints and demonstrated encouraging activity with manageable toxicity; the identified spatial features warrant further validation.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-01T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.25
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.11.28.769795v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.11.28.769795v1?rss=1",
+  "title": "Multiomic Atlas of Pancreatic Solid Pseudopapillary Neoplasms Identifies Acinar Cells as a Potential Cell of Origin",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.11.28.769795v1?rss=1",
+  "abstract": "Purpose: Solid pseudopapillary neoplasms (SPNs) of the pancreas are rare tumors with limited treatment options whose underlying biology and developmental origins remain poorly understood. We sought to better understand the molecular mechanisms underlying SPN development and progression. Experimental Design: We performed single-cell RNA sequencing (scRNA-seq) on SPNs from five patients and spatial multiomic profiling of 29 tissue sections from ten patients. Results: scRNA-seq identified three predominant tumor states: a PRSS1+/CPA1+ acinar-like state, a SPARC+/CTNNB1+ state enriched for Wnt/{beta}-catenin signaling and early epithelial-mesenchymal transition (EMT), and a FN1+/LTBP4+ state exhibiting a more advanced EMT program. Spatial profiling revealed distinct distributions of these tumor states: CPB1+ cells were found near normal acinar tissue, MYH11+ cells around pseudopapillary structures, and FN1+ cells within highly cellular tumor regions. Furthermore, the scRNA-seq and spatial transcriptomic trajectory analyses suggested a progression from normal acinar cells through the acinar-like state toward EMT-associated tumor states. Conclusions: Together, these findings reveal transcriptional tumor states and support a model of SPN development involving a potential acinar origin.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-01T00:00:00+00:00",
+  "type": "",
+  "score": 1.05
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.11.29.770028v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.11.29.770028v1?rss=1",
+  "title": "Long-term osimertinib treatment gives rise to a heterogeneous \u0394Np63-high state in lung adenocarcinoma",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.11.29.770028v1?rss=1",
+  "abstract": "Nearly all patients with EGFR-mutant lung adenocarcinoma treated with osimertinib eventually develop resistance. Alongside genetic mechanisms that restore pathway signaling, a subset of tumors acquires resistance through a change in cellular identity, including transdifferentiation from adenocarcinoma to squamous cell carcinoma. Because transformed tumors are generally sampled only at progression and profiled in bulk, the cellular composition of these populations and the course by which they arise during treatment remain poorly defined. Here we derived four independent osimertinib-resistant lines by maintaining PC9 cells in 500 nM osimertinib for 120 days. Whole-exome sequencing revealed convergent acquisition of genomic alterations at RAS-MAPK pathway loci, with copy number gains at RAF1 and activating KRAS or NRAS mutations in all four lines. Despite this genomic convergence, the lines occupied distinct transcriptional states, including a mesenchymal state, a parental-like state, and a {Delta}Np63-high basal-like state. Immunohistochemistry and single-cell RNA sequencing demonstrated that {Delta}Np63 expression was restricted to a minority subpopulation within the {Delta}Np63-high lines, which exhibited a distinct basal transcriptional program. Withdrawal of osimertinib reduced {Delta}Np63 expression, indicating that continued drug exposure contributes to maintenance of this state. Proteomic profiling of the acute drug response identified transient induction of SOX2, and SOX2 loss altered the transcriptional response to sustained EGFR inhibition. These findings indicate that osimertinib-resistant populations remain heterogeneous in cell state, and that transformation-associated states can be confined to a subpopulation of resistant cells.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-01T00:00:00+00:00",
+  "type": "",
+  "score": 2.14
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.11.29.769901v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.11.29.769901v1?rss=1",
+  "title": "Spatial mapping of colorectal cancer reveals conserved epithelial programs and immune niche architecture",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.11.29.769901v1?rss=1",
+  "abstract": "Inflammation-driven colorectal cancer (CRC) arises within a regenerating mucosal environment in which reactive, dysplastic, and malignant epithelial states can be transcriptionally intertwined. Accurate and unsupervised delineation of tumor regions is essential for defining tumor-associated cellular niches, however, robust molecular markers that reliably identify these areas across varying environmental conditions remain lacking. This study integrated longitudinal and diet-perturbed models of CRC with single-cell and spatial transcriptomics (ST) to construct a comprehensive atlas of the entire murine colon during tumorigenesis. Spatial and single-cell transcriptomic analysis identified a conserved tumor-intrinsic epithelial transcriptional program across disease stages and dietary conditions. Cross-species analysis demonstrated that a subset of this program, including NOTUM, AXIN2, and NKD1, is conserved and specific to human tumor regions. By generating and deconvoluting a large-scale single-cell atlas of the murine intestine, we uncovered spatially segregated programs of recurrent immune-epithelial niches, involving IgA plasma cells, B cells, neutrophils, and macrophages across intratumoral, tumor-edge, or broader TME compartments. Together, these findings provide a spatially resolved framework of tumor-immune organization with implications for targeting niche-specific interactions in CRC.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-01T00:00:00+00:00",
+  "type": "",
+  "score": 1.06
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.11.28.769878v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.11.28.769878v1?rss=1",
+  "title": "Targeting the mitotic checkpoint evokes antitumor innate immune responses in Ewing sarcoma",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.11.28.769878v1?rss=1",
+  "abstract": "Ewing sarcoma (EwS) is a highly aggressive bone- and soft-tissue-associated malignancy mainly affecting children, adolescents, and young adults. In light of the rapid clinical development of immunotherapies in adulthood cancers, several immunotherapeutic approaches have been clinically investigated in pediatric oncology. However, their therapeutic efficacy was limited mainly due to immunosuppressive tumor microenvironments (TME) where immune effector cells are physically excluded and functionally dysregulated. Therefore, it is essential to develop a novel therapeutic strategy capable of directly targeting and reducing tumor mass to improve tumor-immune cell interaction on the one hand and reactivating immune effector cells to overcome the immunosuppressive TME on the other hand. Here, by screening potential therapeutic targets using transcriptomes of EwS tumors and a comprehensive normal tissue atlas, clinical datasets of EwS patients, and pharmaceutical database queries, we identified TTK protein kinase (alias MPS1) - a dual-specificity kinase essential for the mitotic checkpoint regulation - as a prominent druggable target. We demonstrate that high TTK expression is significantly correlated with poor patient overall survival in EwS, and that TTK silencing or pharmacological TTK inhibition significantly inhibits EwS growth in vitro and in vivo. Our integrative analysis of transcriptomes after genetic and pharmacological TTK inhibition revealed that TTK inhibition induces phenotypes associated with innate immune responses in EwS. Notably, pharmacological TTK inhibition in EwS upregulates natural killer (NK) cell receptor ligands and significantly enhances NK cell-mediated cytotoxicity, underscoring the potential of TTK inhibition to overcome the immunosuppressive TME in EwS. Collectively, we identify TTK as a new druggable target with a strong prognostic value in EwS. We propose a novel therapeutic strategy to target the mitotic checkpoint in order to reactivate antitumor immune responses in otherwise immunologically silent EwS.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-01T00:00:00+00:00",
+  "type": "",
+  "score": 1.54
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.11.25.769090v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.11.25.769090v1?rss=1",
+  "title": "ACTIVE SUPER-ENHANCERS RELATED GENES PROFILING FOR THE IDENTIFICATION OF KEY ACTORS OF OSTEOSARCOMA METASTATIC DISSEMINATION",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.11.25.769090v1?rss=1",
+  "abstract": "We performed chromatin-immunoprecipitation coupled with sequencing (ChIP-Seq) against H3K27ac, a hallmark of active enhancers, on different osteosarcoma samples. Analysis of these generated datasets highlights distinct profiles of active super-enhancers (SEs), separating the osteosarcoma samples into two groups. This clustering of samples coincides with their metastatic capacities. Through RNA-Sequencing (RNA-Seq) data sets, we identified overexpressed target genes of active SEs, enclosed in their domains of action (Topologically Associated Domains), in metastatic samples. With the support of the literature, we highlight three genes that may play a crucial role in osteosarcoma metastatic evolution. Individual down expressions of these genes do not impair metastatic capacities of osteosarcoma cell lines in vitro, as opposed to the inhibition of the three identified genes simultaneously. Thus, through the study of the epigenome of various osteosarcoma samples, we highlighted that active SEs related genes can dictate tumour cells behaviour like their metastatic capacities. This is consistent with the observations of our peers demonstrating a crucial function of SEs in influencing cells fate, whether physiological or pathological. With this strategy, we dust off new robust therapeutic targets to fight against osteosarcoma, the most frequent malignant primary bone tumour.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-01T00:00:00+00:00",
+  "type": "",
+  "score": 1.06
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.11.27.769625v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.11.27.769625v1?rss=1",
+  "title": "Fusobacterium nucleatum-derived 2-hydroxybutyric acid drives metastasis in colorectal cancer",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.11.27.769625v1?rss=1",
+  "abstract": "Background and aims: Colorectal cancer (CRC) progression is shaped by inflammatory and metabolic stress responses, yet how metabolic products of CRC-associated bacteria modulate stress-adaptive programs in malignant cells remains incompletely understood. Given the roles of Nrf2 and ATF3 in tumor-cell adaptation to stress, we investigated whether Fusobacterium nucleatum (Fn) engages these stress responses through bacterial metabolic effectors and influences CRC progression. Methods: Human CRC transcriptomic and microbial data were analyzed for Nrf2- and ATF3-associated stress-response signatures. Fn-CRC cell co-culture, ATF3-guided activity-based fractionation, and untargeted metabolomics were used to identify bioactive bacterial metabolites. Metabolic and tumor-associated phenotypes were assessed in CRC cells, patient-derived organoids, and a germ-free and a gnotobiotic mouse model of liver metastasis. Results: Nrf2- and ATF3-associated stress-response signatures were increased in primary CRC compared with adjacent tissue and showed positive associations with Fusobacterium abundance within primary tumors. Activity-guided metabolite discovery revealed 2-hydroxybutyric (2-HB) acid as a candidate Fn-derived metabolite that induced ATF3 expression in CRC cells. Threonine supplementation increased 2-HB abundance and ATF3-inducing activity of Fn-conditioned medium. 2-HB enhanced mitochondrial respiration and tumor-cell migration. In germfree and gnotobiotic mice, Fn colonization and 2-HB administration increased hepatic metastatic burden after splenic tumor cell injections. Fn colonization was accompanied by increased 2-HB abundance in intestinal samples and plasma. 2-HB induced ATF3 expression in patient-derived CRC organoids, but not in non-malignant colonic cell models. Discussion: In this study we identified 2-HB as a Fn-associated metabolic effector that engages tumor-cell stress responses and promotes phenotypes associated with CRC progression, linking bacterial metabolism to malignant-cell adaptation and metastatic outgrowth. Keywords: microbial metabolism; ATF3; tumor-microbiota interactions; stress response",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-11-30T00:00:00+00:00",
+  "type": "",
+  "score": 0.94
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.11.29.769864v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.11.29.769864v1?rss=1",
+  "title": "Virtual phosphoproteomics systematically maps kinase signaling and therapy response across human cancers",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.11.29.769864v1?rss=1",
+  "abstract": "Phosphoproteomics reveals which oncogenic pathways are active and whether kinase inhibitors inhibit their targets, information that DNA and RNA sequencing cannot provide. However, existing phosphoproteomic datasets cover few cancer types, patients and treatments; because mass spectrometry requires substantial fresh-frozen tissue and specialized instrumentation, it remains impractical for randomized clinical trials and large-scale population studies. Computational methods that infer phosphorylation from transcriptomes are therefore needed, yet existing methods fail on patients and sites absent from training. Here we introduce SCP2000, a model that infers pan-cancer phosphoproteomes from transcriptomes with high accuracy. SCP2000 reveals driver mutations and drug inhibition missed by transcripts. It identifies receptor-wild-type cancers that depend on autocrine EGFR ligands and are sensitive to EGFR and SRC inhibitors. Moreover, in the randomized phase 3 JAVELIN Renal 101 trial (n = 726), it identified a malignant-cell kinase state that predicts benefit from sunitinib. In breast cancer, an inferred kinase module predicted resistance to neoadjuvant chemotherapy across four independent cohorts. We applied SCP2000 to more than 100,000 bulk transcriptomes and 43 million single cells. Our results establish decoding phosphorylation from transcriptomes as a scalable approach to study kinase signaling, drug response and clinical outcomes.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-11-30T00:00:00+00:00",
+  "type": "",
+  "score": 1.73
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.11.27.769600v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.11.27.769600v1?rss=1",
+  "title": "Lipidomics Explorer: membrane lipid profiles of cancerous and non-cancerous human cell models to support drug discovery and modelling",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.11.27.769600v1?rss=1",
+  "abstract": "Cancer cell membranes are central to tumour progression and therapeutic response, yet how malignant transformation modulates plasma membrane lipid organisation and surface properties across cancer types remains poorly defined. This limits the physiological relevance of membrane models widely used in preclinical drug discovery. Here, we generated a curated lipidomic resource and an online visualisation platform, Lipidomics Explorer, comprising cancerous and non-cancerous cell models. We defined both total lipid composition and outer leaflet glycerophospholipid distribution by integrating quantitative shotgun lipidomics and selective phospholipase digestion and also measured their cell surface charge. Whole-cell lipid class (sum) composition was remarkably consistent across melanoma cell lines but substantially heterogeneous across the other cancer models. Cancer cells generally displayed lower sphingomyelin proportion and a more negative surface charge, than their non-cancerous counterparts. The well-characterised glycerophospholipid asymmetry observed in the plasma membrane of red blood cells was not evident in the other cells examined. Instead, glycerophospholipid class and species proportions in the outer plasma membrane leaflet closely resembled those of the intracellular lipid pool. Together, these findings reveal cancer-specific features of plasma membrane organisation and provide a quantitative resource for modelling cancer cell membranes. This resource may improve predictions of membrane biophysical behaviour, drug permeability, selectivity, and delivery, supporting the development of membrane-targeting therapeutics and delivery systems.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-11-30T00:00:00+00:00",
+  "type": "",
+  "score": 1.37
  }
 }
