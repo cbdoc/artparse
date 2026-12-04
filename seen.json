@@ -23888,5 +23888,205 @@
   "date": "2026-12-03T00:00:00+00:00",
   "type": "",
   "score": 1.45
+ },
+ "https://www.nature.com/articles/s43018-026-01248-6": {
+  "guid": "https://www.nature.com/articles/s43018-026-01248-6",
+  "title": "Genomic landscape and preclinical therapeutic insights from the NCI\u2019s Patient-Derived Cancer Models Repository",
+  "link": "https://www.nature.com/articles/s43018-026-01248-6",
+  "abstract": "Patient-derived xenografts (PDXs), organoids (PDOrgs) and cells (PDCs) are powerful tools for translational cancer research. The National Cancer Institute\u2019s Patient-Derived Models Repository is introduced as a unique public resource for preclinical models generated from a broad array of solid tumors, including treatment-naive, primary, metastatic, rare and pediatric cancers. Each model is annotated with genomic data and clinical information about the originating clinical tumor sample ( https://pdmr.cancer.gov ); matched sets of PDX, PDOrgs and PDCs from the same individual are available for many samples to facilitate basic through translational interrogation. To highlight the quality of these research tools, we demonstrate stable propagation of genomic aberrations over multiple passages, evaluate individual-specific tumor heterogeneity, explore model sensitivity to approved and investigational anticancer agents and show their utility for high-throughput screening. Das et al. present the Patient-Derived Models Repository from the National Cancer Institute, providing a collection of xenografts, organoids and cells covering more than 45 cancer types with annotated genomic and clinical data, readily available for researchers.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Resource",
+  "score": 1.51
+ },
+ "https://www.nature.com/articles/s41467-026-79144-x": {
+  "guid": "https://www.nature.com/articles/s41467-026-79144-x",
+  "title": "Genomics of acute myeloid leukemia at diagnosis and remission",
+  "link": "https://www.nature.com/articles/s41467-026-79144-x",
+  "abstract": "Accurate and comprehensive genetic characterization of acute myeloid leukemia (AML) is essential for diagnosis, prognostication, and treatment selection. We report here, in 255 adults with AML enrolled in a prospective clinical protocol (NCT05224661) at 18 major cancer centers across the USA, the results of whole genome DNA-sequencing at diagnosis and post-treatment remission. Whole genome DNA-sequencing effectively recapitulates, and frequently identifies genetic alterations missed by, conventional standard of care clinical testing. These findings include important prognostic and predictive biomarkers, copy number alterations, regulatory element, splicing, and structural variants including partial tandem duplications within KMT2A. All patients have a pathogenic variant detected at diagnosis, and approximately ten percent also have evidence of a potential inherited myeloid malignancy predisposition. This comprehensive atlas of adult AML genomics provides insights into disease biology, creates an evidentiary basis to support clinical testing improvements, and is a resource for both diagnostics and drug development. Accurate and comprehensive genetic characterization of acute myeloid leukaemia (AML) remains essential. Here, the authors perform whole genome sequencing in 255 adult AML patients at diagnosis and post-treatment remission within the AML Temporal Landscape Analysis by Sequencing (\u201cATLAS\u201d) initiative.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.86
+ },
+ "https://www.nature.com/articles/s41419-026-09416-3": {
+  "guid": "https://www.nature.com/articles/s41419-026-09416-3",
+  "title": "Chiauranib remodels the vascular niche and sensitizes small cell lung cancer to immunotherapy",
+  "link": "https://www.nature.com/articles/s41419-026-09416-3",
+  "abstract": "Small cell lung cancer (SCLC) is an aggressive malignancy with an immune desert microenvironment that limits the efficacy of immunotherapy. Chiauranib is a multi-target kinase inhibitor of VEGFR, PDGFR, c-Kit and Aurora B, but its effects on the tumor vasculature remain unclear. Here, we evaluated its antitumor efficacy and vascular-mediated immunosuppression by integrating in vitro assays, RP-116 tumor-bearing mice, single-cell transcriptomics and clinical validation. The results showed that endothelial cells were more sensitive to Chiauranib than tumor cells. Moreover, treatment with 20\u2009mg/kg for 9 days enhanced CD8+ T cell infiltration and reduced regulatory T cells. Single-cell profiling identified four endothelial subsets, among which Chiauranib reduced CD74+ pathological subsets and enriched immune-interacting populations, and trajectory analysis suggested altered endothelial differentiation. Mechanistically, Chiauranib suppressed PI3K-Akt and MAPK-Erk signaling to downregulate endothelial PD-L1 and activated the IRF1 and CXCL10 axis, which was associated with T cell recruitment. Clinically, high endothelial PD-L1 and CD74 expression correlated with poor prognosis and therapeutic resistance. Furthermore, Chiauranib enhanced the efficacy of PD-1 blockade while reducing CD74+ immunosuppressive vasculature and preserving functional vessels. Collectively, these findings support Chiauranib as a vascular-targeted strategy to overcome immunosuppression and improve immunotherapy.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.77
+ },
+ "https://www.nature.com/articles/s41420-026-03472-6": {
+  "guid": "https://www.nature.com/articles/s41420-026-03472-6",
+  "title": "AXL inhibition with TP-0903 suppresses mesothelioma growth via tumor-intrinsic effects accompanied by complex modulation of the tumor immune microenvironment",
+  "link": "https://www.nature.com/articles/s41420-026-03472-6",
+  "abstract": "Mesothelioma is a highly aggressive malignancy associated with limited therapeutic options and poor clinical outcomes, underscoring the urgent need for novel treatment strategies. AXL, a TAM family receptor tyrosine kinase, represents a critical target due to its role in driving oncogenic signaling, immune evasion, and resistance to anticancer therapies. Notably, AXL expression is disproportionately elevated in mesothelioma relative to other malignancies and has been identified as an independent negative prognostic factor. In the present study, we investigated the therapeutic potential of targeting AXL with the inhibitor TP-0903 in mesothelioma, employing an integrated approach that combined in vitro functional assays, transcriptomic profiling, and in vivo studies in an immunocompetent murine model. Our results demonstrate that TP-0903 markedly suppresses mesothelioma cell proliferation in vitro and significantly reduces tumor growth in vivo. Mechanistically, AXL inhibition induces robust cell death, drives transcriptional reprogramming, and modulates key oncogenic signaling pathways. Notably, TP-0903 treatment also reshapes the tumor immune microenvironment, by inducing changes in both its cellular and soluble components. Collectively, these findings support a role for AXL in mesothelioma and indicate that its pharmacological inhibition by TP-0903 is associated with antitumor effects, warranting further mechanistic and therapeutic investigation.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.44
+ },
+ "https://www.nature.com/articles/s41419-026-09439-w": {
+  "guid": "https://www.nature.com/articles/s41419-026-09439-w",
+  "title": "CEBPB-mediated upregulation of ARL2BP promotes cervical cancer progression by coordinating mitochondrial respiration",
+  "link": "https://www.nature.com/articles/s41419-026-09439-w",
+  "abstract": "Cervical cancer remains a critical oncological challenge, driven by high-risk human papillomavirus (HPV) infection and characterized by significant metabolic adaptation. This study investigates the clinical significance and functional role of ADP-ribosylation factor-like protein 2 binding protein (ARL2BP) in coordinating mitochondrial respiration and redox homeostasis in cervical cancer. The Cancer Genome Atlas results show that elevated ARL2BP expression correlates with advanced clinical progression and serves as an independent prognostic indicator of poor survival in cervical cancer patients. Single-cell transcriptomic profiling further identifies ARL2BP enrichment within malignant cell populations in cervical squamous cell carcinoma and reveals its functional association with mitochondrial respiration pathways. ARL2BP expression is also elevated in locally resected cervical cancer tissues and patient-derived primary malignant cells. Functional assays demonstrate that ARL2BP is indispensable for maintaining cellular proliferation, migration, and invasive potential, as its silencing (via targeted shRNA) or knockout (via CRISPR/Cas9 method) suppressed malignant behaviors and induced caspase-dependent intrinsic apoptosis in both immortalized and patient-derived primary cell models. Conversely, ARL2BP overexpression enhanced respiratory capacity and promoted malignant phenotypes in cervical cancer cells. Mechanistically, ARL2BP interacts with ANT-1 to support mitochondrial bioenergetics, while ARL2BP depletion reduces Complex I activity and ATP production, leading to bioenergetic stress and oxidative damage in cervical cancer cells. Importantly, we identify CEBPB (CCAAT/enhancer-binding protein \u00df) as a critical transcription factor that directly binds to the ARL2BP promoter to drive the aberrant overexpression of ARL2BP in cervical cancer cells and tissues. Finally, in vivo validation using subcutaneous xenograft models confirms that ARL2BP silencing effectively suppressed subcutaneous cervical cancer xenograft growth, while inducing metabolic failure and apoptosis. Our findings establish ARL2BP as a pivotal metabolic driver that sustains cervical cancer progression by maintaining mitochondrial respiratory efficiency.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.01
+ },
+ "https://www.nature.com/articles/s41388-026-04053-8": {
+  "guid": "https://www.nature.com/articles/s41388-026-04053-8",
+  "title": "Expression of oncogenic R-RAS2/TC21 in the ovary promotes tumor formation, Sertoli-like differentiation and infertility",
+  "link": "https://www.nature.com/articles/s41388-026-04053-8",
+  "abstract": "R-RAS2 (also known as TC21) is a RAS-related GTPase with oncogenic potential, although its physiological and pathological roles in vivo remain poorly defined. Using an inducible knock-in mouse model, we previously showed that somatic expression of an oncogenic variant of R-RAS2 (Q72L mutation) drives the rapid onset of several cancer types, including ovarian cystadenomas. We used the same model in this study to comprehensively characterize the impact of R-RAS2Q72L expression on ovarian tissue homeostasis. Using this approach, we show here that the systemic and ovary-restricted expression of R-RAS2Q72L induced clear cell-like adenomas and cystadenomas. Prolonged follow-up after local induction additionally revealed serous-like epithelial tumors with complex glandular and papillary architectures and, less frequently, granulosa cell tumors. Spatial transcriptomic and histopathological analyses revealed features consistent with a rete ovarii and an ovarian surface epithelial origin for clear cell-like and serous-like tumors, respectively. These analyses also demonstrated the activation of male gonad programs in all clear cell-like and in some&nbsp;granulosa cell tumors. R-RAS2Q72L also induces defects in follicle maturation. As a result, fertility is severely affected in those animals, even when subjected to superovulation conditions. Collectively, our findings demonstrate that R-RAS2Q72L has broad effects on ovarian physiology and tumorigenesis, including the acquisition of Sertoli-like features in specific ovarian cell populations. The ovary produces eggs and can develop several types of tumors. How altered cell growth signals affect both tumor formation and fertility remains poorly understood. We studied mice with an overactive version of R-RAS2 (also known as TC21), a protein that helps control cell growth. By examining ovarian tissues and mapping gene activity, we found that this protein promoted several tumor types and disrupted egg development and release. Some ovarian cells also acquired features of cells normally found in the testes. Our results suggest that different tumors arise from different types of cells, including cells in an often overlooked structure within and near the ovary. These findings show how a single altered protein can affect both tumor formation and fertility. Further studies are needed to determine whether similar processes occur in humans and to explore their relevance to ovarian health.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.22
+ },
+ "https://www.nature.com/articles/s41416-026-03661-1": {
+  "guid": "https://www.nature.com/articles/s41416-026-03661-1",
+  "title": "Pediatric posterior uveal melanoma: clinical presentation, eye preservation, and survival in 37 cases from a consecutive cohort of 1730 patients",
+  "link": "https://www.nature.com/articles/s41416-026-03661-1",
+  "abstract": "Posterior uveal melanoma is rare in children, and comparative data on presentation, eye preservation, and prognosis are limited. We retrospectively compared 37 pediatric patients (\u2009\u2264\u200920 years) with 1693 adults (\u2009&gt;\u200920 years) diagnosed with choroidal or ciliary body melanoma at Beijing Tongren Hospital from 2009 to 2021. Outcomes were secondary enucleation, metastasis-free survival, and overall survival. Pediatric patients had larger median largest basal diameter (14.9 vs 11.7\u2009mm; P = 0.002) and more frequent ciliary body involvement (29.7% vs 14.4%; P = 0.009). Secondary enucleation occurred in 4 of 30 pediatric patients treated with eye-preserving methods; the adjusted hazard ratio (HR) versus adults was 0.30 (95% confidence interval [CI], 0.09\u20130.95). Five-year metastasis-free survival was 95.8% versus 82.2% (adjusted HR, 0.26; 95% CI, 0.07\u20130.97). Five-year overall survival was 95.8% versus 85.7% (adjusted HR, 0.27; 95% CI, 0.06\u20131.32). Pediatric patients had larger basal diameters and more frequent ciliary body involvement but lower adjusted hazards of secondary enucleation and metastasis. Established eye-preserving treatment remained feasible in selected patients; sparse events warrant cautious interpretation.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.68
+ },
+ "https://www.nature.com/articles/s41592-026-03403-4": {
+  "guid": "https://www.nature.com/articles/s41592-026-03403-4",
+  "title": "Closeup on somatic variation",
+  "link": "https://www.nature.com/articles/s41592-026-03403-4",
+  "abstract": "Advances in sequencing technologies and computational methods hold promise for more complete profiling of somatic variants in human genomes.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Method to Watch",
+  "score": 0.99
+ },
+ "https://www.nature.com/articles/s41467-026-80573-x": {
+  "guid": "https://www.nature.com/articles/s41467-026-80573-x",
+  "title": "Cancer nanovaccine derived from chemotherapy-treated tumor cell vesicles with spherical nucleic acids adjuvant",
+  "link": "https://www.nature.com/articles/s41467-026-80573-x",
+  "abstract": "Post-resection immunotherapy using autologous tumor antigens is limited by weak immunogenicity and inefficient antigen presentation. Here we develop a spherical nucleic acid (SNA)-based nanovaccine to amplify autologous antigen presentation. The system consists of vesicles derived from autologous tumor cells with in vitro chemotherapy-treated immunogenicity (VICIs), coated with CpG DNA adjuvants to form a structured SNA (VICI-SNA). VICIs show increased exposure of danger signals and MHC class I molecules. VICI-SNA enables efficient targeting of dendritic cells in lymph nodes, enhances vesicle transfer mediated antigen cross-dressing via membrane fusion and lysosomal escape, and promotes direct CD8\u207a T lymphocyte activation through MHC I presentation, eliciting durable antitumor immunity. In orthotopic triple-negative breast cancer models, VICI-SNA inhibits tumor growth and metastasis. Postoperative therapy achieves 100% and 80% survival in breast and colon carcinoma models, with protection against tumor rechallenge. This study establishes a modular and versatile platform for developing personalized nanovaccines. Tumor-derived extracellular vesicles (EVs) have potential in assisting the design of personalized tumor vaccine approach. Here, the authors develop a personalized nanovaccine platform using EVs deriving from chemotherapy treated autologous immunogenic tumor cell, further coated with CpG DNA adjuvants, demonstrating enhanced tumor antigen presentation for cancer immunotherapy.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.28
+ },
+ "https://www.nature.com/articles/s41591-026-04769-w": {
+  "guid": "https://www.nature.com/articles/s41591-026-04769-w",
+  "title": "Post-CAR T enterocolitis and the risks of living drugs",
+  "link": "https://www.nature.com/articles/s41591-026-04769-w",
+  "abstract": "Enterocolitis following treatment with ciltacabtagene autoleucel highlights the potential risks of persistent CAR T cells, in which tissue inflammation and clonal evolution challenge the assumption that long-term persistence is always beneficial.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "News & Views",
+  "score": 0.84
+ },
+ "https://www.nature.com/articles/s41698-026-01775-6": {
+  "guid": "https://www.nature.com/articles/s41698-026-01775-6",
+  "title": "Synergistic inhibition of PI3K and HSP90 enhanced antitumorigenic efficacy in adrenocortical carcinoma",
+  "link": "https://www.nature.com/articles/s41698-026-01775-6",
+  "abstract": "Adrenocortical cancer (ACC) is a rare and aggressive malignancy with poor survival due to a lack of effective&nbsp;systemic treatments; therefore, it is important to identify therapies to be readily studied in clinical trials. Quantitative high-throughput drug combination screening identified potent synergy between phosphatidylinositol-3-kinase (PI3K) inhibitor, PIK75 and heat shock protein 90 (HSP90) inhibitors, Ganetespib (STA9090), HSP990, or Luminespib (NVP-AUY922). Preclinical in vitro and in vivo studies were performed to validate the synergistic efficacy of the most effective HSP90 inhibitor and PI3K inhibitor combination in ACC cell lines, human ACC xenografts and patient-derived organoids (PDOs). Combination of PIK75 and STA9090, synergistically inhibited cell proliferation (monolayer and 3-dimensional), cell migration/invasion and epithelial-to-mesenchymal transition with decreased phosphorylated proteins in PI3K/mTOR signaling pathway. Due to the unavailability of PIK75 for clinical trial, another PI3K inhibitor, BGT226, which was clinically available and demonstrated a comparable synergistic efficacy with STA9090, was validated in the ACC cell lines. RNA sequencing analysis and phenotypic studies revealed that the BGT226-STA9090 combination induced autophagy-related cell death in ACC cells, unlike the PIK75-STA9090 combination, which induced caspase-dependent apoptosis and G2/M cell cycle arrest. Further antitumor efficacy was confirmed by the BGT226-STA9090 combination in a human ACC xenograft model and five PDOs with different pathogenic mutations. Conclusively, the combinations of PI3K and HSP90 inhibitors were highly effective in preclinical studies, warranting a clinical trial in patients with advanced ACC.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.34
+ },
+ "https://www.nature.com/articles/s41419-026-09471-w": {
+  "guid": "https://www.nature.com/articles/s41419-026-09471-w",
+  "title": "VRK1 promotes YAP mRNA stability and pancreatic cancer progression via hnRNPA1 phosphorylation",
+  "link": "https://www.nature.com/articles/s41419-026-09471-w",
+  "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is a highly aggressive malignancy with limited targeted therapeutic options. Here, we demonstrate that VRK1 kinase is indispensable for PDAC proliferation, metastasis, and tumor maintenance. Mechanistically, VRK1 sustains oncogenesis through activation of the YAP signaling pathway. Specifically, we show that VRK1 phosphorylates the RNA-binding protein hnRNPA1 at Ser6, thereby critically enhancing its binding affinity to the YAP mRNA 3\u2019-UTR. This interaction stabilizes YAP mRNA and augments its translation. Notably, hnRNPA1 reciprocally promotes VRK1 translation, establishing a feed-forward regulatory loop that amplifies oncogenic signaling. Therapeutically, pharmacological inhibition of VRK1 suppresses YAP activity and tumor growth in cellular and patient-derived models. Importantly, combining VRK1 inhibition with the KRAS inhibitor RMC-7977 yields profound synergistic lethality in KRAS-mutant patient-derived cells. Collectively, our findings uncover a novel, kinase-dependent VRK1-hnRNPA1-YAP regulatory axis and establish co-targeting of VRK1 and KRAS as a promising therapeutic strategy for mutant-KRAS pancreatic cancer.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Article",
+  "score": 2.4
+ },
+ "https://www.nature.com/articles/s41598-026-83094-1": {
+  "guid": "https://www.nature.com/articles/s41598-026-83094-1",
+  "title": "Optical thermal modeling of laser irradiation in layered knee tissues",
+  "link": "https://www.nature.com/articles/s41598-026-83094-1",
+  "abstract": "Incident radiant exposure (optical energy delivered per unit area at the tissue surface) is often used to characterize laser exposure in photobiomodulation (PBM) studies. A single radiant exposure value leaves the spatial distribution of absorbed energy and the tissue temperature history unspecified. This study develops a computational framework to investigate optical energy absorption and transient heating in layered tissue. Monte Carlo simulations were used to estimate the absorbed optical power density in an idealised layered tissue model irradiated with an 830 nm top-hat beam. The Pennes bioheat equation was solved with the absorbed power density as the heat source and an Arrhenius index was calculated from the resulting temperature histories (baseline subtracted). Power-duration combinations at matched radiant exposures (5, 10 and 15 J&nbsp;cm\u22122) were compared at beam radii of 3 and 6 mm. Separate sensitivity analyses were carried out to assess the impact of blood perfusion and the choice of Arrhenius parameters for skin and cartilage. At 10&nbsp;J&nbsp;cm\u22122 and a 3&nbsp;mm beam radius the maximum temperature rise at the end of irradiation was about 0.78&nbsp;\u00b0C at 100&nbsp;mW (28.27&nbsp;s) and 1.22&nbsp;\u00b0C at 500&nbsp;mW (5.65&nbsp;s). The peak baseline subtracted Arrhenius index along the beam axis in skin decreased with power at the end of each exposure and increased with power when evaluated over a common 300&nbsp;s window from the start of irradiation (including the cooling period). At this endpoint the two surrogate kinetic parameter sets for cartilage gave index values which differed by a factor of about 13 in the 500&nbsp;mW case. The baseline-subtracted Arrhenius index represents the time-integrated difference between the modeled temperature-dependent rates under laser-on and no-laser conditions. To assess the efficacy of the PBM, separate biological evidence may be needed. The simulated temperatures are not experimentally verified and the Arrhenius estimates for human articular cartilage are based on surrogate kinetics. The results do indicate that when interpreting the modeled tissue heating, it may be necessary to report the laser power, the exposure time, and the beam area in addition to the incident radiant exposure.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.1
+ },
+ "https://www.nature.com/articles/s41598-026-83492-5": {
+  "guid": "https://www.nature.com/articles/s41598-026-83492-5",
+  "title": "Encapsulation of biotinylated CYFRA 21.1 antibody within Cu@KCC-1-NH-CS2 dendritic fibrous mesoporous silica for electrochemical immunoanalysis in invasive and non-invasive biological samples",
+  "link": "https://www.nature.com/articles/s41598-026-83492-5",
+  "abstract": "Traditional methods for oral cancer (OC) diagnosis in humans, including biopsy, histological staining, and invasive cytology generally require tissue removal and microscopic examination. In this study, we aimed to overcome the limitations of previously developed immunosensors of OC, particularly their poor mechanical stability and the limited stability of antibodies during antibody-antigen interactions. A biotinylated CYFRA 21.1 antibody was immobilized within a synthesized dendritic mesoporous silica matrix to develop a stable immunocomplex for the detection of CYFRA 21.1 as OC biomarker. Poly (\u03b2-cyclodextrin) was utilized as polymeric matrix (scaffold) for the stable immobilization of bioreceptor (Ab entrapped on Cu@KCC-1-NH-CS2) on the surface of electrode. The successful immobilization and entrapment of the antibody within the mesoporous silica matrix (Cu@KCC-1-NH-CS2) and formation of the antibody-antigen immunocomplex was investigated by cyclic voltammetry, differential pulse voltammetry, and square wave voltammetry techniques. Quantitative analysis was performed using square-wave voltammetry. According to the obtained results, the developed immunosensor successfully detected the CYFRA 21.1 in the concentration range of 5\u201350 \u00b5g/L, with low lime of quantification of 2.5&nbsp;\u00b5g/L. Based on the obtained data, the engineered immunosensor demonstrated suitable performance for the determination of the CYFRA 21.1 biomarker in human saliva and human plasma samples.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.83
+ },
+ "https://www.nature.com/articles/s41698-026-01727-0": {
+  "guid": "https://www.nature.com/articles/s41698-026-01727-0",
+  "title": "Tumor-intrinsic features define divergent immune and metastatic outcomes of EphB4 targeting in HNSCC",
+  "link": "https://www.nature.com/articles/s41698-026-01727-0",
+  "abstract": "EphB4 is a receptor tyrosine kinase with context-dependent tumor-promoting and tumor-suppressive functions, complicating the development of EphB4-targeted therapies in head and neck squamous cell carcinoma (HNSCC). Using integrated transcriptomic, proteomic, metabolomic, lipidomic, immune, and functional analyses across multiple HNSCC models, we investigated how baseline tumor states influence the consequences of EphB4 loss. EphB4 depletion revealed two distinct immune-metabolic phenotypes. In responder tumors with pre-existing glycolytic and stress-associated features (A074 and P029), EphB4 loss enhanced immunogenic cell death, antigen presentation, CD8\u207a T-cell infiltration, and radiation responsiveness, resulting in durable tumor control. In contrast, non-responder tumors characterized by WNT signaling and fatty acid oxidation (FAO) exhibited immune suppression and FAO-driven metabolic reprogramming following EphB4 loss. Functional studies implicated SMAD4-associated FAO signaling in the non-responder phenotype. Human HNSCC single-cell analyses further supported context-dependent associations among EphB4 expression, metabolic programs, and immune infiltration, highlighting biomarker-guided opportunities for EphB4-targeted therapy.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.62
+ },
+ "https://www.nature.com/articles/s41598-026-83165-3": {
+  "guid": "https://www.nature.com/articles/s41598-026-83165-3",
+  "title": "Design and performance evaluation of a silicone-wearable antenna for microwave-based breast cancer detection",
+  "link": "https://www.nature.com/articles/s41598-026-83165-3",
+  "abstract": "A compact wearable patch antenna is proposed and optimized in this study for applications involving microwave-assisted breast cancer detection and body-area wireless communication. The developed antenna structure is realized on a silicone substrate of size 8\u2009\u00d7\u20098\u2009\u00d7\u20090.5 mm3, which can be easily integrated with wearable biomedical systems due to its light-weighted, flexible, and conformal characteristics. Furthermore, SEM, XRD, and EDS were used to characterize the substrate material as well as the fabricated antenna structure to examine its structural, morphological, and elemental properties. Moreover, the developed antenna functions at three different frequencies centred around 4.3, 4.8, and 6.1&nbsp;GHz, which enables biomedical sensing as well as wireless communication and Wi-Fi 6E applications. The antenna functionality was assessed under both standalone and on-body conditions. Rigorous tests, including bending tests and SAR analysis, were conducted to show stable and robust EM performance under wearable operating conditions. In particular, this antenna is designed specifically for the application of non-invasive breast tumour detection. To test the cancer-detecting abilities of the proposed antenna, an artificial phantom breast was created with a tumour embedded inside to mimic both the malignant and normal breast tissues and utilize the dielectric differences between healthy tissue and cancer cells. Testing was able to conclude that the proposed antenna can detect a tumour as small as 1&nbsp;mm in diameter. The antenna was also shown to operate in a circularly polarized mode, enabling polarization stability and making wireless communications more robust under different antenna orientations and on-body scenarios. Overall, this compact antenna allows for both microwave-based cancer detection as well as on-body wireless communication. Because of the sensing abilities demonstrated, along with its compact size, circular polarization, and stable on-body performance, this antenna could be useful in future wearable biomedical sensing and continuous health-monitoring systems.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.62
+ },
+ "https://www.nature.com/articles/s41598-026-80979-z": {
+  "guid": "https://www.nature.com/articles/s41598-026-80979-z",
+  "title": "Dermoscopy-guided high-frequency ultrasound improves preoperative lateral margin estimation in basal cell carcinoma compared with a fixed 2-mm dermoscopic margin: a histologic correlation",
+  "link": "https://www.nature.com/articles/s41598-026-80979-z",
+  "abstract": "Accurate preoperative lateral margin assessment is essential for complete excision of basal cell carcinoma (BCC). Dermoscopy outlines visible tumor but cannot assess subclinical extension. Dermoscopy-guided high-frequency ultrasound (DG-HFUS) provides deeper co-registered imaging and may refine individualized margins. To determine DG-HFUS accuracy for BCC margin estimation versus a fixed 2-mm dermoscopic margin, using histopathology as reference. Patients with suspected BCC were prospectively enrolled. After dermoscopic marking 2&nbsp;mm beyond visible tumor at four clock-face points, DG-HFUS (33-MHz SkinScanner) measured the shortest tumor-to-border distance at each margin. The marked line was incised as a histologic landmark, and histopathologic distances were shrinkage-corrected. DG-HFUS was assessed by correlation, agreement, distance-interval classification, and mean absolute error (MAE). 61 margins from 20 BCCs in 18 patients were evaluated. DG-HFUS correlated with histopathology (r\u2009=\u20090.88, 95% CI 0.81\u20130.93, R2\u2009=\u20090.78, p\u2009&lt;\u20090.001), with concordance correlation coefficient 0.84, mean bias\u2009\u2212\u20090.17&nbsp;mm and proportional bias (regression-based limits of agreement\u2009\u00b1\u20090.94&nbsp;mm). MAE was 0.48&nbsp;mm with DG-HFUS versus 1.07&nbsp;mm with the fixed 2-mm dermoscopic margin (\u0394MAE 0.59&nbsp;mm, 95% CI 0.44\u20130.75, p\u2009&lt;\u20090.001). DG-HFUS was more accurate than the fixed margin. Its effect on tissue sparing and complete excision requires prospective evaluation.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.55
+ },
+ "https://www.nature.com/articles/s41698-026-01814-2": {
+  "guid": "https://www.nature.com/articles/s41698-026-01814-2",
+  "title": "Current clinical and economic evidence informing policy decisions for access to comprehensive genomic profiling",
+  "link": "https://www.nature.com/articles/s41698-026-01814-2",
+  "abstract": "Comprehensive genomic profiling offers clinical opportunities in oncology, alongside uncertainties. Reviewing the state of clinical and economic evidence through a European policy lens, we find predominantly observational studies, not meeting decision-making standards to demonstrate added benefit by \u201ctest plus treatment\u201d, commonly required for coverage. Economic evidence therefore relies heavily on model-based studies, linking test and survival evidence, introducing uncertainty. We provide policy and future research recommendations to support informed decision-making.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Comment",
+  "score": 0.86
+ },
+ "https://www.nature.com/articles/s41698-026-01781-8": {
+  "guid": "https://www.nature.com/articles/s41698-026-01781-8",
+  "title": "Single-cell analysis of peritoneal liquid biopsies identifies compartment-specific PD-L1\u2013mediated immune evasion in gastric cancer",
+  "link": "https://www.nature.com/articles/s41698-026-01781-8",
+  "abstract": "Precision oncology-based systemic immunotherapies for gastric cancer peritoneal metastases (GCPM) are limited, and clinical responses to PD-1/PD-L1 checkpoint blockade are modest. We evaluated the prognostic and biological relevance of PD-L1 expression within the peritoneal tumor microenvironment (pTME). We performed single-cell RNA sequencing (scRNA-seq) of peritoneal washings or ascites samples from 28 GCPM patients, profiling &gt;106,000 epithelial and immune cells. Transcriptomic features were correlated with cytology, histology, biomarkers, and survival and compared with public primary (TCGA) and metastatic GC datasets. Among 774 CD274 (PD-L1)-expressing cells, most were myeloid. CD274+ cells and cytology-positive status independently predicted worse overall survival (multivariable HR for CD274+ status 4.24; 95%CI, 1.12\u201316.10; P\u2009=\u20090.034). Multiplex immunohistochemistry confirmed PD-L1 protein on EpCAM-negative immune cells and a subset of EpCAM-positive tumor cells, with patient-level agreement between PD-L1 protein abundance and CD274 status. PD-L1 expression co-segregated with transcriptional programs involving hypoxia, angiogenesis, inflammatory signaling, T-cell exhaustion, pathogen response, and extracellular matrix and tight-junction remodeling. Enriched targetable genes included HIF-1\u03b1, VEGFA, IL6, CXCL10, STAT1, JUN, KRAS, MET, SERPINE1, and SLC2A3. Notably, peritoneal PD-L1 expression was more informative than matched primary-tumor status and may serve as a compartment-specific prognostic biomarker, highlighting spatial discordance and compartment-specific immune regulation. Its association with hypoxia and angiogenesis supports evaluating combination therapies.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.41
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.01.770600v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.01.770600v1?rss=1",
+  "title": "Direct HLA class I immunopeptidomics identifies recurrent, immunogenic canonical and cryptic peptides in Ewing sarcoma",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.01.770600v1?rss=1",
+  "abstract": "Children and adolescents with metastatic or relapsed Ewing sarcoma have few effective treatment options, and the low somatic mutational burden of this cancer limits conventional neoantigen-directed immunotherapy. Whether other HLA-presented peptides are recurrently displayed in patient tumours, and whether they are immunogenic, has remained unclear. We profiled HLA class I peptides from seven Ewing sarcoma cell lines, with and without interferon-{gamma}, and from 20 tumour specimens from 18 paediatric patients, searching canonical proteins, non-canonical open reading frames and reported fusion-associated neotranscripts. Across tumours, we identified 85,006 distinct HLA class I peptides. Candidates were prioritised by recurrence, overlap with healthy-tissue immunopeptidomic and expression references, and tumour-enriched expression. Recurrent canonical ligands included peptides from LIPI, NPW and PAX7, among them the PAX7-unique sequence SVDPVAGYQY, detected in three cell lines and five tumour specimens. Of the non-canonical repertoire, 174 recurrent peptides were not detected in the surveyed healthy-tissue reference, and 16 were found in both cohorts. Seven peptides mapped to four reported fusion-driven neotranscripts, two of them supported by synthetic-peptide spectral matching. Seven HLA-A*02:01-associated candidates (four canonical, three non-canonical) were tested by priming CD8 T cells from two healthy donors with peptide-pulsed autologous dendritic cells; all seven generated detectable peptide-specific populations, and restimulation induced cytokine production and CD107a mobilisation, with NEIL3, RBM11 and the cryptic TMEM60 peptide giving the strongest responses. Direct tumour immunopeptidomics therefore identifies recurrent canonical and cryptic HLA class I candidates that elicit functional CD8 T-cell responses, expanding the target space for shared HLA-directed immunotherapy in a low-mutational-burden childhood cancer.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "",
+  "score": 1.16
  }
 }
