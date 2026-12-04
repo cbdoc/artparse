@@ -3049,16 +3049,6 @@
   "type": "Report",
   "score": 2.83
  },
- "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00400-9?rss=yes": {
-  "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00400-9?rss=yes",
-  "title": "Retraction Notice to: Taxanes trigger cancer cell killing in vivo by inducing non-canonical T cell cytotoxicity",
-  "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00400-9?rss=yes",
-  "abstract": "(Cancer Cell 41, 1170\u20131185.e1\u2013e12; June 12, 2023)",
-  "source": "Cancer Cell",
-  "date": "2026-09-05T00:00:00+00:00",
-  "type": "Retraction",
-  "score": 1.06
- },
  "https://www.nature.com/articles/s43018-026-01269-1": {
   "guid": "https://www.nature.com/articles/s43018-026-01269-1",
   "title": "Author Correction: A first-in-class selective inhibitor of EGFR and PI3K offers a single-molecule approach to targeting adaptive resistance",
@@ -23658,5 +23648,245 @@
   "date": "2026-12-02T00:00:00+00:00",
   "type": "",
   "score": 1.15
+ },
+ "https://www.nature.com/articles/s41392-026-03115-3": {
+  "guid": "https://www.nature.com/articles/s41392-026-03115-3",
+  "title": "Moving beyond repeated failures in adjuvant trials for hepatocellular carcinoma: lessons from ctDNA integration",
+  "link": "https://www.nature.com/articles/s41392-026-03115-3",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Research Highlight",
+  "score": 1.24
+ },
+ "https://www.nature.com/articles/s41598-026-82890-z": {
+  "guid": "https://www.nature.com/articles/s41598-026-82890-z",
+  "title": "Evaluation of immunofluorescence staining as a practical method for immune cell killing assessment",
+  "link": "https://www.nature.com/articles/s41598-026-82890-z",
+  "abstract": "Objective To evaluate the practicality of immunofluorescence staining as a method for assessing immune cell cytotoxicity. Methods Immunofluorescence staining was conducted with peripheral blood mononuclear cells and natural killer cells serving as effector cells and four distinct tumor cell lines, varying in origin and growth characteristics, serving as target cells. Cytotoxicity was assessed via fluorescence microscopy, while flow cytometry and Cell Counting Kit-8 assays served as comparative methods. Results Immunofluorescence allowed for the visual assessment of morphological changes and the survival status of tumor cells. Significant differences in killing rates were observed among the three detection methods (immunofluorescence, flow cytometry, Cell Counting Kit-8), with more pronounced differences between methods in the peripheral blood mononuclear cell group compared to the natural killer cell group. The immunofluorescence method demonstrated strong concordance in the U251 and K562 cell lines, whereas deviations were noted in the A549 and HepG2 cell lines. Conclusion Immunofluorescence staining proved to be a practical and visual method for assessing immune cell cytotoxicity. It is recommended to combine multiple methods to improve evaluation accuracy",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.11
+ },
+ "https://www.nature.com/articles/s41598-026-83387-5": {
+  "guid": "https://www.nature.com/articles/s41598-026-83387-5",
+  "title": "Multimodal MRI segmentation and detection of tumor-bearing slices in glioma using MDAU-Net and a CNN\u2013SAE",
+  "link": "https://www.nature.com/articles/s41598-026-83387-5",
+  "abstract": "We evaluated segmentation of glioma subregions and detection of annotation-positive MRI planes in 140 patients from the BraTS 2023 adult glioma collection. A compact four-sequence multiscale dual-attention U-Net (MDAU-Net) trained on sparse axial planes missed all reference-positive core and enhancing regions on an initial 20-patient test set, yielding volumetric region-macro Dice 0.273. Prompted by this failure, we trained models with nested region targets and region-balanced sampling on the original 60 training patients and selected checkpoints on the original 20 validation patients. On 40 previously unused patients from the same collection, the region-aware MDAU-Net achieved mean native-volume Dice of 0.786 for whole tumor, 0.721 for tumor core and 0.658 for enhancing tumor. Overall Dice was 0.722 (95% patient-bootstrap interval 0.659 to 0.771), compared with 0.701 for a matched residual U-Net. The paired difference was 0.021 (\u2212\u20090.003 to 0.044). On 360 planes, the updated segmentation-conditioned CNN\u2013SAE classified annotation presence with accuracy 0.856 compared with 0.856 using predicted tumor area alone. These estimates describe same-source patient generalization and an annotation-derived slice endpoint. Performance in a clinical diagnostic population remains unknown.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.75
+ },
+ "https://www.nature.com/articles/s41571-026-01225-z": {
+  "guid": "https://www.nature.com/articles/s41571-026-01225-z",
+  "title": "Emerging bladder-sparing treatment approaches for muscle-invasive bladder cancer",
+  "link": "https://www.nature.com/articles/s41571-026-01225-z",
+  "abstract": "Bladder preservation therapy for muscle-invasive bladder cancer (MIBC) has reached an inflection point. For decades, management of MIBC was anchored by radical cystectomy as the benchmark curative therapy, with trimodality therapy (TMT) as a validated but underused alternative bladder-sparing approach for selected patients. This binary framework is now being disrupted by perioperative therapy with immune checkpoint inhibitors (ICIs) and antibody\u2013drug conjugates (ADCs), novel intravesical drug-delivery platforms, response-adapted strategies and circulating and urinary tumour DNA assays, as well as standardized MRI-based response assessment. The clinical risk, however, remains unchanged: omitting definitive local therapy in a patient with occult residual invasive disease could compromise cure. At the same time, cure achieved via radical surgery, but at the cost of permanent urinary diversion, sexual dysfunction, procedural burden and impaired quality of life, can be unappealing to patients, who increasingly seek not only to live longer, but also to live better, with preserved function whenever oncologically safe. An increasing number of trials using ICIs, ADCs and/or novel chemotherapy regimens are attempting to transform bladder preservation into a testable, biomarker-enabled treatment strategy. In this Review, we examine the evolution from conventional TMT to systemic therapy-enabled, response-adapted bladder preservation, and critically evaluate the definition of clinical complete response, biomarker integration, surveillance approaches, salvage therapy, quality-of-life outcomes and the trial designs required to demonstrate long-term oncological safety. Bladder preservation is most meaningful only when organ integrity and function can be maintained without compromising cure, and we discuss how completed and ongoing trials are moving towards that goal. Radical cystectomy remains the recommended, benchmark curative therapy for muscle-invasive bladder cancer but is a highly morbid procedure with a high risk of complications and substantial effects on quality of life. In this Review, the authors discuss ongoing efforts to define the role of alternative, response-adapted bladder-preserving treatment strategies enabled by advances in systemic and intravesical therapies and response assessments.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Review Article",
+  "score": 1.21
+ },
+ "https://www.nature.com/articles/s41416-026-03668-8": {
+  "guid": "https://www.nature.com/articles/s41416-026-03668-8",
+  "title": "Depth of response and early tumor shrinkage correlate with overall survival in unresectable pancreatic cancer: the multicenter observational NAPOLEON-1/2 study",
+  "link": "https://www.nature.com/articles/s41416-026-03668-8",
+  "abstract": "Depth of response (DpR) and early tumour shrinkage (ETS) are established predictors of overall survival (OS) in patients with some types of cancer; however, data for unresectable pancreatic cancer (urPC) are limited. Patients with measurable urPC who received gemcitabine/nab-paclitaxel or FOLFIRINOX as first-line chemotherapy (cohort 1, n\u2009=\u2009292) and nanoliposomal irinotecan, fluorouracil, and folinic acid as second-line chemotherapy (cohort 2, n\u2009=\u200988) were divided according to whether their DpR was in the lower tertile (group A, n\u2009=\u200929), middle tertile (group B, n\u2009=\u200929), or upper tertile (group C, n\u2009=\u200930). ETS was defined as a \u226520% reduction between the start of treatment and the first evaluation. In cohort 1, median OS was significantly longer in group C (n\u2009=\u200998, 17.2 months) and group B (n\u2009=\u200997, 11.5 months) than in group A (n\u2009=\u200997, 8.8 months) (hazard ratio [HR] 0.31, 95% confidence interval [CI] 0.22\u20130.44, p\u2009&lt;\u20090.01 and HR 0.60, CI 0.44\u20130.82, p\u2009&lt;\u20090.01, respectively). Median OS was also significantly longer in the group that achieved ETS (HR 0.47, 95% CI 0.36\u20130.62, p\u2009&lt;\u20090.01). In cohort 2, median OS was significantly longer in group C than in group A (10.9 months vs. 4.6 months, HR 0.33, 95% CI 0.17\u20130.65, p &lt;0.01). These findings suggest that DpR and ETS may be associated with OS in patients with urPC.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.05
+ },
+ "https://www.nature.com/articles/s41514-026-00587-z": {
+  "guid": "https://www.nature.com/articles/s41514-026-00587-z",
+  "title": "From perspective to practice: implementing cancer\u2013neuro convergence",
+  "link": "https://www.nature.com/articles/s41514-026-00587-z",
+  "abstract": "The inverse association between cancer and Alzheimer\u2019s disease raises questions that extend beyond either disease. Neuronal signalling, immune regulation and cellular ageing shape both, though not necessarily in the same direction. At Amsterdam UMC, Adore is a neuro-onco campus where researchers share infrastructure and expertise to accelerate therapies for cancer and neurodegenerative diseases. Rather than a proven model, it is a working experiment, and we invite others to join us.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Comment",
+  "score": 0.88
+ },
+ "https://www.nature.com/articles/s41598-026-79806-2": {
+  "guid": "https://www.nature.com/articles/s41598-026-79806-2",
+  "title": "Context-dependent expression of DCLK family members and their clinical associations in gastrointestinal neoplasia",
+  "link": "https://www.nature.com/articles/s41598-026-79806-2",
+  "abstract": "Doublecortin-like kinases DCLK1, DCLK2, and DCLK3 have been implicated in differentiation, tumor stemness, and cancer progression, but their expression and clinical associations vary across gastrointestinal malignancies. We integrated public transcriptomic, genomic, methylation, protein, survival, network, and immune-association resources across seven gastrointestinal cancers with local qRT-PCR in 30 colorectal polyp\u2013adjacent normal pairs, 30 colorectal cancer (CRC)\u2013non-tumor-adjacent tissue pairs, and 30 pancreatic ductal adenocarcinoma (PDAC)\u2013adjacent tissue pairs (90 participants; 180 tissues). Orthogonal analyses used harmonized GDC TCGA data for matched tumor\u2013normal testing, molecular subtypes, promoter methylation\u2013expression correlations, and multivariable overall-survival models. GEPIA2 showed lower DCLK1 and DCLK2 in COAD/READ than in TCGA/GTEx controls, whereas DCLK1 was higher in PAAD. Matched TCGA pairs confirmed lower DCLK1 and DCLK2 but higher DCLK3 in COAD; directions varied in other cancers. In STAD, adjusted overall-survival models identified DCLK1 (HR 1.39 per SD, 95% CI 1.18\u20131.63; FDR q\u2009&lt;\u20090.001) and DCLK2 (HR 1.26, 95% CI 1.08\u20131.47; q\u2009=\u20090.025), and DCLK1/DCLK2 differed across molecular subtypes. Promoter methylation was inversely correlated with expression for most gene\u2013cancer combinations. HPA single-cell annotations linked DCLK1 to fibroblast/ECM programs and DCLK2 to tuft cells. Local qRT-PCR directions remained context dependent; paired tumor\u2013adjacent panels are presented descriptively because participant-level \u0394Cq values were unavailable for confirmatory paired reanalysis. DCLK-family signals are context-, platform-, cell-composition-, and disease-dependent. Orthogonal TCGA analyses strengthen the evidence for tissue-specific expression, molecular-subtype heterogeneity, methylation\u2013expression coupling, and adjusted survival associations in STAD, but neither the public nor local data establish causality or clinical readiness. Local paired-data reanalysis, isoform-aware assays, protein confirmation, functional perturbation, and prospective multicenter validation remain necessary.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.96
+ },
+ "https://www.nature.com/articles/s41598-026-83247-2": {
+  "guid": "https://www.nature.com/articles/s41598-026-83247-2",
+  "title": "Mitochondrial DNA methylation, a prognosis marker in ovarian cancer revealed through transcriptome and single-cell data",
+  "link": "https://www.nature.com/articles/s41598-026-83247-2",
+  "abstract": "Mitochondrial DNA methylation (MTDM) is associated with multiple malignancies, but its function in ovarian cancer (OV) remains largely unknown. This study aimed to explore the expression characteristics of mitochondrial DNA methylation (MTDM)-related genes (MRGs) and their associations with prognosis in patients with ovarian cancer (OV). We integrated transcriptomic data (TCGA-OV, GSE18520, GSE19829) and single-cell RNA-seq data (GSE184880). OV patients were divided into two groups based on MRG scores. Prognostic genes were identified from overlapping differentially expressed genes, and a prognostic risk model was established and validated. DKK1, PI3, and CX3CR1 were screened as prognostic genes. Low-risk patients had significantly longer survival. Risk score, race, and clinical stage were independent prognostic factors, which were integrated into a nomogram. Immune infiltration and single-cell analysis revealed distinct tumor microenvironment and cellular communication patterns. Small-sample RT-qPCR preliminarily supported increased DKK1 and PI3 expression in OV tissues, whereas CX3CR1 only showed a decreasing trend that did not reach statistical significance. Finally, in vitro functional assays demonstrated that DKK1 knockdown markedly suppressed proliferation, invasion, and migration of ovarian cancer cells while promoting cell apoptosis.This study proposed three candidate prognosis-related genes, providing clues for subsequent OV prognostic research, although further validation in larger independent cohorts and functional experiments for PI3 and CX3CR1 are still required.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.77
+ },
+ "https://www.nature.com/articles/s41598-026-80323-5": {
+  "guid": "https://www.nature.com/articles/s41598-026-80323-5",
+  "title": "Natural killer cell-derived exosomal and liposomal CB1R agonist-driven ACPA delivery platforms target non-small cell lung cancer",
+  "link": "https://www.nature.com/articles/s41598-026-80323-5",
+  "abstract": "High metastatic potential, late diagnosis and rapid progression of non-small cell lung cancer (NSCLC) limit the efficacy of targeted therapies and immunotherapeutics. The non-psychoactive classical cannabinoid 1 receptor-targeting Ar\u200bachidonylcyclopropylamide (ACPA) emerges as a promising therapeutic candidate for solid tumors, including NSCLC. Exosomes and liposomes serve as potential delivery systems for hydrophobic therapeutics such as cannabinoids. Due to limited infiltration of natural killer (NK) cells into tumor tissues, NK cell-derived exosomes offer a promising alternative, efficiently reaching the tumor microenvironment and exerting NKG2D-mediated antitumor effects. We confirmed high expression of CD56 and NKG2D receptors in wild-type NK92, NKG2D-overexpressing (NKG2D-OE) NK92, and LeGO-iG2-puro NK92 cells. ACPA-loaded WT NK92 and NKG2D-OE NK92 cell-derived exosomes and liposomes were developed and characterized. ACPA\u200b:NKG2D-OE NK92 exosomes exerted a more potent anti-tumoral effect on NSCLC cells in a shorter time compared to WT NK92 exosomal system, liposomal ACPA and free ACPA in 2D and 3D culture systems and disrupted PI3K/Akt, JNK, Ras/MEK/ERK, amino acid, lipid, carbohydrate and redox pathways. An advanced anti-NSCLC drug-delivery platform comprising clinically safe liposomal and NK cell-derived exosomal systems loaded with ACPA may represent a promising strategy for clinical application that requires further ex vivo experimental models validating its long-term anti-tumor potential.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.83
+ },
+ "https://www.nature.com/articles/s41598-026-82106-4": {
+  "guid": "https://www.nature.com/articles/s41598-026-82106-4",
+  "title": "Morphology-conditioned pathology foundation models for cross-dataset generalization in cervical cytology classification",
+  "link": "https://www.nature.com/articles/s41598-026-82106-4",
+  "abstract": "Cervical cytology classifiers can lose reliability when slide preparation, staining, imaging, and dataset composition differ between development and deployment settings. The utility of pathology foundation models under such cross-dataset shift remains incompletely characterized. We developed OmniCervix, which combines frozen pathology foundation model (PFM) features with structural information derived from the Segment Anything Model (SAM). The two are integrated by morphology-conditioned fusion of local and global features. We used three public datasets and partitioned each at the highest available source level (source image or cluster image). We evaluated dataset-internal performance over five repeated partitions and locked bidirectional transfer between datasets. We also performed component-wise ablation and analyses of calibration, selective prediction, and computational cost. Across six transfer directions, OmniCervix achieved target-domain areas under the receiver operating characteristic curve (AUROCs) of 0.980\u20130.994, compared with 0.869\u20130.927 for a single-PFM baseline. The improvement was statistically significant in all six directions. Ablation analyses supported complementary contributions from multi-PFM aggregation, SAM-derived structural information, fusion, and residual learning. After temperature scaling, the expected calibration error (ECE) was similar across models (0.13\u20130.16). We then simulated a workflow in which cells with low prediction confidence are referred to an expert, assuming that the expert classifies referred cells correctly. With a referral threshold fixed on the source dataset, 13.2\u201315.4% of target cells were referred. The residual false-negative rate was 3.1\u20134.1% for OmniCervix and 19.7\u201320.7% for the baseline. Morphology-conditioned PFM fusion improved discrimination, but not calibration, across the evaluated public cervical cytology datasets. Prospective patient- and slide-level multicenter validation remains necessary before clinical deployment. The implementation of OmniCervix, together with partition files, crop coordinates, and preprocessing scripts, is available at https://github.com/parksodam38/OmniCervix.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.54
+ },
+ "https://www.nature.com/articles/s41598-026-81156-y": {
+  "guid": "https://www.nature.com/articles/s41598-026-81156-y",
+  "title": "Anticancer activity of auranofin in drug-resistant acidic environments",
+  "link": "https://www.nature.com/articles/s41598-026-81156-y",
+  "abstract": "Oral cancer is one of the most serious diseases of the head and neck. Drug therapy is often used to treat inoperable and recurrent metastatic oral cancer; however, the response rate is low due to the emergence of drug-resistant cells and an acidic microenvironment that inhibits the function of the drug in deeper tumor tissues. In this study, we assessed the roles of the weakly acidic microenvironment in the cellular morphology and treatment of oral squamous cell carcinoma. We established a stable culture method for oral cancer cell lines (HSC3 and HSC4) under acidic conditions (pH&nbsp;6.8) and confirmed the morphological changes and enhanced migration ability of the cells. We found that the anticancer activity of screened 1,134&nbsp;FDA-approved drugs decreased in acidic environments and identified nine that exhibited anticancer activity in both acidic and physiological environments. Among them, the antirheumatic drug auranofin showed significantly suppressed tumor growth in a xenograft mouse model. Here, we demonstrate a simple method for establishing chronically acidic oral squamous cell carcinoma cells and identify candidate drugs in a pH-independent manner. Our findings provide further insights into the oral cancer microenvironment and suggest that auranofin exhibits remarkable potential for microenvironment-targeting treatment against oral cancer.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.8
+ },
+ "https://www.nature.com/articles/s41598-026-83243-6": {
+  "guid": "https://www.nature.com/articles/s41598-026-83243-6",
+  "title": "Screen-detected and diagnostic breast cancers show distinct treatment pathways and quality indicator performance",
+  "link": "https://www.nature.com/articles/s41598-026-83243-6",
+  "abstract": "Mammography screening shifts breast cancer towards earlier stages, but less is known about how the mode of detection shapes the subsequent care pathway. In this retrospective nationwide cohort study, we linked the Czech National Cancer Registry with the National Registry of Reimbursed Health Services. Women aged\u2009\u2265\u200945 years with a first invasive breast cancer diagnosed in 2017\u20132024 were classified as screen-detected (SCR) or diagnostically detected (DIG) according to the imaging examination preceding histological verification. We described time to multidisciplinary team (MDT) discussion and treatment, first-line treatment, centralization to Comprehensive Cancer Centres (COCs) and regional variation. Of 42,380 women, 63.1% were SCR. SCR patients had longer intervals to MDT discussion and treatment than DIG patients; treatment within six weeks was achieved in 32.7\u201345.2% of SCR and 44.5\u201362.8% of DIG patients, below the EUSOMA standard of 80%. Nearly all women with stage I-III disease were treated. MDT involvement increased over time, and treatment at COCs increased in stages III and IV. Substantial regional variation persisted in time to treatment, MDT use and access to COCs. These findings support quality assurance of post-detection pathways, including monitoring of time to treatment against quality indicators, improvement of MDT reporting and reduction of regional disparities.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.56
+ },
+ "https://www.nature.com/articles/s41391-026-01175-8": {
+  "guid": "https://www.nature.com/articles/s41391-026-01175-8",
+  "title": "Clinical and genomic predictors of sipuleucel-T outcomes in men with metastatic androgen pathway modulator resistant prostate cancer",
+  "link": "https://www.nature.com/articles/s41391-026-01175-8",
+  "abstract": "Survival outcomes following sipuleucel-T in men with metastatic androgen pathway modulator- resistant prostate cancer (mAPMR) are variable. Genomic alterations influencing immune response and tumor proliferation may explain outcome heterogeneity. We sought to identify clinical and genomic correlates of survival following sipuleucel-T. We conducted a single-center retrospective study of men with mAPMR and accessible tumor genomic data who received sipuleucel-T at the Duke Cancer Institute (2014\u20132024). The primary objective was to associate clinical factors and somatic genomic alterations with overall survival (OS) using multivariable Cox models. Among 429 men treated with sipuleucel-T, 185 (43%) had molecular data (tumor tissue 43%, cfDNA 57%). Median age was 70, 60% were&nbsp; ECOG 0, 85% were&nbsp;White,&nbsp;and 14% were&nbsp; Black. Frequent alterations included TP53 (43%), TMPRSS2 translocation (27%), PTEN loss (23%), and MYC amplification (12%). Median OS and progression-free survival (PFS) were 44 and 3.6 months, respectively. MYC amplification was the strongest independent genomic predictor of poorer OS. On multivariable analysis, predictors of worse OS included \u226510 bone metastases (HR 42.4, 95% CI 10.3\u2013175, p\u2009&lt;\u20090.001), MYC amplification (HR 7.96, 95% CI 2.88\u201322.0, p\u2009&lt;\u20090.001), older age (HR 1.05, 95% CI 1.01\u20131.09, p\u2009=\u20090.017), TMPRSS2 wild type vs. translocation (HRtranslocation 0.35, 95% CI 0.16\u20130.78, p\u2009=\u20090.011), higher alkaline phosphatase (HR 1.11 per 10 IU/L, 95% CI 1.04\u20131.18, p\u2009&lt;\u20090.001), and higher ANC (HR 1.30, 95% CI 1.06\u20131.58, p\u2009=\u20090.011). MYC amplification is strongly associated with poorer OS following sipuleucel-T. Aggressive tumor biology, immune evasion, and advanced disease state may underlie these inferior outcomes. Multicenter validation is planned to further enhance patient selection for sipuleucel-T.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.89
+ },
+ "https://www.nature.com/articles/s41467-026-80180-w": {
+  "guid": "https://www.nature.com/articles/s41467-026-80180-w",
+  "title": "Author Correction: Hexokinase 2-mediated histone H3K18la promotes PAI-1-dependent thrombosis in acute myeloid leukemia via tumor-endothelial crosstalk",
+  "link": "https://www.nature.com/articles/s41467-026-80180-w",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-03T00:00:00+00:00",
+  "type": "Author Correction",
+  "score": 0.67
+ },
+ "https://www.nature.com/articles/s41591-026-04815-7": {
+  "guid": "https://www.nature.com/articles/s41591-026-04815-7",
+  "title": "Author Correction: Anti-LAG-3 with or without anti-PD-1 in recurrent glioblastoma: a phase 1 trial",
+  "link": "https://www.nature.com/articles/s41591-026-04815-7",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-03T00:00:00+00:00",
+  "type": "Author Correction",
+  "score": 1.72
+ },
+ "https://www.nature.com/articles/d41586-026-03902-6": {
+  "guid": "https://www.nature.com/articles/d41586-026-03902-6",
+  "title": "A drug to help keep common breast tumours at bay",
+  "link": "https://www.nature.com/articles/d41586-026-03902-6",
+  "abstract": "The compound giredestrant leads to the destruction of oestrogen receptors, removing one driver of breast cancer growth.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-03T00:00:00+00:00",
+  "type": "",
+  "score": 0.75
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.11.25.769158v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.11.25.769158v1?rss=1",
+  "title": "Modeling Tumors as Bounded, Engineered Ecological Communities as a Framework for Cancer",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.11.25.769158v1?rss=1",
+  "abstract": "Cancer is increasingly understood as an ecological and evolutionary process, with the tumor as an ecosystem and the patient as its planet. An ecologic model to describe and understand tumor growth in a patient can be found in prairie dog towns. Tumors generally have sharp boundaries and expand orders of magnitude more slowly than their intrinsic growth potential would allow. Within the tumor, cancer cells engineer their habitat through angiogenesis, acidification, and stromal remodeling, and affect the host disproportionate to their mass. Black-tailed prairie dogs (Cynomys ludovicianus) live in bounded colonies that engineer their habitat, deplete local resources, manage risk along sharp edges, and advance only 30-40 meters per year, far below their reproductive potential. We compare tumor expansion to prairie dog town expansion with a two-dimensional reaction-diffusion model in which niche construction raises effective growth rate and carrying capacity, and a saturating predation term creates safety in numbers and Allee-effects. The model produces diverse outcomes such as bounded tumors, tumor collapse from immune control, accelerated spread from ecological engineering, and tumors with soft invasion fronts. We then use game theory as a second layer to model the evolution of heritable traits including motility, niche construction, immune escape, and therapy resistance. We use a fitness-generating function to generate testable predictions resulting from the evolutionary (changes in trait values) and ecological (changes in population size and tumor burden) changes. Our models suggest that therapy interventions may be extended to include both tumor control tumor control, as well as tumor eradication.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-03T00:00:00+00:00",
+  "type": "",
+  "score": 1.02
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.01.770536v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.01.770536v1?rss=1",
+  "title": "GAINS: a resource of spontaneous tumors in genetically diverse aged mice that display the spectrum of early human lung cancer",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.01.770536v1?rss=1",
+  "abstract": "Aging is the primary risk factor for lung cancer, yet most experimental models rely on induced tumors in young, inbred animals, limiting our understanding of natural tumor evolution. Here, we present the Genetic and Aging Influences on Neoplastic Susceptibility (GAINS) resource: 2,416 neoplasms from 38 tissue types collected from 1,135 aged (24-month-old), genetically diverse UM-HET3 and Diversity Outbred (DO) mice, with scanned H&E slides, blood smears and fecal samples. As a demonstration, we characterized spontaneous lung neoplasms, which developed in approximately 40% of animals, with malignant adenocarcinomas in 17% of those examined histologically and significant differences in frequency between males and females. Targeted sequencing of lung samples revealed oncogenic driver mutations congruent to drivers in human lung cancers (recurrent Kras G12C and G12D mutations, and single tumors with G13R, Q61R or Braf V637E), with specific driver mutations arising exclusively in either the UM-HET3 or DO mating populations. Spatial transcriptomics of lung neoplasms revealed a conserved AT2-like tumor cell state, resembling the earliest tumor state in the Kras/Trp53 (KP) mouse model, from which heterogeneous states with increased plasticity and malignancy appear to emerge. Recurrent malignant transcriptional states included known human lung tumor programs such as gastric mucinous differentiation and epithelial-to-mesenchymal transition, and these states correlated with worse survival when mapped to human TCGA lung adenocarcinoma cohorts. These findings establish spontaneous tumors in genetically diverse, aged mice as a biologically relevant model for early human cancers and their sequelae.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-03T00:00:00+00:00",
+  "type": "",
+  "score": 1.55
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.01.770473v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.01.770473v1?rss=1",
+  "title": "MYC-PPRC1 axis drives ribosome biogenesis and cancer",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.01.770473v1?rss=1",
+  "abstract": "MYC orchestrates diverse cellular pathways to drive malignant proliferation in more than 70% of all cancers. To identify MYC target genes critical for cancer development we systematically mutated their MYC-binding sites (E-boxes) across species. Here we show that disruption of E-boxes in Drosophila melanogaster gene Spargel (Srl) leads to stunted growth of adult flies, resembling a combination of minute Myc/ribosomal insufficiency and insulin/TOR loss phenotypes. Mutation of E-boxes in the mouse Srl ortholog, Pprc1 also phenocopies Myc haploinsufficiency, significantly reducing intestinal tumor burden on ApcMin/+ background. In both mouse intestinal stem cells and human cancer cells, transcriptional responses to PPRC1 perturbation resemble those elicited by MYC inhibition, being predominantly characterized by downregulation of genes involved in ribosome biogenesis. Together, these findings establish a conserved MYC-PPRC1 regulatory axis, and reveal PPRC1 as a key downstream hub contributing to MYC-driven induction of ribosome biogenesis. The evolutionary conservation of this axis highlights PPRC1 as a potential target for chemotherapy and chemoprevention against MYC-driven cancers. See also the preprint by Sabath, Vojtek, Nem[c]ko et al., (bioRxiv 2026) for PPRC1's TCT-promoter-specific mechanism of transcription activation.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-03T00:00:00+00:00",
+  "type": "",
+  "score": 1.76
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.01.770046v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.01.770046v1?rss=1",
+  "title": "Mitochondrial respiration constrains MYC-driven mammary tumourigenesis",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.01.770046v1?rss=1",
+  "abstract": "Previous work has shown that mitochondrial respiration promotes tumour cell proliferation by oxidising NADH to regenerate NAD+ and enable biosynthesis1-3. Yet not all tumours sustain high expression of oxidative phosphorylation (OXPHOS) genes as they evolve. Here we show that respiration itself can limit tumour formation by triggering apoptosis, and that overcoming this constraint is required for high OXPHOS-supported proliferation. To distinguish these opposing effects of respiration, we used the oncogene MYC, which stimulates mitochondrial biogenesis but can drive either proliferation or apoptosis4-8. In cultured mouse mammary epithelial cells with high Myc expression, elevating mitochondrial NADH oxidation induced apoptosis, even when NADH oxidation was uncoupled from proton pumping and ATP production. In MMTV-Myc mice, pronounced apoptosis followed Myc-induced increases in OXPHOS gene expression in pubertal mammary epithelial cells, but apoptosis declined while proliferation persisted in the adult gland. This decline may explain why palpable tumours arise only in adulthood despite Myc expression from embryonic development. At the same Myc dose in pubertal and adult mice, a complementary mammary specific Myc-inducible (MMTV-MycERT2) model reproduced the decline in apoptosis, with ductal expansion only in adults, suggesting that maturation makes the mammary gland permissive to early transformation. Mechanistically, although Myc expanded the nuclear-encoded mitochondrial programme, OXPHOS gene expression selectively declined during mammary maturation. In Myc-expressing cells, the decline in OXPHOS coincided with a fall in Bbc3 (PUMA) expression while Bcl2l1 (Bcl-xL) expression remained stable, shifting the balance away from apoptosis. Accordingly, in established Myc-driven mammary tumour grafts, increasing respiratory NADH oxidation accelerated growth only when Bcl-xL was co-expressed, allowing tumours to sustain high OXPHOS. The latter pattern was evident across 4,081 human breast tumours9,10, where OXPHOS expression was more strongly associated with BCL2L1 than with BBC3, consistent with greater anti-apoptotic protection. In separate chemotherapy cohorts11-14, tumours with higher OXPHOS expression were less likely to achieve a pathological complete response. Together, these findings establish that respiratory NADH oxidation constrains MYC-driven transformation by triggering apoptosis, but can promote tumour growth when this constraint is removed. Thus, high OXPHOS gene expression alone does not establish a therapeutic vulnerability to OXPHOS inhibition.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-03T00:00:00+00:00",
+  "type": "",
+  "score": 1.06
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.02.770773v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.02.770773v1?rss=1",
+  "title": "High GD2-Expressing Pediatric Tumor Subtypes and Their Surrogate Markers Identified Through Multi-Assay Ganglioside Analysis",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.02.770773v1?rss=1",
+  "abstract": "GD2 is a key therapeutic target with heterogeneous expression due to its role as a ganglioside biosynthetic intermediate. We analyzed gangliosides in 40 pediatric tumor specimens by mass spectrometry (MS) and, where feasible, GD2 flow cytometry. We evaluated ganglioside-synthesizing enzyme expression via qRT-PCR alongside transcriptomic data from pediatric cohorts. Central nervous system (CNS) tumors predominantly expressed complex gangliosides, although subsets exhibited elevated GD2, associated with high B4GALNT1 (which synthesizes GD2 from GD3) and low B3GALT4 (which converts GD2 into complex gangliosides) expression. Conversely, ganglioside synthesis in Ewing sarcoma, osteosarcoma (OS), and Wilms tumor generally arrested at the simpler precursors GM3/GD3, resulting in limited progression to GD2. However, an OS subset showed elevated GD2 by flow cytometry alongside high B4GALNT1 expression. Across two RNA-seq cohorts, GD2 scores (Ustjanzew et al., 2025) were high in neuroblastoma, low in Ewing sarcoma and Wilms tumors, and variable in OS. Among four matched RNA-seq/MS specimens, an anaplastic astrocytoma showed the highest GD2 score and abundance. Collectively, these findings reveal distinct, tumor-specific ganglioside synthesis patterns and support GD2 as a promising therapeutic target in subsets of OS and CNS tumors, underscoring the need for patient stratification combining bulk and single-cell GD2 measurements prior to anti-GD2 therapy.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-03T00:00:00+00:00",
+  "type": "",
+  "score": 1.21
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.01.770320v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.01.770320v1?rss=1",
+  "title": "Organ-Specific Melanoma Adaptations Promote Immune Evasion and Reveal Site-Informed Therapeutic Strategies",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.01.770320v1?rss=1",
+  "abstract": "Immunotherapy has transformed the treatment of metastatic melanoma, yet responses remain heterogeneous, even across metastatic sites within the same patient. How anatomical location shapes tumor biology and immune evasion remains poorly understood. Using spatial multi-omics profiling of 50 specimens from 43 melanoma patients, we identified conserved and site-specific adaptations across tumor, immune, stromal, and vascular compartments, with bone metastases harboring a distinctly immunosuppressive ecosystem. Melanoma cells in bone acquire an intermediate developmental state characterized by enhanced angiogenic signaling and diminished immune programs, accompanied by CD8+ T-cell exclusion and impaired cytotoxic activity. Endothelial cells in metastasis-bearing bones undergo coordinated remodeling toward angiogenic, immune-attenuated states and exhibit increased spatial proximity to melanoma cells, revealing a tumor-vascular axis associated with immune evasion. Targeting VEGFR remodeled the vasculature and enhanced anti-PD-1 therapeutic efficacy in syngeneic models of melanoma bone metastasis. Together, our findings reveal how anatomical context shapes multicellular ecosystems and identify site-specific therapeutic vulnerabilities in metastatic melanoma.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-03T00:00:00+00:00",
+  "type": "",
+  "score": 1.27
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.01.770422v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.01.770422v1?rss=1",
+  "title": "Computational Discovery and Evaluation of Natural Compounds Targeting Collagen-Modifying Enzymes: A Novel Therapeutic Strategy to Combat Non-Small Cell Lung Cancer",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.01.770422v1?rss=1",
+  "abstract": "Screening and identification of small-molecule inhibitors to target collagen biosynthetic enzymes is a promising strategy to overcome extracellular matrix (ECM)-mediated chemoresistance/metastasis in non-small cell lung cancer (NSCLC). In this study, we employed computational approaches to identify potential inhibitors of collagen biosynthetic enzymes, P4HA1 and PLOD2/LH2. We modelled and validated protein structures of selected collagen-modifying enzymes, then used virtual screening, molecular docking, and molecular dynamics simulations to identify natural compounds that bind stably to the catalytic sites of P4HA1 and PLOD2. Among the screened compounds, apigenin demonstrated favourable binding affinity against both PLOD2 and P4AH1, indicating its potential as a collagen biosynthesis inhibitor. We then validated these findings in vitro using NSCLC cell lines and L132 normal lung epithelial cells. Pharmacological inhibition of collagen biosynthesis with the known PLOD2 inhibitor minoxidil and the prolyl hydroxylase nonspecific inhibitor DMOG resulted in a dose-dependent reduction in NSCLC cell viability, indicating that disrupting collagen hydroxylation pathways compromises cancer cell survival. Apigenin potently suppressed A549 cell viability and proliferation (IC of 202.68 {micro}M) and showed greater inhibitory activity than minoxidil, which required approximately 5 to 15 fold higher concentrations to inhibit NSCLC cell viability. Importantly, apigenin showed comparatively limited cytotoxicity toward normal lung epithelial L132 cells (IC > 400 {micro}M), whereas minoxidil reduced L132 viability at higher concentrations (IC {approx} 0.7 mM), suggesting a comparatively favourable differential response of apigenin toward NSCLC cells. Furthermore, preliminary in vitro hydroxyproline assay findings showed decreased hydroxyproline levels in total protein after apigenin treatment in NSCLC cells, indicating potential suppression of collagen hydroxylation, possibly through inhibition of P4H family enzymes. Collectively, these findings suggest that targeting collagen biosynthetic pathways using pharmacological inhibitors and natural compounds such as apigenin represents a promising therapeutic strategy for NSCLC. Furthermore, efficacy of apigenin in cell based studies highlights the potential of naturally derived compounds with favourable safety profiles as candidates for further preclinical evaluation and eventual clinical translation.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-03T00:00:00+00:00",
+  "type": "",
+  "score": 1.83
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.02.770562v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.02.770562v1?rss=1",
+  "title": "A somatic model of IDH-mutant astrocytoma reveals spatially organized tumor states conserved in human disease",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.02.770562v1?rss=1",
+  "abstract": "IDH-mutant (IDHmut) gliomas are incurable brain malignancies whose biology remains poorly understood because faithful models are limited. We established a somatic, immunocompetent mouse model of IDHmut astrocytoma (IDH-A) by combining IDH1R132H expression with Trp53 loss and Atrx knockdown. Resulting tumors recapitulated histologic, genomic, epigenetic, and transcriptional features of human IDH-A. Multiregional and spatial transcriptomic analyses identified two previously unrecognized tumor states, neuro-developmental (Neuro) and tumor-immune microenvironmental (TiME), that coexisted within individual tumors in spatially segregated domains. Neuro and TiME were not uniquely associated with inferred genetic clones and were conserved in human IDHmut gliomas, where low Neuro in IDH-A and high TiME in IDHmut oligodendroglioma were independently associated with shorter overall survival. Thus, this model recapitulates key features of human disease while revealing conserved, clinically relevant intratumoral heterogeneity, providing a platform for discovering new biology and therapeutic vulnerabilities in IDHmut glioma.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-03T00:00:00+00:00",
+  "type": "",
+  "score": 1.45
  }
 }
