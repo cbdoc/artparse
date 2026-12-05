@@ -24088,5 +24088,95 @@
   "date": "2026-12-04T00:00:00+00:00",
   "type": "",
   "score": 1.16
+ },
+ "https://www.nature.com/articles/s41409-026-03087-6": {
+  "guid": "https://www.nature.com/articles/s41409-026-03087-6",
+  "title": "The proportion of CAR-T cells in cerebrospinal fluid identifies patients with ICANS requiring treatment",
+  "link": "https://www.nature.com/articles/s41409-026-03087-6",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Correspondence",
+  "score": 0.86
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.01.770369v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.01.770369v1?rss=1",
+  "title": "An integrated single-cell atlas resolves malignant and stromal subtype heterogeneity in pancreatic ductal adenocarcinoma",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.01.770369v1?rss=1",
+  "abstract": "Pancreatic ductal adenocarcinoma (PDAC) comprises basal-like and classical tumor subtypes and tumor-promoting (proCAF) and tumor-restraining (restCAF) subtypes of cancer-associated fibroblasts, both of them being prognostic. Each subtype gene list was derived from a single dataset, and its transferability across datasets is compromised by differences in experimental and analysis protocols. Here we curate 15 single-cell and single-nucleus RNA-seq datasets of primary PDAC, comprising 786,736 cells from 174 samples, and analyze each dataset with one workflow. We call tumor and fibroblast subtypes in every dataset, identify the genes that distinguish them, and integrate the per-dataset gene lists into master lists of the 25 most recurrent genes per subtype. In leave-one-out tests, the fibroblast master list is detected more widely and separates proCAF from restCAF better than lists derived from a single dataset, and the tumor master list improves the detection of basal-like cells and the separation of classical cells. Across 151 patients, basal-like tumors are coupled with proCAF-rich stroma, a relationship that the master lists capture and the single-dataset lists do not. This integrated atlas provides a reference for malignant and stromal subtype heterogeneity in PDAC, and the master lists are reusable for scoring tumor and fibroblast subtypes in new single-cell datasets.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "",
+  "score": 1.17
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.03.770233v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.03.770233v1?rss=1",
+  "title": "Apoptotic Caspases Limit Drug-Induced Inflammatory Response in Small Cell Lung Cancer",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.03.770233v1?rss=1",
+  "abstract": "Small-cell lung cancer (SCLC) is an aggressive malignancy characterized by an immunologically cold tumor microenvironment (TME) and limited long-term therapeutic responses. Although apoptotic caspases are central mediators of programmed cell death, their role in regulating tumor immunogenicity remains poorly understood. Here, we employed spatial, single-cell and bulk transcriptomic analyses of in vitro and in vivo SCLC models, to demonstrate that SCLC cells exhibit high basal caspase activity that is, however, disconnected from their cell death commitment. Instead, caspase suppression during cytotoxic treatment markedly enhances inflammatory signalling, characterized by the activation of interferon (IFN)- and NF-{kappa}B-associated transcriptional programs and increased expression of inflammatory chemokines. Notably, disruption of mitochondrial apoptosis through BAX/BAK depletion substantially reduces cell death without abolishing inflammatory signalling, suggesting that cell death execution and inflammatory activation can be uncoupled. In autochthonous SCLC mouse models, combined caspase inhibition and cytotoxic treatment increases intratumoral T-cell abundance. Moreover, Casp9-deficient tumors exhibit enhanced inflammatory and antigen-presentation programs even in the absence of chemotherapy, accompanied by alterations in the immune microenvironment and improved responses to cisplatin-etoposide treatment. Overall, our data suggest that caspases may represent therapeutically actionable targets to reprogram the TME of SCLC and improve the efficacy of chemotherapeutic regimens.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "",
+  "score": 1.83
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.02.770737v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.02.770737v1?rss=1",
+  "title": "Repressor element-1 silencing transcription factor dependent anti-IR/IGF1R sensitivity in Ewing sarcoma.",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.02.770737v1?rss=1",
+  "abstract": "Evaluation of the extremes of phenotype can lead to mechanism discovery, such as in the rare enigmatic responses to an anti-cancer agent. Here, we performed a Bayesian Phase IIa biomarker directed trial (EuroSarc-LINES) of sixteen participants with advanced and refractory Ewing sarcoma (EWS) that underwent bulk tumour RNA-Seq and 18FDG-PET-CT before and after administration of a dual oral anti-IR/IGF1R kinase inhibitor (Linsitinib). A single partial metabolic responder had low baseline 18FDG tumour uptake and expressed the EWSR1::FLI1 fusion gene, a neuronal gene signature normally repressed by the RE-1 silencing transcription factor (REST/NRSF), a REST mRNA splice variant (REST209) and neuronal differentiation protein biomarkers. REST normally represses neuronal gene expression via RE-1 consensus DNA binding and recruitment of SIN3A/B-HDAC1/2 and Co-REST/LSD1 mediated chromatin repressor complexes. CRISPR/Cas9 mediated REST heterozygote deletion in an EWS cell line resulted in increased Linsitinib sensitivity, rescued by REST complementation. The associated REST neuronal gene signature included multiple IGF signaling pathway (IR/IGF1R) modifiers (REST-Sig), also observed in 6.4% of 622 cancer cell lines. DepMap CRISPR perturbation screen dependencies also identified additional REST expression dependent IR/IGF1R pathway mechanistic modifiers. Chemical induced REST-less-ness using either iHDAC1/2 (Entinostat) or iLSD1 (SP2509) inhibition did not regenerate REST-Sig alone, but iLSD1 increased Linsitinib dependent sensitivity in a REST dependent manner. Experimental evaluation of a rare clinical responder to an anti-IR/IGF1R small molecule inhibitor identified REST dependent sensitivity associated with multiple mechanistic pathway signaling modifiers. REST-less and associated neuronal differentiation may account for a rare anti-IR/IGF1R pathway sensitivity mechanism in EWS.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "",
+  "score": 1.44
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.02.770722v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.02.770722v1?rss=1",
+  "title": "Macrophage targeting in meningioma: tumor-associated immune niche determines differential sensitivity to CSF1R blockade",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.02.770722v1?rss=1",
+  "abstract": "Background: Meningiomas (MGMs) are the most common tumors of the central nervous system with a significant proportion exhibiting early and multiple recurrences that require novel systemic therapies. As MGMs are highly infiltrated by immunosuppressive tumor-associated macrophages (TAMs), these cells present attractive targets for immunotherapeutic approaches. Methods: This study evaluated CSF1R blockade on TAMs of 48 MGM patients and whether TAM-reprogramming could enhance anti-tumoral T-cell activity. Treatment effects were analyzed at phenotypic, transcriptional and functional levels, including patient-derived 2D and 3D models. Patient tumors were characterized by clinical parameters and DNA panel-sequencing as well as single-cell RNA-sequencing (n=18/48) to decipher the tumoral immune niche, which was complemented by spatial transcriptomics in an independent MGM cohort (n=42). Results: We observed high heterogeneity of treatment responses ex vivo, stratifying patients into responder, intermediate, and non-responder subgroups. While no anti-CSF1R sensitivity was observed in non-responders, TAMs from responder patients showed significant macrophage repolarization that further induced potent T-cell activation in 2D co-culture assays and 3D organoid models. Single-cell and additional spatial transcriptomics revealed distinct immune profiles among treatment subgroups that are accompanied by specific transcriptional and spatial ecosystems. Importantly, non-responders showed more immunosuppressive TAM populations, while tumors of responders demonstrated higher abundance of effector T-cells, dendritic-cells, and stress-associated macrophages. Moreover, our data suggest the TAM/T-cell ratio as a potential biomarker associated with anti-CSF1R sensitivity. Conclusions: Altogether, this study highlights the impact of the tumor-associated immune niche for CSF1R blockade sensitivity and offers first evidence on the therapeutic potential of TAM targeting in human MGMs.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "",
+  "score": 1.19
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.03.770744v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.03.770744v1?rss=1",
+  "title": "PANCprofiler: a transcriptional framework for resolving tumour-cell heterogeneity and therapeutic vulnerabilities in pancreatic cancer",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.03.770744v1?rss=1",
+  "abstract": "Pancreatic ductal adenocarcinoma (PDAC) exhibits extensive tumour-cell heterogeneity, yet its patient-specific configuration and therapeutic implications remain unclear. Using single-cell RNA sequencing of 41 patient-derived PDAC cultures, we developed PANCprofiler, a transcriptional framework identifying 28 recurrent tumour-cell programs and four tumour-cell macrostates: Classical, Squamoid, Squamous and EMT-like. These macrostates coexisted within individual tumours, varied between patients and were recovered across independent cohorts. They were associated with clinical outcomes, with Classical and Squamous defining a prognostic axis with the most favourable and adverse outcomes, respectively. Treatment was associated with reduced Squamoid and increased EMT-like tumour-cell proportions. Within individual macrostates, distinct transcriptional programs showed different drug responses. Analysis of treatment-induced pathways identified ATF3 as a candidate modulator of drug response. Pharmacological induction of ATF3 reduced cytotoxic responses to standard-of-care chemotherapies while enhancing cytotoxic responses to daraxonrasib.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "",
+  "score": 1.91
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.03.770939v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.03.770939v1?rss=1",
+  "title": "Znf683 links innate-like T cell differentiation to immune surveillance against liver metastasis",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.03.770939v1?rss=1",
+  "abstract": "Innate-like T cells (ILTCs) are specialized T cell subsets that bridge innate and adaptive immunity, yet their therapeutic potential in cancer immunotherapy remains largely unexplored compared with conventional T cells. By integrating single-cell RNA-seq and TCR-seq data from liver metastases (LvMet) of patients with colorectal cancer, we show that tumor-infiltrating ILTCs deviate from the classical exhaustion paradigm of conventional T cells: rather than becoming exhausted, they adopt a naive-like phenotype. Differential gene expression analysis, combined with fluorescent lineage tracing in a mouse model of LvMet, identified Znf683 (Hobit), a zinc-finger transcription factor essential for liver ILTC differentiation, whose downregulation is associated with ILTC dedifferentiation in the metastatic microenvironment. Mechanistically, Znf683 remodels the enhancer landscape and restricts chromatin accessibility at naive-associated loci, thereby enforcing ILTC differentiation and tissue residency. We further show that in vivo administration of IL-7 and IL-15 markedly restores Znf683 expression in LvMet-infiltrating ILTCs, whereas genetic ablation of Znf683 largely abolishes the ability of IL-7/IL-15 to promote ILTC differentiation. Collectively, our findings identify Znf683 downregulation as a central defect in tumor-infiltrating ILTCs and demonstrate that restoring Znf683 through IL-7/IL-15 therapy couples ILTC differentiation with immune surveillance to restrict LvMet.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "",
+  "score": 1.33
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.02.770743v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.02.770743v1?rss=1",
+  "title": "Hyperemic-Type Oxygenation Observed in Normal Skin versus Tumor with FLASH Radiotherapy",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.02.770743v1?rss=1",
+  "abstract": "Ultra-high dose rate (UHDR) radiotherapy induces a \"FLASH effect\" characterized by normal tissue sparing and unchanged tumoricidal effects. A significant area of investigation into the mechanism of FLASH sparing has focused on oxygen consumption, a phenomenon characterized by acute decreases in tissue oxygen tension immediately following UHDR deliveries. The present study evaluated post-irradiation reoxygenation trends immediately following the UHDR-induced drop in partial pressure of oxygen (pO2), documenting for the first time a difference in hyperemia between skin and a solid tumor. Radiation-induced oxygen consumption events in normal (skin) and tumor (B16 murine melanoma) tissues were isolated through removal of slowly varying baselines in the background oxygenation patterns. The more rapid oxygen dynamics were then fitted to an empirical model. Transient recovery dynamics were fit to a functional form with a passive diffusion exponential added with an active damped oscillatory recovery component. For samples with toxicity scores, parameters were analyzed for correlation with normal tissue toxicity. |Normal tissue exhibited a clear overshoot in oxygen following irradiation, with the largest observed overshoot occurring between initial oxygen tensions of 10-17.5 mmHg. Tumors exhibited no significant over-recovery trend following UHDR deliveries across multiple initial oxygen tension (pO2) ranges (0-10mmHg: normal tissue minus tumor [NT-TU]=0.458, p=0.03; 10-17.5mmHg: NT-TU=1.745, p<0.0001; 17.5+mmHg: NT-TU=0.825, p<0.0001). The magnitude of over-recovery correlated with initial pO2 (=0.49) and oxygen consumption (=0.59), with significant differences in overshoot between ulcerating and non-ulcerating tissue (p=0.02). These findings are the first recordings of a difference in oxygen recovery kinetics between normal and tumor tissues following UHDR irradiations, with an overshoot response observed at initial oxygen tension levels known to maximize in vivo tissue sparing. Future work may focus on measuring vessel dilation transients following UHDR deliveries to assess microvascular origins of responses to radiation and if this is causal in the FLASH effect.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "",
+  "score": 0.83
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.02.770774v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.02.770774v1?rss=1",
+  "title": "The melanoma IFN\u03b3 gene expression profile maps to a four-cell niche maintained by B cells at the intratumoural melanoma-stroma interface",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.02.770774v1?rss=1",
+  "abstract": "The ten-gene IFN{gamma} gene expression profile (GEP) predicts response to neoadjuvant immunotherapy in melanoma, and can guide prospective treatment selection. However, as a bulk measurement, it lacks cellular and spatial resolution. Here, we used single-cell spatial transcriptomics on 272 samples from 141 primary and metastatic melanoma patients to profile 506,935 cells. Spatial colocalisation and tumour-stroma interface analyses mapped the IFN{gamma}-GEP to a recurrent four-cell niche at the melanoma-stroma interface. Within the niche, IFN{gamma}-responsive melanoma expressed antigen-presentation machinery, IFN{gamma} TAMs expressed lymphocyte-recruiting chemokines, intermediate-exhausted CD8+ T cells expressed effector-associated GZMA, whereas terminally exhausted CD8+ T cells expressed IFNG. Spatial ligand-receptor analysis identified 94 interactions among niche members, including CXCL9-CXCR3-mediated recruitment, CXCL16-CXCR6-associated T-cell positioning and PD-L1/PD-L2-PD-1 inhibitory signalling, suggesting concurrent immune engagement and potentially reactive local inhibition. Intratumoural B-cell infiltration correlated with 23.3-fold greater IFN{gamma} niche density, higher inferred interaction output and higher mean interface IFN{gamma}-GEP scores (0.133 in B-poor versus 0.410 in B-rich cores). After B cell depletion via anti-CD20 therapy, bulk IFN{gamma}-GEP declined in five of six patients, and paired single-cell profiles from three patients showed reduced proportions of IFN{gamma}-responsive melanoma and exhausted CD8+ T cells. In an independent immunotherapy cohort, adding B cell abundance improved response prediction by the IFN{gamma}-GEP, with the highest response rate observed when both measures were high (80%; 4/5 patients). Together, these findings resolve the IFN{gamma}-GEP into a tumour-stroma interface-associated multicellular niche and link its abundance and transcriptional output to B-cell infiltration.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "",
+  "score": 1.11
  }
 }
