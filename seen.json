@@ -24308,5 +24308,65 @@
   "date": "2026-12-05T00:00:00+00:00",
   "type": "Review",
   "score": 1.1
+ },
+ "https://www.nature.com/articles/s41408-026-01668-8": {
+  "guid": "https://www.nature.com/articles/s41408-026-01668-8",
+  "title": "Mantle cell lymphoma: molecular pathogenesis and therapeutic vulnerabilities",
+  "link": "https://www.nature.com/articles/s41408-026-01668-8",
+  "abstract": "Mantle cell lymphoma (MCL) is an aggressive B-cell non-Hodgkin lymphoma characterized by the abnormal proliferation of mature B lymphocytes in the mantle zone of lymph node follicles. It is typically diagnosed at advanced stages and remains largely incurable. The defining genetic hallmark of MCL is the t(11;14)(q13;q32) translocation, leading to constitutive Cyclin D1 (CCND1) overexpression and cell-cycle deregulation; however, this alteration alone does not fully explain disease onset or clinical behavior. Recent advances in molecular profiling reveal a complex and dynamic biology extending beyond CCND1 upregulation, encompassing genomic instability driven by defects in DNA damage response pathways, chronic activation of B-cell receptor signaling, epigenetic remodeling, and large-scale 3D genome reorganization. Metabolic adaptation and interactions with the tumor microenvironment further contribute to immune evasion, disease progression, and therapeutic resistance. Together, these interconnected alterations shape disease heterogeneity and define therapeutic vulnerabilities in MCL. This review synthesizes current knowledge on the evolving pathophysiology of MCL, highlighting the molecular mechanisms underlying disease progression and therapeutic response.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-05T00:00:00+00:00",
+  "type": "Review Article",
+  "score": 1.0
+ },
+ "https://www.nature.com/articles/s41467-026-79748-3": {
+  "guid": "https://www.nature.com/articles/s41467-026-79748-3",
+  "title": "Foundation model-powered computer-aided multi-task histopathological diagnosis for female breast cancer in an international multicenter study",
+  "link": "https://www.nature.com/articles/s41467-026-79748-3",
+  "abstract": "AI-assisted breast cancer (BCa) diagnosis shows promise, but its clinical translation is constrained by limited task-specific multicenter validation, fragmented single-task systems, and limited evidence of pathologist benefit. We develop and evaluate BCa computer-aided diagnosis system (BCaCAD), a pathology foundation model-based system integrating epithelial-region delineation, tumor subtyping, and grading. BCaCAD is trained on 994 patients and validated on seven external datasets from Eastern and Western populations (n\u2009=\u20091563). We compare performance of BCaCAD, pathologists, and a BCaCAD-assisted strategy. Here we show that BCaCAD achieves macro-AUCs of 0.968 for tumor subtyping, 0.736 for invasive grading, and 0.775 for non-invasive grading. With BCaCAD assistance, Kappa values improve for subtyping (0.81 to 0.86 for freshmen; 0.73 to 0.84 at non-academic center) and grading. Misdiagnoses decrease by 0.88% for subtyping and 4.16% for grading. Integrating BCaCAD into clinical workflows enhances the diagnostic performance of pathologists with less than 10 years\u2019 experience and reduces misdiagnoses. The current artificial intelligence (AI) assisted breast cancer (BCa) diagnosis lack adequate validation for practical clinical implementation. In here, the authors show that BCa Computer-aided Diagnosis (BCaCAD) System could improve diagnostic performance and reduce misdiagnosis in patients with BCa.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-05T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.54
+ },
+ "https://www.nature.com/articles/s41698-026-01810-6": {
+  "guid": "https://www.nature.com/articles/s41698-026-01810-6",
+  "title": "Clinicopathological and molecular characteristics of invasive lobular carcinoma: focus on PIK3CA/AKT1/PTEN alterations and HER2 mutations",
+  "link": "https://www.nature.com/articles/s41698-026-01810-6",
+  "abstract": "Invasive lobular carcinoma (ILC) is a distinct histologic subtype of breast cancer with unique clinicopathological and genomic features. This study comprehensively characterized the clinicopathological and genomic features of 412 primary ILC cases diagnosed between 2018 and 2024, focusing on PIK3CA/AKT1/PTEN pathway alterations and HER2 mutations, with independent validation in 182 METABRIC ILCs. The cohort was predominantly classic ILC (63.11%, 260/412) and HR+/HER2\u2013 (80.58%, 332/412), with low sTILs and a low pCR rate (4.84%, 3/62). PIK3CA/AKT1/PTEN alterations were present in 51.70% (213/412) of cases, most frequent in HR+/HER2\u2013 tumors and least in the HR+/HER2+ subgroup; all pathway-mutated triple-negative ILCs (TN-ILCs) were of the luminal androgen receptor (LAR) subtype. Multiple alterations within the pathway were detected in 14.08% (58/412) of cases. HER2 mutations were detected in 14.81% (61/412) of ILC cases, significantly higher than in invasive breast cancer of no special type (IBC-NST), predominantly clustered in the tyrosine kinase domain, and associated with older age, pleomorphic histology, HR+/HER2+ status, and HER2-low expression. HER2 mutations were enriched in LAR and TN-ILCs. Our head-to-head comparison with IBC-NST reveals differential HER2 mutation distribution and identifies novel enrichments of PIK3CA/AKT1/PTEN and HER2 mutations in LAR and TN-ILC subtypes. These hypothesis-generating findings provide a genomic rationale for future therapeutic exploration.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-05T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.93
+ },
+ "https://www.nature.com/articles/s41598-026-77086-4": {
+  "guid": "https://www.nature.com/articles/s41598-026-77086-4",
+  "title": "Multi-parametric MRI dataset construction and comparative evaluation of deep learning models for early endometrial cancer staging",
+  "link": "https://www.nature.com/articles/s41598-026-77086-4",
+  "abstract": "Early and accurate staging of endometrial cancer (EC) is important for treatment planning and prognostic assessment. Although magnetic resonance imaging (MRI) is the principal imaging modality for evaluating local tumor extent, many previous artificial intelligence studies have focused on individual MRI sequences or model-specific applications, limiting direct comparison across architectures and imaging inputs. In this study, we constructed a standardized, de-identified multi-parametric MRI (mpMRI) dataset comprising 3,731 images from 469 patients, including an internal training and validation cohort of 418 patients and an independent external testing cohort of 51 patients from a different institution and scanner platform. ResNet-34, EfficientNet-B0, and Swin Transformer-Tiny were comparatively evaluated for image-level binary classification of International Federation of Gynecology and Obstetrics stage IA versus stage IB using individual T2sag, T2ax, and DWIax datasets, as well as a dataset-level sequence-pooled setting in which images from the three sequences were processed independently by the same model. Dataset partitioning was performed at the patient level to prevent overlap among the training, validation, and external testing cohorts. An additional exploratory six-class analysis was conducted to characterize the separability and confusion patterns of the combined stage\u2013sequence categories; this auxiliary analysis was not regarded as a clinical staging endpoint. In the clinically motivated image-level FIGO IA-versus-IB classification task, EfficientNet-B0 achieved its best performance on T2sag images, with an image-level accuracy of 0.910. Because no patient-level aggregation was performed, this image-level accuracy should not be interpreted as patient-level FIGO staging accuracy. Across the evaluated architectures, T2sag consistently provided the strongest classification performance, whereas T2ax showed the greatest performance limitation, particularly for stage IB classification. These findings indicate that sagittal T2-weighted imaging may provide particularly informative anatomical features for assessing myometrial invasion. This study provides a standardized mpMRI dataset and a reproducible image-level benchmarking reference that may support the future development and validation of patient-level AI methods for early EC staging. The processed dataset, trained models, and source code are publicly available at: https://github.com/LxiangFeng/Multi-Parametric-EC-MRI.git",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-05T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.52
+ },
+ "https://www.nature.com/articles/s41408-026-01675-9": {
+  "guid": "https://www.nature.com/articles/s41408-026-01675-9",
+  "title": "FISH versus genome sequencing for classification and risk stratification of multiple myeloma in clinical practice",
+  "link": "https://www.nature.com/articles/s41408-026-01675-9",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-05T00:00:00+00:00",
+  "type": "Editorial",
+  "score": 0.51
+ },
+ "https://www.nature.com/articles/s41416-026-03675-9": {
+  "guid": "https://www.nature.com/articles/s41416-026-03675-9",
+  "title": "Liquid biopsy enables active surveillance without tissue biopsy for surgically complex localised neuroblastoma in infants up to 18 months: a prospective multicentre study",
+  "link": "https://www.nature.com/articles/s41416-026-03675-9",
+  "abstract": "Expectant observation is standard for small infantile neuroblastomas, but expanding it to larger, anatomically complex (International Neuroblastoma Risk Group [INRG] L2) tumours is restricted to avoid overlooking MYCN amplification (MNA). We investigated whether a liquid biopsy-guided strategy could safely expand surveillance to this higher-risk cohort by non-invasively excluding MNA. In the prospective JN-L-16 study, we enrolled infants (\u2009&lt;\u200918 months) with localised neuroblastoma (INRG L1/L2). MYCN status was determined solely via serum-based quantitative PCR. Patients classified as non-MNA by the serum-based assay underwent active surveillance without initial tumour tissue sampling. The primary endpoint was progression-free survival (PFS) (UMIN000019894). All 46 enrolled patients were non-MNA via liquid biopsy. Forty-one patients (89%) avoided surgical or cytotoxic intervention, with 38 demonstrating tumour regression or stabilisation. The 1-year PFS was 86.8% (95% confidence interval [CI]: 75.5%\u201394.9%), significantly exceeding the historical benchmark (p\u2009=\u20090.046). Although six patients experienced progression, all were salvaged or underwent spontaneous regression. The 1-year overall survival was 100%. These findings support the feasibility of using serum-based MYCN assessment to guide active surveillance in carefully selected infants with localised NB, including those with L2 tumours. This approach may reduce surgical and cytotoxic intervention while allowing timely intervention for early progression.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-05T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.77
  }
 }
