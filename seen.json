@@ -9539,16 +9539,6 @@
   "type": "Article",
   "score": 1.0
  },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)00945-1?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)00945-1?rss=yes",
-  "title": "Identification of the tendon/ligament stem cell in mice and humans",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)00945-1?rss=yes",
-  "abstract": "The tendon/ligament stem cell is identified, and dysregulation of differentiation in this cell is shown as a mechanism contributing to lumbar spinal stenosis.",
-  "source": "Cell",
-  "date": "2026-09-07T00:00:00+00:00",
-  "type": "Article",
-  "score": 0.3
- },
  "https://www.cell.com/cell/fulltext/S0092-8674(26)00944-X?rss=yes": {
   "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)00944-X?rss=yes",
   "title": "Glycocalyx-edited mesenchymal stem/stromal cell therapy in advanced osteoporosis",
@@ -24368,5 +24358,25 @@
   "date": "2026-12-05T00:00:00+00:00",
   "type": "Article",
   "score": 0.77
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.02.770854v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.02.770854v1?rss=1",
+  "title": "Lineage tracing reveals sustained growth arrest and therapy resistance of post-hypoxia GBM cells via KDM3A mediated H3K9me2 remodeling",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.02.770854v1?rss=1",
+  "abstract": "Glioblastoma (GBM) invariably recurs after therapy. A major contributing factor is tumor hypoxia, but the mechanisms are unclear and long-term cell fate of hypoxic GBM cells has not been mapped. Here, we designed a genetic hypoxia-lineage reporter to track hypoxia-exposed cells during GBM expansion and relapse. We show that both hypoxic and post-hypoxic cells sustain growth-arrest and DNA repair-competent state, but different regulatory mechanisms are engaged involving oxygen sensitive demethylase KDM3A and H3K9me2 modeling. Although KDM3A is induced in hypoxic GBM cells, its enzymatic activity requires oxygen, leading to biphasic H3K9me2 remodeling - H3K9me2high in hypoxic zone (KDM3A inactive) and H3K9melow in post-hypoxia (KDM3A active). Lineage tracing further revealed distinct migratory and immune-evasive phenotypes during hypoxia to post-hypoxia transition, with morphological transformation from rounded shape to fusiform alignment in chain migration, spatially shunning tumor-associated myeloid cells and cytotoxic T cells, and transcriptional shifts featuring chemotaxis, ECM remodeling, and immunosuppression. We further show that a subpopulation of post-hypoxic GBM cells can escape radiotherapy and contribute to GBM relapse by re-entering cell cycle. Pharmacological inhibition of KDM3A could reverse epigenetic reprogramming and enhance radio-sensitivity of post-hypoxia GBM cells by reawaking them from growth-arrested state while weakening DNA-repair and immune-evasion capability. Importantly, combined therapy of KDM3A inhibition with irradiation significantly reduced tumor burden. Collectively, our studies establish H3K9me2 as a sensitive histone mark that distinguishes hypoxic from post-hypoxic GBM cells and unveil a KDM3A driven epigenetic mechanism that maintains post-hypoxic GBM cells in a growth-arrested but DNA repair-competent and immune-evasive state. KDM3A is a promising target to sensitize GBM to standard therapy by erasing the 'post-hypoxia memory' and reawakening hypoxia-exposed GBM cells from quiescence but therapy-resistant state.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-05T00:00:00+00:00",
+  "type": "",
+  "score": 2.22
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.01.769934v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.01.769934v1?rss=1",
+  "title": "Pan-cancer single-cell atlas defines cellular modules and exhausted CD8\u207a T-cell coupling in tumour microenvironments",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.01.769934v1?rss=1",
+  "abstract": "Cellular modules describe groups of cell states whose proportions co-vary across tumours. Establishing reproducible modules requires a source-traceable atlas and explicit assessment of capture, annotation and factorisation choices. We assembled linked resources spanning a discovery collection of 4,676,787 cells from 54 GEO series and 1,322 samples, a uniformly reprocessed atlas of 4,720,931 cells from 72 sources, a 3.35-million-cell non-malignant tumour microenvironment (TME) view, and a reference of 1,974,309 cells in 44 identities. We used these resources to audit composition-based module discovery and identify reproducible cell-state combinations. Source composition, frequency scaling, rank selection, network membership and annotation granularity each affected module content. An endothelial-pericyte module recovered the expected anatomical pairing in spatial transcriptomic data, with partial support from cell-resolved imaging. Curated re-annotation of 276,787 T cells identified a module centred on exhausted, tumour-reactive CD8+ T cells (Tex), linked separately to FOXP3+ regulatory T cells (Treg) and CXCL13+ peripheral-helper-like CD4+ T cells (Tph). The two CD4+ partners did not co-vary with each other. This configuration recurred in the separately built TME identity reference, was retained after removal of any contributing source, and was re-discovered de novo in two cohorts not used for discovery (pooled patient-level Spearman rho = 0.53, 95% CI 0.17 to 0.76). The Treg-Tex correlation was absent in adjacent normal lung. A bulk Treg x Tex readout was not associated with immunotherapy response in two held-out cohorts, and the Tph partner was not separable in bulk RNA. Together, the atlas and audit define the conditions under which composition modules recur and resolve a Tex-centred combination with independently varying regulatory and helper partners. The atlas registry and analysis code provide a framework for subsequent spatial and clinical tests.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-05T00:00:00+00:00",
+  "type": "",
+  "score": 1.28
  }
 }
