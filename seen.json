@@ -24378,5 +24378,55 @@
   "date": "2026-12-05T00:00:00+00:00",
   "type": "",
   "score": 1.28
+ },
+ "https://www.nature.com/articles/s41419-026-09478-3": {
+  "guid": "https://www.nature.com/articles/s41419-026-09478-3",
+  "title": "Methionine metabolism restriction suppresses pancreatic ductal adenocarcinoma via modulating cell cycle and mitochondrial homeostasis",
+  "link": "https://www.nature.com/articles/s41419-026-09478-3",
+  "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is a highly lethal malignancy with dismal prognosis and limited treatment options. Homozygous deletion of methylthioadenosine phosphorylase (MTAP) occurs in 15\u201340% of PDAC cases, and methionine adenosyltransferase 2A (MAT2A) exhibits synthetic lethality with MTAP loss, representing a promising therapeutic target. Here, we demonstrate that MAT2A inhibition or methionine restriction suppresses PDAC cell proliferation, induces apoptosis, and restrains tumor progression in multiple orthotopic models. Mechanistically, MAT2A interacts with KLF15 and undergoes KPNB1-mediated nuclear translocation, and nuclear MAT2A coordinates cell cycle progression and mitochondrial homeostasis by epigenetically regulating CDK4/6 and POLRMT expression. Notably, MAT2A inhibition synergistically enhances the anti-tumor efficacy of gemcitabine in PDAC. Our study defines the oncogenic role of MAT2A in PDAC, providing preclinical evidence for MAT2A-targeted therapy, alone or in combination with chemotherapy.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-06T00:00:00+00:00",
+  "type": "Article",
+  "score": 2.88
+ },
+ "https://www.nature.com/articles/s41420-026-03440-0": {
+  "guid": "https://www.nature.com/articles/s41420-026-03440-0",
+  "title": "USP32 promotes hepatocellular carcinoma immune evasion by deubiquitinating Rab42 to activate ESCRT-mediated membrane repair and E2F signaling",
+  "link": "https://www.nature.com/articles/s41420-026-03440-0",
+  "abstract": "Hepatocellular carcinoma (HCC) frequently evades immune surveillance, but the underlying mechanisms remain incompletely understood. Here, we identify the deubiquitinase USP32 as a critical promoter of immune evasion in HCC. Integrated analysis of RNA sequencing data from murine models and TCGA-LIHC revealed marked USP32 upregulation, correlating with immunosuppressive signatures. Functional studies demonstrated that USP32 deubiquitinates and stabilizes the small GTPase Rab42. This action triggers the activation of the endosomal sorting complex required for transport (ESCRT), enhancing plasma membrane repair capacity in HCC cells. Furthermore, Rab42 activates E2F signaling, driving cell cycle progression. Crucially, this USP32/Rab42/ESCRT axis shields HCC cells from cytotoxic T lymphocyte (CTL)-mediated killing. Silencing USP32 impaired membrane repair, attenuated E2F signaling, sensitized tumors to CTL attack, and suppressed tumor growth in vivo, whereas Rab42 overexpression reversed these effects. Our work unveils a novel mechanism whereby USP32 coordinates enhanced membrane repair and cell cycle progression through Rab42 to foster an immune-evasive microenvironment, positioning the USP32/Rab42 axis as a promising therapeutic target for HCC.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-06T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.46
+ },
+ "https://www.nature.com/articles/s41598-026-83481-8": {
+  "guid": "https://www.nature.com/articles/s41598-026-83481-8",
+  "title": "Pathology foundation models for real-world generalization: a benchmark study on lung and colorectal cancer with a large multi-institutional cohort from China",
+  "link": "https://www.nature.com/articles/s41598-026-83481-8",
+  "abstract": "Pathology foundation models (PFMs) have advanced rapidly, enabling effective feature extraction from large-scale whole-slide images (WSIs) and fine-tuning for downstream tasks, yet existing benchmarks remain limited, particularly in evaluating out-of-distribution (OOD) generalization. We benchmarked four state-of-the-art (SOTA) PFMs as feature extractors\u2014UNI, Prov-GigaPath, Virchow2, and CTransPath\u2014along with ResNet50, all coupled to the clustering-constrained attention multiple instance learning (CLAM) classifier. We constructed four tumor classification tasks using 11,671 WSIs from five hospitals in China\u2014representing the largest Chinese pathology cohort of lung and colorectal cancers for PFM benchmarking to date\u2014spanning five different scanner models, while including 2,369 WSIs from The Cancer Genome Atlas (TCGA) solely as an auxiliary test set. Model evaluation included performance metrics, confusion matrices, and attention heatmap analysis. While PFM models performed comparably well on hold-out tests\u2014outperforming ResNet50\u2014their performance declined as the OOD challenge increased, with performance disparities becoming more pronounced. Performance varied substantially across tasks\u2014even on WSIs from the same organ\u2014emphasizing the necessity of task-specific benchmarking for selecting the most suitable PFM. Performance degradation was most pronounced for rare tumor subtypes, benign lesions, adjacent non-tumor tissue, and non-neoplastic conditions. These limitations may lead to diagnostic errors in real-world practice. Although all models attended to key pathological regions, a comparative analysis of CLAM attention heatmaps revealed varying spatial attention patterns across different frozen PFM representations in terms of intensity, coverage, and localization agreement with pathologist annotations. Future models require diverse data and clinically realistic benchmarks. Pathologist-supervised human-in-the-loop approaches may bridge current gaps and expedite clinical AI adoption in pathology.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-06T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.6
+ },
+ "https://www.nature.com/articles/s41598-026-82289-w": {
+  "guid": "https://www.nature.com/articles/s41598-026-82289-w",
+  "title": "Proteome-wide screening identifies Skp as a suppressor of the liquid-to-solid transition of p53 condensates",
+  "link": "https://www.nature.com/articles/s41598-026-82289-w",
+  "abstract": "Aberrant liquid-to-solid condensate transitions drive diseases including neurodegeneration and cancer, yet molecules that selectively suppress this transition without disrupting functional condensates remain elusive. Here, motivated by the observation that crude E. coli extract inhibits aggregation of the tumor suppressor p53, we screened the E. coli proteome through a stepwise framework combining chromatographic fractionation, microscopy, turbidity assays, and shotgun proteomics, and identified Skp, an E. coli chaperone that co-phase separates with p53 and effectively suppresses its transition to solid aggregates. Titration assays and molecular docking simulations suggest that Skp sequesters the aggregation-prone regions of p53 within its tentacle domain, thereby blocking aberrant aggregation while preserving condensate integrity. Skp suppressed Sup35 but not FUS aggregation, and the related chaperone prefoldin did not prevent p53 aggregation, suggesting target-specific suppression rather than a consequence of co-phase separation. This screening framework provides a generalizable strategy for identifying condensate regulators and aggregation suppressors across diverse proteomes.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-06T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.1
+ },
+ "https://www.nature.com/articles/s41416-026-03674-w": {
+  "guid": "https://www.nature.com/articles/s41416-026-03674-w",
+  "title": "Non-invasive prognostic biomarkers in ALK-rearranged NSCLC under first-line ALK-TKI therapy",
+  "link": "https://www.nature.com/articles/s41416-026-03674-w",
+  "abstract": "ALK tyrosine kinase inhibitors have markedly improved the outcomes of ALK-positive non-small cell lung cancer (NSCLC) patients. Here, we explore the clinical utility of liquid biopsies (LBs) for the management of these patients. We conducted an open-label, single-arm, phase II multicenter clinical trial (NCT04223596) including 30 ALK-positive NSCLC patients treated with brigatinib. Tumor tissue and LB fractions were analyzed. Clinical endpoints included overall response rate (ORR), progression-free survival (PFS), and overall survival (OS). The ORR was 90.0%. ALK fusion variants were detected in all tumor samples, predominantly variants 1 and 3. LB identified concordant variants and additional fusions. At baseline, elevated ctDNA levels (\u2009&gt;\u20091% MAF) correlated with significantly worse outcomes (HR-PFS:9.3, 95%CI 1.6\u201353; HR-OS:6.9, 95%CI 1.2\u201339). Similarly, high platelet counts (\u2009&gt;\u2009400\u00d710\u2079/L) were associated with inferior survival (HR-PFS:4.2, 95%CI 1.5\u201312; HR-OS:4.2, 95%CI 1.4\u201313). TP53 pathogenic variants were frequent (43%) and associated with a trend towards shorter survival. At disease progression, 28.6% of samples carried secondary ALK mutations, although no actionable resistance alterations were detected. LB proved a valuable complement to tissue-based testing, enabling detection of fusion variants and co-occurring alterations. ctDNA and hematological parameters emerged as robust non-invasive biomarkers to refine risk stratification.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-06T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.4
  }
 }
