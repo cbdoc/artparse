@@ -24508,5 +24508,315 @@
   "date": "2026-12-07T00:00:00+00:00",
   "type": "Article",
   "score": 0.85
+ },
+ "https://www.nature.com/articles/s43018-026-01295-z": {
+  "guid": "https://www.nature.com/articles/s43018-026-01295-z",
+  "title": "Fibroblast-driven PDAC metabolism",
+  "link": "https://www.nature.com/articles/s43018-026-01295-z",
+  "abstract": "Nutrient scavenging supports cancer cell survival across diverse microenvironments, yet nutrient acquisition mechanisms remain unknown. A study shows that cancer-associated fibroblasts transfer membrane lipids to tumor cells via anoctamin 6-mediated trogocytosis, revealing a potential target to starve tumor cells and limit immune evasion.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "News & Views",
+  "score": 1.18
+ },
+ "https://www.nature.com/articles/s43018-026-01250-y": {
+  "guid": "https://www.nature.com/articles/s43018-026-01250-y",
+  "title": "Predicting ADC response beyond target expression",
+  "link": "https://www.nature.com/articles/s43018-026-01250-y",
+  "abstract": "With the rapid clinical development of antibody\u2013drug conjugates (ADCs), there is increasing demand for response biomarkers. A study now identifies mutant NF1 as a predictive biomarker of sensitivity to the payload of a tubulin inhibitor-based ADC, highlighting the importance of the payload in guiding the selection of ADCs.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "News & Views",
+  "score": 1.17
+ },
+ "https://www.nature.com/articles/s43018-026-01274-4": {
+  "guid": "https://www.nature.com/articles/s43018-026-01274-4",
+  "title": "Tertiary lymphoid structures require immune functionality for immunotherapy benefit",
+  "link": "https://www.nature.com/articles/s43018-026-01274-4",
+  "abstract": "Mature tertiary lymphoid structures (TLSs) are linked to improved responses to immune checkpoint blockade, but not all TLS-positive tumors benefit. Data from the REGOMUNE phase 2 trial show that responses to regorafenib plus avelumab were linked to effective antigen presentation, stem-like T cell niches and early systemic immune remodeling, suggesting that TLS function may be as important as TLS structure.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Research Briefing",
+  "score": 1.59
+ },
+ "https://www.nature.com/articles/s43018-026-01233-z": {
+  "guid": "https://www.nature.com/articles/s43018-026-01233-z",
+  "title": "NF1 modulates microtubule repair and sensitivity to antibody\u2013drug conjugates",
+  "link": "https://www.nature.com/articles/s43018-026-01233-z",
+  "abstract": "Antibody\u2013drug conjugates (ADCs) have transformed cancer therapy but the determinants of their differential activity among recipients remain poorly understood, especially in breast cancer, where several ADCs share the same target but differ in payloads. NF1 is a tumor suppressor best characterized as a RAS pathway inhibitor. Integrating participant data, in vitro and in vivo models and biochemistry, we show that NF1 loss sensitizes cancer cells to T-DM1 (the first approved breast cancer ADC) through a RAS-independent role in microtubule dynamics and repair. NF1 functions as a bona fide microtubule-associated protein enhancing intratubular repair; its loss induces mitotic defects and aneuploidy. Clinically, NF1 loss correlates with increased T-DM1 sensitivity in individuals across Europe and the USA, defining NF1 as an ADC payload-associated predictive biomarker. Mazzarella and colleagues demonstrate that NF1 is a microtubule-associated protein and its loss can sensitize cancer cells to the antibody\u2013drug conjugate T-DM1 through a RAS-independent function.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.71
+ },
+ "https://www.nature.com/articles/s43018-026-01293-1": {
+  "guid": "https://www.nature.com/articles/s43018-026-01293-1",
+  "title": "Tumor-draining lymph nodes at the crossroads of antitumor immunity and metastases",
+  "link": "https://www.nature.com/articles/s43018-026-01293-1",
+  "abstract": "Tumor-draining lymph nodes (tdLNs) are the first lymphoid sites exposed to tumor-derived antigens, cells and inflammatory signals, positioning them at the crossroads of anticancer immunity, immune tolerance and lymphatic metastasis. In this Review, we examine the tumor\u2013tdLN axis, highlighting how lymphatic architecture, dendritic cell trafficking and antigen cross-presentation shape cytotoxic T cell priming and immune memory. tdLNs are organs where immunological decisions are made, shaping systemic anticancer immunity and therapeutic outcome. The state of tdLNs, whether immune-activating or suppressive, has direct implications for clinical decision-making, intersecting with surgical practice and immunotherapy, including immune checkpoint blockade and neoadjuvant strategies. In this Review, Padera and colleagues provide an overview of tumor-draining lymph nodes as sites at the interface between anticancer immune responses and metastatic cancer dissemination, discussing related clinical implications in the immunotherapy era.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Review Article",
+  "score": 1.28
+ },
+ "https://www.nature.com/articles/s41568-026-01013-y": {
+  "guid": "https://www.nature.com/articles/s41568-026-01013-y",
+  "title": "Publisher Correction: Recent advances in therapeutic cancer vaccines",
+  "link": "https://www.nature.com/articles/s41568-026-01013-y",
+  "abstract": "Nature Reviews Cancer, Published online: 07 December 2026; doi:10.1038/s41568-026-01013-y Publisher Correction: Recent advances in therapeutic cancer vaccines",
+  "source": "Nature Reviews Cancer",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "",
+  "score": 0.93
+ },
+ "https://www.nature.com/articles/s41568-026-01011-0": {
+  "guid": "https://www.nature.com/articles/s41568-026-01011-0",
+  "title": "Decoding cancer cell states with single-cell multiomics",
+  "link": "https://www.nature.com/articles/s41568-026-01011-0",
+  "abstract": "In this Tools of the Trade, Victoire Gu\u00e9roult describes the development and use of OneCell CUT&amp;Tag, a single-cell multiomic approach that integrates cell-surface marker profiling with transcriptomic and epigenomic analysis in the same cell, providing a powerful framework for studying tumour initiation, cell-state plasticity and metastatic progression in low-input clinical specimens.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Tools of the Trade",
+  "score": 0.99
+ },
+ "https://www.nature.com/articles/s41568-026-00998-w": {
+  "guid": "https://www.nature.com/articles/s41568-026-00998-w",
+  "title": "Overcoming the barriers to clinical translation of engineered extracellular vesicle therapeutics in cancer",
+  "link": "https://www.nature.com/articles/s41568-026-00998-w",
+  "abstract": "Extracellular vesicles (EVs) are nanoscale, membrane-enclosed particles ubiquitously present in bodily fluids and tissues. Their ability to transport a plethora of different cargos, including proteins, DNA, RNA, lipids and metabolites, through complex tissue microenvironments and deliver these to recipient cells makes them attractive candidates as therapeutic agents in a wide range of diseases, including cancer. There are several ways in which EVs could be used as anticancer agents, including through the delivery of therapeutics, acting as decoys to sequester pro-tumorigenic factors, modifying the extracellular matrix, and presenting tumour antigens to stimulate immune responses, either alone or in combination with other therapeutic approaches. Their clinical translation, however, is impeded by challenges in manufacturing, scalability, pharmacokinetics and regulatory frameworks. In this Roadmap, we will summarize the myriad opportunities offered by EVs in cancer treatment, highlighting barriers to their development, and propose several ways in which these challenges can be overcome so that the translational potential of EVs in cancer treatment can be achieved. Engineered extracellular vesicles can deliver therapeutics, act as decoys to sequester pro-tumorigenic factors, modify the extracellular matrix and present tumour antigens to stimulate immune responses. In this Roadmap, Rohde et al. outline the barriers and potential solutions to the development of extracellular vesicles as a cancer treatment.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Roadmap",
+  "score": 1.05
+ },
+ "https://www.nature.com/articles/s41419-026-09489-0": {
+  "guid": "https://www.nature.com/articles/s41419-026-09489-0",
+  "title": "Host sex shapes tumour-cell therapeutic signalling in skin cancers",
+  "link": "https://www.nature.com/articles/s41419-026-09489-0",
+  "abstract": "Sex differences in cancer therapy response are increasingly recognised, but whether host sex can uncouple therapeutic target engagement from downstream tumour-cell signalling remains poorly understood. Here, we used combined tumour-cell p190RhoGAP silencing and macrophage p110\u03b4PI3K inactivation as a model of tumour-cell/macrophage co-targeting. Using identical tumour cells implanted into male and female mice, we found that intratumoural p190RhoGAP siRNA with p110\u03b4 kinase-inactive macrophage transfer suppressed tumour growth in female hosts, but less effectively than in males. Pharmacological p110\u03b4 inhibition with IC87114 substituted for p110\u03b4 kinase-inactive macrophage transfer in p190RhoGAP siRNA-treated B16 tumours and preserved the lower response magnitude in females, supporting therapeutic relevance and showing that sex-dependent attenuation was not restricted to the macrophage-transfer model. The attenuated female response was observed in BRAF-wild-type melanoma, BRAF(V600E) melanoma and squamous cell carcinoma, but was not due to reduced p190RhoGAP silencing or differential macrophage recruitment. Instead, female tumour-isolated cancer cells showed weaker RhoA-GTP induction, lower PTEN activity, higher Akt phosphorylation and reduced suppression of circulating ATX activity, together with higher residual tumour burden, increased proliferation and reduced apoptosis. Tumour-cell blood burden and lung-vimentin expression were reduced similarly in both sexes, indicating preserved suppression of dissemination-associated endpoints. Ovariectomy restored RhoA activation, ATX inhibition, PTEN activity, Akt suppression and tumour-burden control to a male-like pattern, whereas estradiol replacement re-established the attenuated female response. Fulvestrant, but not ER\u03b2- or GPER-blockade, reversed estradiol-dependent attenuation, reduced tumour-cell ATX expression, restored RhoA\u2013PTEN signalling and suppressed estradiol-induced PI3K\u03b1 activity and active/non-phosphorylated \u03b2-catenin. These findings reveal that ovarian hormones limit primary tumour responses to combined p190RhoGAP and p110\u03b4PI3K targeting by attenuating fulvestrant-sensitive RhoA\u2013ATX\u2013PTEN\u2013Akt signalling and engaging a parallel, potentially counterbalancing tumour-cell&nbsp;PI3K\u03b1\u2013\u03b2-catenin-associated programme, while preserving dissemination-associated effects. More broadly, equivalent target engagement may not translate into equivalent therapeutic signalling in male and female hosts when host-sex-dependent cues reshape downstream pathway responses.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.35
+ },
+ "https://www.nature.com/articles/s41571-026-01241-z": {
+  "guid": "https://www.nature.com/articles/s41571-026-01241-z",
+  "title": "Claudin 18.2-directed ADCs: from biomarker positivity to treatment selection",
+  "link": "https://www.nature.com/articles/s41571-026-01241-z",
+  "abstract": "Two phase III trials have demonstrated the efficacy of two different claudin 18.2-directed antibody\u2013drug conjugates (ADCs) in patients with previously treated gastric or gastro-oesophageal cancers. However, the differing assays and expression thresholds used for patient selection raise questions on how biomarker results should guide treatment eligibility, agent selection and sequencing.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Comment",
+  "score": 1.42
+ },
+ "https://www.nature.com/articles/s42003-026-11393-4": {
+  "guid": "https://www.nature.com/articles/s42003-026-11393-4",
+  "title": "The conjunction of ribosomal protein L27A and cGAS leading to SCD1 mediated ferroptosis in meningioma",
+  "link": "https://www.nature.com/articles/s42003-026-11393-4",
+  "abstract": "The high-grade meningioma lacks effective therapeutics largely due to the enigmatic molecular mechanism of tumor malignancy and microenvironment. In this study, we leveraged single-cell transcriptome analysis to dissect the malignancy spectrum of meningiomas, encompassing 10 diverse samples ranging from low to high grade, in situ and metastatic lung tumors. We identified that ribosomal protein L27A (RPL27A) acts as a tumor suppressor, with its expression decreased along with meningioma malignancy. RPL27A inhibited the key enzyme stearoyl-CoA desaturase 1 (SCD1) in lipid metabolism, thereby inducing iron death by reducing monounsaturated fatty acids (MUFAs). Mechanistically, RPL27A triggered the type I interferon signaling through binding to cyclic GMP-AMP synthase (cGAS), leading to the up-regulation of Interferon \u03b2 (IFN\u03b2). IFN\u03b2 enhanced the expression of tripartite motif containing 22 (TRIM22), an E3 ubiquitin protein ligase, increasing the cellular ubiquitination level and thereby inhibiting SCD1. Further, RPL27A overexpression in tumor cells enhanced NK-cell cytotoxicity, leading to increased Interferon \u03b3 (IFN\u03b3) secretion. In turn, IFN\u03b3 further enhancing the cytotoxicity against meningioma cells by inhibiting SCD1. This study delineated a distinctive therapeutic avenue for meningioma, highlighting the potential of RPL27A overexpression or SCD1 inhibition, augmented by the immune response of NK cells. Ribosomal protein PL27A induces ferroptosis in meningioma via suppression of stearoyl-CoA desaturase 1 (SCD1), a key enzyme in lipid metabolism. These findings nominate the RPL27ASCD1 axis as a druggable target for meningioma therapy",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.41
+ },
+ "https://www.nature.com/articles/s41418-026-01944-x": {
+  "guid": "https://www.nature.com/articles/s41418-026-01944-x",
+  "title": "RUNX3 orchestrates a TP53- and MYC-dependent transcriptional switch to control gastric cancer metastasis",
+  "link": "https://www.nature.com/articles/s41418-026-01944-x",
+  "abstract": "Developmental transcriptional programs are often reactivated during metastasis. Yet how transcription factors crosstalk to regulate metastatic progression remains poorly defined. Here we report an unappreciated interplay between developmental transcription factor RUNX3 and tumor suppressor TP53 in gastric cancer metastasis, whereby TP53 status specifies RUNX3 binding partners to determine metastatic fate. When p53 is wild-type (WT), RUNX3 reinforces p53-dependent cytostatic and pro-apoptotic pathways while limiting epithelial-to-mesenchymal transition (EMT)-associated responses and metastasis. By contrast, in contexts of TP53 inactivation or hotspot-mutant p53 (as modeled here by R175H and R273H), RUNX3 switches into a pro-metastatic co-regulator that engages MYC to drive TGF\u03b2-dependent EMT-associated programs and metastasis. This p53\u2013RUNX3\u2013MYC interplay suggests that the consequences of RUNX inhibition depend on p53 status. Indeed, pharmacologic RUNX inhibition selectively suppressed metastatic phenotypes in contexts of TP53 inactivation or hotspot-mutant p53 while producing opposite effects in a p53WT context. Collectively, our findings define how a developmental transcription factor is conditionally co-opted to drive gastric cancer metastasis and support genotype-guided targeting of RUNX complexes in advanced disease.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.4
+ },
+ "https://www.nature.com/articles/s41420-026-03491-3": {
+  "guid": "https://www.nature.com/articles/s41420-026-03491-3",
+  "title": "FBXO2 coordinates energetic and biosynthetic reprogramming through PKM2-dependent glycolytic metabolons to drive oral squamous cell carcinoma progression",
+  "link": "https://www.nature.com/articles/s41420-026-03491-3",
+  "abstract": "Oral squamous cell carcinoma (OSCC) is a highly aggressive malignancy with poor prognosis, but the mechanisms driving its progression remain incompletely understood. Here, FBXO2 is identified as a critical orchestrator of metabolic reprogramming that fuels OSCC progression. FBXO2 drives aggressive phenotypes of OSCC cells by enhancing glycolytic flux, an effect mediated by its regulation of the glycolytic metabolon comprising ENO1, PKM2, and LDHA. Mechanistically, FBXO2 promotes assembly and accumulation of these metabolons by directly binding to PKM2. The binding of FBXO2 exerts dual regulation over PKM2 by competitively suppressing STUB1-mediated ubiquitination and degradation to stabilize PKM2, while promoting its dimeric conformation, establishing an abundant pool of dimeric PKM2. This FBXO2-induced dimeric PKM2 exhibits enhanced protein\u2013protein interactions for cytosolic metabolon assembly, and undergoes nuclear translocation to activate HIF-1\u03b1-dependent glycolytic gene transcription, thereby replenishing cytosolic metabolon components. Functionally, the PKM2 dimer-centered metabolon constructed by FBXO2-PKM2 binding coordinates the simultaneous enhancement of glycolytic flux and biosynthesis, ensuring both energy production and anabolic supply to confer a proliferative and metastatic advantage to OSCC cells. Collectively, these findings delineate a crucial mechanism by which FBXO2 modulates metabolic reprogramming, highlighting FBXO2 as a promising therapeutic target for blocking aggressive OSCC progression.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.76
+ },
+ "https://www.nature.com/articles/s41419-026-09422-5": {
+  "guid": "https://www.nature.com/articles/s41419-026-09422-5",
+  "title": "Intercellular transfer of stromal CD44 drives transcriptional reprogramming to promote bone-marrow-mediated resistance in chronic myeloid leukemia",
+  "link": "https://www.nature.com/articles/s41419-026-09422-5",
+  "abstract": "The bone marrow microenvironment and its interactions with chronic myeloid leukemia (CML) are considered key drivers of resistance to standard tyrosine kinase inhibitor-based therapies. Both direct and indirect interactions can activate pro-survival signaling and promote the reprogramming of leukemia cells. However, the precise mechanisms, as well as the specific proteins involved, are not fully understood. Here, we reveal that bone marrow stromal cells (BMSCs) transfer the CD44 protein to leukemia cells through direct cell-cell contact and tunneling nanotubes (TNTs). Stromal CD44 was detected in the plasma membranes and nuclei of leukemia acceptor cells. Moreover, CD44 uptake by leukemia cells was linked to increased expression of genes related to cell adhesion, extracellular matrix organization, cell migration and CD44 itself. Stroma-driven upregulation of CD44 in leukemic cells was associated with activation of the pro-survival ERK/AP-1 and HIF-1\u03b1 pathways as well as stroma-mediated protection from tyrosine kinase inhibitors (TKIs), such as imatinib. Pharmacological targeting of CD44 downstream signaling by inhibiting the ERK/AP-1 and HIF-1\u03b1 as well as the interaction between CD44 and its main ligand, hyaluronic acid, attenuated the CD44-dependent signaling pathways, disrupted stroma-driven protection and sensitized CML cells to imatinib in the bone marrow niche. Taken together, these findings provide new insights into the stroma-mediated resistance associated with the transcriptional reprogramming of leukemic acceptor cells toward a more invasive and resistant phenotype and support targeting of the CD44-HA axis in combination with TKIs as a promising therapeutic strategy.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.07
+ },
+ "https://www.nature.com/articles/s41746-026-03501-9": {
+  "guid": "https://www.nature.com/articles/s41746-026-03501-9",
+  "title": "Artificial intelligence for cancer-related neurological complications from early warning to individualized decision support",
+  "link": "https://www.nature.com/articles/s41746-026-03501-9",
+  "abstract": "Advances in cancer treatment have improved survival, yet neurological complications remain a substantial source of morbidity. These complications involve both the central and peripheral nervous systems, including cancer-related cognitive impairment (CRCI) and chemotherapy-induced peripheral neuropathy (CIPN). As conventional assessments often rely on symptoms that become apparent only after neurological dysfunction has developed, there is growing interest in tools that may support earlier recognition. This narrative review examines how artificial intelligence (AI) has been applied across four areas of care: risk prediction, digital phenotyping, longitudinal monitoring, and individualized decision support. Current studies have combined clinical, imaging, multi-omics, and connectomic data for risk assessment; used speech, language, imaging, and behavioral measures to characterize neurological abnormalities; and modeled symptom trajectories and longer-term outcomes. Other applications include neuroanatomical planning, therapeutic discovery, and rehabilitation stratification. However, the evidence base is still dominated by retrospective, model-development, and proof-of-concept studies. External validation, prospective implementation, and demonstration of patient benefit remain limited. Broader clinical use will therefore depend on multicenter validation, transparent reporting, clinician oversight, and prospective evaluation of clinical impact.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Review",
+  "score": 0.74
+ },
+ "https://www.nature.com/articles/s41598-026-83350-4": {
+  "guid": "https://www.nature.com/articles/s41598-026-83350-4",
+  "title": "Structural analysis of Pim1 kinase with nandrolone decanoate reveals a noncanonical binding mode in the ATP-binding pocket",
+  "link": "https://www.nature.com/articles/s41598-026-83350-4",
+  "abstract": "Pim1 is an oncogenic kinase overexpressed in several cancers, including lymphoma, leukemia, and prostate and colon cancers. Here, we identify nandrolone decanoate (ND) as a potential Pim1-binding ligand through virtual screening and determine its binding mode by X-ray crystallography at 2.0 \u00c5 resolution. In the Pim1\u2013ND complex, ND adopts a non-ATP-mimetic orientation within the ATP-binding pocket that differs from those of previously reported Pim1 ligands. ND is accommodated mainly through van der Waals and alkyl contacts and forms a hydrogen bond with Phe187, whereas it does not form the canonical hydrogen bonds with Lys67 and Glu121. Isothermal titration calorimetry further supported the binding between ND and Pim1 in solution. Our biochemical and structural insights into the Pim1\u2013ND complex provide a basis for investigating and optimizing steroidal scaffolds as Pim1 ATP-site ligands.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.47
+ },
+ "https://www.nature.com/articles/s41467-026-75316-x": {
+  "guid": "https://www.nature.com/articles/s41467-026-75316-x",
+  "title": "Adrenergic signaling orchestrates the recruitment of tumor associated neutrophils to support the progression of clear cell renal cell carcinoma",
+  "link": "https://www.nature.com/articles/s41467-026-75316-x",
+  "abstract": "The kidney is an organ densely innervated by sympathetic nerves, but the role and mechanism of sympathetic nerves in regulating renal tumors remain unclear. In this study conducted with preclinical models in male Balb/c mice and human clinical samples, we find that sympathetic nerves (tyrosine hydroxylase-positive, TH\u207a) promote cancer progression by secreting norepinephrine, which binds to the beta-2 adrenergic receptor on tumor cells. Specifically, we observe increased sympathetic nerve infiltration at the tumor margins of clear cell renal cell carcinoma (ccRCC) in both human specimens and mouse tumor tissues. Enhanced adrenergic signaling in tumor cells promotes the transcriptional upregulation of CXCL2, which in turn recruits tumor-associated neutrophils (TANs) via CXCR2. Mechanistically, adrenergic signaling acts on the beta-2 adrenergic receptor (ADRB2) in tumor cells, promotes the phosphorylation of cAMP response element-binding protein (CREB), and further directly activates the transcription of CXCL2. Surgical denervation of renal perivascular nerves, as well as treatment with the ADRB2 inhibitor (ICI-118551) and CXCR2 inhibitor (SB225002), suppresses adrenergic signaling and inhibits ccRCC progression. This study elucidates the regulatory relationships and molecular mechanisms among sympathetic nerves, renal cancer cells, and TANs, providing insights for the pharmacological and surgical treatment of ccRCC. Axonal infiltration of sympathetic nerves can increase in the tumor microenvironment, affecting tumor progression. Here the authors show that sympathetic nerve synapse infiltration sustains progression of clear cell renal cell carcinoma by favoring infiltration of tumor associated neutrophils through the beta-2 adrenergic receptor/CXCL2 axis.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.01
+ },
+ "https://www.nature.com/articles/s41389-026-00673-7": {
+  "guid": "https://www.nature.com/articles/s41389-026-00673-7",
+  "title": "Androgen receptor inhibitors target Cajal bodies to reprogram RNA regulation in prostate cancer cells",
+  "link": "https://www.nature.com/articles/s41389-026-00673-7",
+  "abstract": "Androgen receptor signalling inhibitors, such as the antiandrogen enzalutamide, are used for advanced prostate cancer that no longer responds to castration alone. The antiandrogen treatment is initially effective but eventually fails as the prostate cancer cells form a resistance to the drugs. While the long-term resistance mechanisms have been elucidated to involve mutations and expression changes in the androgen receptor (AR) pathway and, more recently, phenotypic plasticity, the short-term effects of the treatment contributing to prostate cancer cell survival are not thoroughly studied. Here, we investigated the responses of nuclear RNA-regulatory organelles to antiandrogen treatment. We find that, while nucleoli and paraspeckles remain phenotypically unaffected, Cajal bodies (CBs) undergo significant rearrangement due to antiandrogens. We show that this dispersal of CBs is, surprisingly, uncoupled from AR activity, nor is it a direct consequence of transcriptional or splicing inhibition. Rather, the phenomenon is associated with phosphorylation changes in SMN, a central protein regulating CB integrity. Preliminary results suggest that the response may include RNA expression changes in several snRNAs. Utilizing the Pten heterozygous mouse model, we find that CB number increases during prostate tumorigenesis, and show that levels of key CB proteins Coilin and SMN are elevated in patient tumors. By downregulating these factors, we show that CBs contribute to the survival of prostate cancer cells in response to antiandrogens. Furthermore, we demonstrate that CB integrity shapes the transcriptome of prostate cancer cells, contributing to RNA regulatory and translational pathways, expression of prostate cancer-associated lncRNAs NEAT1 and MALAT, as well as expression of key cancer-associated protein-coding genes such as TP53 and PARP1. In summary, we identify an AR activity-independent effect of antiandrogens that contributes to the treatment response of prostate cancer cells via RNA regulatory pathways and exposes targetable vulnerabilities to support the currently insufficient prostate cancer therapies.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.03
+ },
+ "https://www.nature.com/articles/s41598-026-82758-2": {
+  "guid": "https://www.nature.com/articles/s41598-026-82758-2",
+  "title": "Discovery and validation of a urothelial carcinoma prediction model: a study based on urinary atypical cells and other indicators",
+  "link": "https://www.nature.com/articles/s41598-026-82758-2",
+  "abstract": "Urinary cytology and existing urinary tumor biomarkers have limitations in the non\u2011invasive diagnosis of urothelial carcinoma (UC). Urinary atypical cells (Atyp.C) is a research\u2011grade parameter from the Sysmex UF\u20115000 urine flow cytometer, and its diagnostic value for UC remains insufficiently characterized. This study aimed to evaluate the diagnostic performance of Atyp.C alone and combined with other urinary markers for UC, and to construct and independently validate a predictive nomogram model for assisting UC diagnosis. A retrospective two\u2011campus, two\u2011cohort study was conducted. The discovery cohort included 153 UC patients and 190 Non\u2011UC subjects. The independent validation cohort included 65 UC patients, 81 Non\u2011UC patients, 346 patients with urinary tract stones (UTS), and 142 healthy controls (HCs). Morning urine samples were analyzed on Sysmex UF\u20115000 analyzers to acquire Atyp.C and other urinary parameters; nuclear matrix protein 22 (NMP22) was measured by colloidal gold immunoassay. ROC curve analysis determined the optimal cutoff value of Atyp.C. LASSO regression and multivariate logistic regression were applied to screen predictive variables and build a UC diagnostic nomogram, which was further visualized as an interactive web\u2011based dynamic nomogram. Model performance was assessed via Harrell\u2019s C\u2011index, ROC, calibration curves, calibration slope and intercept, and decision curve analysis (DCA). Twenty\u2011four high\u2011risk urine specimens with elevated Atyp.C were subjected to urine exfoliative cytology for consistency verification. Atyp.C levels were significantly elevated in UC patients compared with Non\u2011UC, UTS and HCs groups (all P\u2009&lt;\u20090.0001). The optimal Atyp.C cutoff value was &gt;\u20090.1 cells/\u00b5L, yielding an AUC of 0.747 in the discovery cohort. Atyp.C exhibited high specificity and strong positive diagnostic value for UC diagnosis. The triple\u2011marker panel combining Atyp.C, NMP22 and urine occult blood (U\u2011OB) improved sensitivity and negative predictive value (NPV), at the cost of decreased specificity. Positive Atyp.C, NMP22 and U\u2011OB status exhibited distinct associations with clinicopathological features in UC. The established nomogram incorporating Atyp.C, NMP22 and U\u2011OB presented good discrimination (Harrell\u2019s C\u2011index\u2009=\u20090.811, bootstrap\u2011corrected C\u2011index\u2009=\u20090.808), with favorable calibration (intercept\u2009\u2248\u20090, slope\u2009\u2248\u20091) in the discovery cohort. Independent validation confirmed favorable discriminatory power for distinguishing UC from Non\u2011UC, UTS and HCs. Among 24 UC\u2011positive specimens with Atyp.C\u2009&gt;\u20095 cells/\u00b5L, the concordance rate between UF\u20115000 Atyp.C and urine exfoliative cytology reached 83.3%. The research\u2011use parameter Atyp.C from Sysmex UF\u20115000 shows promising diagnostic performance for UC in this retrospective cohort. The nomogram integrating Atyp.C, NMP22 and U\u2011OB has potential for non\u2011invasive auxiliary identification of UC in patients with abnormal urine findings and may support exploratory clinical risk stratification, though prospective multicenter validation is required prior to routine clinical application.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.64
+ },
+ "https://www.nature.com/articles/s41467-026-79859-x": {
+  "guid": "https://www.nature.com/articles/s41467-026-79859-x",
+  "title": "Tumor-selective mRNA translation of mRNA drugs for targeted tumor therapy",
+  "link": "https://www.nature.com/articles/s41467-026-79859-x",
+  "abstract": "mRNA-based therapies necessitate precise, specific, and patient-friendly control of therapeutic mRNA translation to ensure treatment safety and efficacy. However, achieving tumor-specific mRNA translation regulation remains a major challenge. Herein, we develop an mRNA 2\u2019-OH cloaking reagent, CR-3, enabling tumor-specific regulation of mRNA translation. CR-3 can efficiently block the translational capacity of mRNA. Within tumor cells exhibiting high expression of NAD(P)H quinone dehydrogenase 1 (NQO1), the translational ability of this mRNA can be almost fully restored. Cloaked mRNA shows over 100-fold higher translational efficiency in tumor cells than in normal cells. 2\u2019-OH cloaking also enhances mRNA stability and half-life, resulting in a 49% increase in target protein production. The cloaked BAX mRNA achieves tumor-specific clearance and mitigates systemic toxicity in both subcutaneous xenograft and chemically induced primary hepatocellular carcinoma (HCC) mouse models, in contrast to conventional non-cloaked BAX mRNA. This approach may enable the development of safe, convenient, and responsive tumor-targeted mRNA therapeutics. mRNA drugs hold great promise, but controlling where they are active in the body remains a major safety challenge. Here, the authors show that a reversible chemical cloak on mRNA enables tumor-selective translation, allowing cloaked BAX mRNA to shrink tumors in mice with minimal toxicity.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.55
+ },
+ "https://www.nature.com/articles/s41598-026-82204-3": {
+  "guid": "https://www.nature.com/articles/s41598-026-82204-3",
+  "title": "Compartment-specific Talin-1 expression is associated with aggressive bladder urothelial carcinoma",
+  "link": "https://www.nature.com/articles/s41598-026-82204-3",
+  "abstract": "Bladder urothelial carcinoma (BLCA) requires accessible biomarkers that reflect grade, invasion depth, and biological aggressiveness. We prioritized Talin-1 (TLN1), an integrin-actin cytoskeletal adaptor involved in focal adhesion, mechanotransduction, and migration, using TCGA-BLCA and independent GEO datasets to assess tumor-normal and stage-related expr\u200bession, copy-number alteration, pathway enrichment, protein interactions, and survival, followed by immunohistochemical validation in 452 BLCA specimens and 30 adjacent non-neoplastic urothelial tissues. Public datasets showed consistent tumor-associated TLN1 mRNA upregulation and associations with focal-adhesion, integrin, actin-cytoskeleton, Rho GTPase, and PI3K-AKT-related pathways. Cytoplasmic TLN1 H-scores were higher in tumors than in adjacent non-neoplastic urothelium (p\u2009=\u20090.009), and high cytoplasmic expression was associated with high grade (p\u2009=\u20090.026). Nuclear TLN1 was absent in all evaluable adjacent non-neoplastic samples and was less frequent in high-grade tumors (p\u2009&lt;\u20090.001), muscle-invasive disease (p\u2009=\u20090.003), and lamina propria invasion (p\u2009=\u20090.023). Survival associations were not statistically significant, and cytoplasmic TLN1 showed modest diagnostic performance. These findings support TLN1 compartmentalization as a potential IHC-accessible adjunct marker of tumor aggressiveness rather than a standalone diagnostic or prognostic test.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.81
+ },
+ "https://www.nature.com/articles/s41467-026-80199-z": {
+  "guid": "https://www.nature.com/articles/s41467-026-80199-z",
+  "title": "A single BRCA2 BRC repeat supports viability while multiple repeats ensure resilience under stress",
+  "link": "https://www.nature.com/articles/s41467-026-80199-z",
+  "abstract": "BRC repeats are integral to BRCA2 function and mediate RAD51 loading during homologous recombination. Their number varies across species, but mammals, including mice and humans, harbor eight repeats. Prior studies have suggested functional redundancy among these repeats, but the biological significance of maintaining multiple repeats remains unresolved. Here, we demonstrate that BRCA2 containing a single BRC repeat, either BRC2 or BRC4, is sufficient to support mouse embryonic stem cell viability, RAD51 loading, Poly ADP-ribose polymerase 1 inhibitor resistance and protection of stalled replication forks. Consistent with these findings, we show that knock-in mice expressing BRCA2 with a single BRC repeat 2 or 4 are viable and exhibit normal growth and fertility. In contrast, embryonic fibroblasts from these mice display genomic instability and impaired RAD51 recruitment. Notably, this defect is rescued under low oxygen culture conditions, which mimics physoxic levels. Consistent with this observation, exposure of mouse embryonic stem cells expressing BRCA2 with a single BRC repeat to oxidative stress impairs RAD51 recruitment at DNA double strand breaks. Our findings indicate that while a single BRC repeat is sufficient for BRCA2 functions under physiological conditions, the evolutionary retention of multiple BRC repeats likely ensures robust genome stability under extreme oxidative stress. BRCA2 uses BRC repeats to promote DNA repair, but why mammals retain multiple repeats has been unclear. Here, the authors show that a single BRC repeat can support key BRCA2 functions under physiological conditions, while multiple repeats help maintain genome stability during oxidative stress.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.75
+ },
+ "https://www.nature.com/articles/s41408-026-01672-y": {
+  "guid": "https://www.nature.com/articles/s41408-026-01672-y",
+  "title": "Revisiting NPM1-mutant AML: biology-driven vulnerabilities and emerging therapeutic strategies",
+  "link": "https://www.nature.com/articles/s41408-026-01672-y",
+  "abstract": "Recurrent frameshift mutations in the NPM1 gene characterise the most common form of acute myeloid leukaemia (AML). These mutations are typically acquired relatively late on a pre-leukaemic background and cooperate with subsequent events to drive leukaemogenesis. Despite co-mutational heterogeneity, NPM1-mutant AML converges on aberrant cytoplasmic localisation of the encoded protein, nucleophosmin (NPM1). It has long been recognised that this mislocalisation is associated with activation of transcriptional programmes that enhance self-renewal and impair myeloid differentiation; however, the mechanistic basis for these observations remains poorly understood. Emerging evidence challenges the traditional view that leukaemogenesis is primarily a consequence of cytoplasmic mislocalisation. Instead, this evidence implicates a chromatin-bound nuclear pool of mutant NPM1 that forms transcriptional hubs, or condensates, concentrating XPO1, NUP98, KMT2A and menin to sustain HOX/MEIS transcription and a self-renewing, differentiation-impaired state. The constituents of these condensates are shared with genetically distinct but transcriptionally related leukaemias, linking NPM1-mutant AML to a convergent leukaemogenic pathway exploited by multiple oncogenes. Condensate integrity, together with other consequences of the mutation, defines the therapeutic vulnerabilities of this subtype: aberrant nuclear export, transcriptional and chromatin regulation, ribosome biogenesis, and mitochondrial priming. At the same time, emerging therapies impose distinct selective pressures that reshape the leukaemic landscape at relapse, potentially giving rise to novel resistance mechanisms and necessitating new therapeutic strategies. This narrative review integrates the diverse layers of NPM1-mutant AML biology and provides a conceptual basis to understand recent developments and explore avenues for future therapeutic discovery.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Review Article",
+  "score": 1.15
+ },
+ "https://www.nature.com/articles/s41598-026-83423-4": {
+  "guid": "https://www.nature.com/articles/s41598-026-83423-4",
+  "title": "Longitudinal whole-exome sequencing characterizes genomic changes during prolonged ibrutinib therapy in relapsed/refractory chronic lymphocytic leukemia",
+  "link": "https://www.nature.com/articles/s41598-026-83423-4",
+  "abstract": "Chronic lymphocytic leukemia (CLL) is uncommon in East Asia, and longitudinal genomic data during Bruton tyrosine kinase inhibitor therapy remain limited. We performed whole-exome sequencing in 29 patients with relapsed or refractory CLL treated with ibrutinib. All had pretreatment samples, 25 had paired 6-month samples, and five had extended follow-up samples obtained 8\u201333 months after treatment initiation. At last follow-up, 22 patients were responders and seven were non-responders. No qualifying BTK or PLCG2 resistance-associated variant met the prespecified criteria at pretreatment or 6 months. Pretreatment CLL-related alteration burden, patient-level median variant allele fraction, and paired detection-state counts showed no robust differences between response groups. Among 22 patients responding at 6 months, alteration burden was similar between 17 sustained responders and five late progressors, while median variant allele fraction was evaluable in only two late progressors. Extended sequencing identified additional alterations in two late progressors, including PLCG2 p.R564W at 33 months. At 6 months, patient-level median variant allele fraction correlated with peripheral blood lymphocyte percentage (n\u2009=\u20099; Spearman \u03c1\u2009=\u20090.817, p\u2009=\u20090.007). These findings support further evaluation of genomic assessment beyond a single 6-month timepoint and interpretation of variant allele fraction in relation to sample composition.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.82
+ },
+ "https://www.nature.com/articles/s41598-026-83411-8": {
+  "guid": "https://www.nature.com/articles/s41598-026-83411-8",
+  "title": "Qualitative development and evaluation of a patient-reported outcome instrument for Japanese patients with non-metastatic castration resistant prostate cancer",
+  "link": "https://www.nature.com/articles/s41598-026-83411-8",
+  "abstract": "In this preliminary qualitative study, we drafted and refined a new patient-reported outcome (PRO) instrument to assess the effects of non-metastatic castration resistant prostate cancer (nmCRPC) and treatment and for patients to better understand their health-related quality of life (HRQOL). Cognitive debriefing interviews were conducted with 19 Japanese nmCRPC patients (median age: 77 years) to assess patient comprehension, perceived relevance, and appropriateness of a 14-item draft PRO instrument and 12-item draft checklist. Comprehension of the draft instructions (89%) and individual items (range: 84%\u2013100%) was high. Participants reported minimal difficulty with the 7-day recall period or answering most items. All 14 draft PRO items were retained across symptoms (Pain, Hot flashes/unexpected sweating, Fatigue/tiredness, Leg weakness, Sexual function, Difficulty urinating, Urinary frequency [UF]-waking hours, UF-night, Urinary incontinence) and impacts (Worry, UF-impact on activities, Sleep difficulty, Social relationships, Leisure activities). The refined checklist retained 6 items: Loose stools/diarrhea, Constipation, Thoughts of death or dying, Uncertainty related to prostate cancer progression, Use of incontinence pads or adult diapers, and Changes in weight. The study results support the content validity of the refined PRO instrument and refined checklist\u200b in Japanese patients with nmCRPC and their potential utility for supporting patient-clinician communication in clinical settings.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.58
+ },
+ "https://www.nature.com/articles/s41598-026-81476-z": {
+  "guid": "https://www.nature.com/articles/s41598-026-81476-z",
+  "title": "HQ-YOLOv11s: hybrid quantum-enhanced YOLOv11s for multi-modal medical image analysis",
+  "link": "https://www.nature.com/articles/s41598-026-81476-z",
+  "abstract": "To enhance the rate of clinical decision-making and survival of patients, it is important to diagnose critical illnesses like brain tumors, lung cancer and leukemia early and accurately. Nevertheless, traditional deep learning-based medical image recognition algorithms are usually poor at representing features, variability of multi-scale lesions and are computationally complex when they attempt to concurrently analyze more than one disease. To address these problems, the presented paper suggests the proposal of a new framework, called HQ-YOLOv11s, a variant of the Hybrid Quantum-Enhanced YOLOv11s framework, is designed to detect multiple medical diseases simultaneously. The general architecture is developed as a lightweight backbone of YOLOv11 with a Variational Quantum Circuit (VQC)-based optimization module to optimize features and parameters during training. Its backbone utilizes C3k2 convolutional blocks and C2PSA attention mechanisms to extract discriminative spatial features and a transformer-based enhancement layer to capture long-range contextual dependencies. The neck incorporates a multi-scale Feature Pyramid Network (FPN) with Path Aggregation Network (PAN) for hierarchical feature fusion. The decoupled detection head performs bounding-box regression and disease classification, optimized using Distribution Focal Loss (DFL), Intersection-over-Union (IoU) loss, and classification loss. Furthermore, a 6-qubit VQC is integrated to optimize network parameters using a feedback-based training scheme driven by mAP. Experimental results demonstrate that HQ-YOLOv11s outperforms existing methods while maintaining lower computational complexity. https://github.com/balarammurthy/HQYolov11s",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.63
+ },
+ "https://www.nature.com/articles/d41586-026-03966-4": {
+  "guid": "https://www.nature.com/articles/d41586-026-03966-4",
+  "title": "Cancer vaccines: how to achieve access for all",
+  "link": "https://www.nature.com/articles/d41586-026-03966-4",
+  "abstract": "Astonishing results for a personalized melanoma vaccine could signal a new era for cancer medicine. But cancer vaccines must be developed, made and tested in a different way if they are to reach all those who stand to benefit.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Comment",
+  "score": 0.9
+ },
+ "https://www.nature.com/articles/s41419-026-09349-x": {
+  "guid": "https://www.nature.com/articles/s41419-026-09349-x",
+  "title": "The Rho GTPase signaling network in the tumor microenvironment: a critical nexus for immune evasion and therapeutic resistance",
+  "link": "https://www.nature.com/articles/s41419-026-09349-x",
+  "abstract": "The tumor microenvironment (TME) is a dynamic and mechanically complex ecosystem in which cancer cells, immune infiltrates, stromal components, and extracellular matrix (ECM) signals co-evolve to promote tumor progression and therapeutic failure. Central to this adaptive crosstalk is the Rho family of small GTPases, particularly RhoA/B/C, Rac1/2, and Cdc42 and their regulators, which together function as molecular switches integrating biochemical and biophysical cues to regulate cytoskeletal dynamics, transcriptional programs, and cell\u2013cell communication. Emerging evidence reveals that aberrant Rho GTPase signaling in tumor cells, immune cells, and stromal compartments orchestrates immune evasion through impaired immune cell trafficking, suppression of effector function, and promotion of immunosuppressive phenotypes. Concurrently, Rho GTPases-driven remodeling of the extracellular matrix and stromal architecture establishes physical and signaling barriers that limit immune cell infiltration, drug penetration and foster therapeutic resistance. This review synthesizes recent advances elucidating how Rho GTPase signaling networks shape an immunosuppressive and therapy-refractory TME, highlighting context-dependent roles across cellular compartments. We highlight multi-gene Rho GTPase prognostic signatures as independent predictors and we further discuss the challenges and opportunities of targeting Rho GTPase pathways therapeutically, including indirect pharmacological strategies and combination approaches with immunotherapy. Collectively, the Rho GTPase signaling axis emerges as a critical nexus linking tumor mechanics, immune dysfunction, and resistance mechanisms, offering new avenues for precision oncology.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Review Article",
+  "score": 1.33
+ },
+ "https://www.nature.com/articles/s41746-026-03498-1": {
+  "guid": "https://www.nature.com/articles/s41746-026-03498-1",
+  "title": "Artificial intelligence across the skin cancer screening pathway: an umbrella review",
+  "link": "https://www.nature.com/articles/s41746-026-03498-1",
+  "abstract": "Artificial intelligence (AI) algorithms for skin cancer detection have shown performance comparable to dermatologists in controlled settings, yet their real-world reliability, performance across diverse populations, and readiness for clinical deployment remain uncertain. In this umbrella review, we searched PubMed, Web of Science, CINAHL, the Cochrane Library, and Google Scholar through June 2026 and included 46 systematic reviews (2008\u20132025), appraised with ROBIS and AMSTAR 2. In specialist and histopathological settings, AI achieved high pooled sensitivity (82\u201396%) with more variable specificity (64\u201398%). Used alone, it matched or exceeded clinicians, outperforming less-experienced clinicians while remaining comparable to experts; as assistance, it improved clinician sensitivity and specificity at every level, with the largest gains among non-specialists. The evidence base was disproportionately concentrated in melanoma and dermoscopy; methodological quality was frequently limited (ROBIS high risk of bias in 31 of 46 reviews); reporting of skin tone and ethnicity was limited (over 70% of datasets from majority light-skinned populations); and no review applied an implementation science framework. Image-based AI shows a credible near-term role as a decision-support and triage aid; realizing it will require stage-specific validation in real-world populations, broader representation of diverse skin tones and keratinocyte cancers, standardized reporting, and implementation science frameworks.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.6
+ },
+ "https://www.nature.com/articles/s41467-026-79872-0": {
+  "guid": "https://www.nature.com/articles/s41467-026-79872-0",
+  "title": "SMAGP suppresses cancer cell phagocytosis by engaging the macrophage inhibitory receptor PILR\u03b1",
+  "link": "https://www.nature.com/articles/s41467-026-79872-0",
+  "abstract": "Cancer cells inhibit killing by immune cells such as macrophages using a variety of mechanisms. Previously, we identified the metastasis-linked cell surface glycoprotein SMAGP as a potent anti-phagocytic factor using an unbiased CRISPRa screen approach. However, it remains unclear how SMAGP mediates phagocytosis resistance. Here, using CRISPR screens in macrophages, we identify the macrophage inhibitory receptor PILR\u03b1 as critical for SMAGP-mediated suppression of phagocytosis. Deletion of Pilra in macrophages, or treatment of macrophages with anti-PILR\u03b1 antibodies, blocks the effect of SMAGP on phagocytosis. We further demonstrate that mutation of two predicted glycosites on SMAGP prevents binding to PILR\u03b1 and abolishes its ability to prevent phagocytosis. These findings uncover an inter-cellular signaling axis that controls cancer cell evasion of macrophage phagocytosis and suggest therapeutic targets to sensitize cancer cells to antibody-driven macrophage clearance. Tumor cells can evade killing by macrophages through various mechanisms. Here the authors identify that tumor-expressed Small Cell Adhesion Glycoprotein (SMAGP) binds to the macrophage inhibitory receptor PILR\u03b1 to inhibit cancer cell phagocytosis.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.64
+ },
+ "https://www.nature.com/articles/s41598-026-81632-5": {
+  "guid": "https://www.nature.com/articles/s41598-026-81632-5",
+  "title": "An explainable deep learning framework with region channel attention for optimized malignant lymphoma classification from histopathological images",
+  "link": "https://www.nature.com/articles/s41598-026-81632-5",
+  "abstract": "Lymphoma is a specialized kind of cancer of the lymphatic system that originates from the lymphocytes. Due to the uncontrolled proliferation of lymphoid cells, the malignant lymphoma is characterized, thereby resulting lymph node enlargement. Malignant lymphoma subtype classification uses diverse deep-learning networks that have taken part in the evaluation of pathological patterns very effectively in recent years. However, differentiating between subtypes for Lymphoma diagnosis is particularly critical for effective treatment, thereby limiting accurate subtype classification outcomes while analyzing histopathological images. This research study develops an innovative deep-learning approach for classifying malignant lymphoma. At first, the attained medical images are taken from the standard database. Further, the histopathological images to be acquired are directly sent to the classification phase to classify malignant lymphoma. Here, the classification is performed using the developed model known as Explainable Artificial Intelligence (AI)-based Adaptive Dilated Residual Conv-Transformer network with Region Channel Attention (DRC-TRCA). In order to improve classification performance, the parameters present in the proposed DRC-TRCA are tuned using the Generation Probability-oriented Mud Ring Algorithm (GPMRA). In the end, a comparative analysis is performed to validate the efficiency of the developed model by differentiating it from available literature models. The results ensured that the proposed malignant lymphoma classification model provides an effective and reliable diagnosis. In addition, the accuracy rate of the Explainable AI-based classification model achieves 92.91%, which is higher than the baseline models developed for malignant lymphoma classification.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.55
  }
 }
