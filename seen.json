@@ -9549,16 +9549,6 @@
   "type": "Article",
   "score": 0.17
  },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)00947-5?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)00947-5?rss=yes",
-  "title": "Structural basis of a SWI/SNF-associated transcription pre-initiation complex",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)00947-5?rss=yes",
-  "abstract": "Cryo-EM and genetic analyses reveal that the SWI/SNF chromatin remodeler is an integral component of the transcription pre-initiation complex. The structures demonstrate how SWI/SNF facilitates transcription initiation through stabilization of PIC organization and concerted remodeling of the +1 nucleosome.",
-  "source": "Cell",
-  "date": "2026-09-08T00:00:00+00:00",
-  "type": "Article",
-  "score": 1.31
- },
  "https://www.cell.com/cell/fulltext/S0092-8674(26)01203-1?rss=yes": {
   "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01203-1?rss=yes",
   "title": "A fluctuation test for gastruloid heterogeneity",
@@ -24498,5 +24488,25 @@
   "date": "2026-12-06T00:00:00+00:00",
   "type": "",
   "score": 1.99
+ },
+ "https://www.nature.com/articles/s41392-026-03139-9": {
+  "guid": "https://www.nature.com/articles/s41392-026-03139-9",
+  "title": "Dual-adjuvant lipid nanoparticle vaccine elicits potent antitumor immunity in prostate cancer",
+  "link": "https://www.nature.com/articles/s41392-026-03139-9",
+  "abstract": "Therapeutic cancer vaccines for prostate cancer (PCa) face challenges associated with Th2-biased immune escape and insufficient activation of antigen-specific T cell responses. Here, we report a modular lipid nanoparticle (LNP) vaccine platform that presents the BCG-derived TLR4 agonist DnaK on the nanoparticle surface while encapsulating the TLR9 agonist CpG-ODN and PCa-associated antigens within the LNP core. This rationally designed dual-adjuvant configuration enables concurrent TLR4/TLR9 engagement on dendritic cells (DCs), a key event that synergistically amplifies downstream signaling cascades, leading to markedly enhanced IL-12 secretion and robust Th1 polarization. In vivo, DnaK-CpG-LNP vaccine exhibited superior lymph node-targeting efficiency and significantly augmented DC uptake compared with conventional LNPs. Notably, therapeutic vaccination achieved complete tumor regression in 60% of PCa-bearing mice, with high biosafety and durable immunological memory that conferred complete protection against tumor rechallenge. Mechanistically, T-cell receptor analysis revealed a significant clonal expansion of dominant antitumor T-cell populations. Long-term immune monitoring confirmed robust and persistent antitumor immunity, characterized by the persistence of both tissue-resident memory T cells (TRM) and effector memory T cells (TEM), which may contribute to long-term immune surveillance against tumor recurrence. Collectively, these findings establish a dual-adjuvant strategy with nanoparticle engineering, and this study provides a potent strategy for suppressing PCa progression, highlighting its significant potential for clinical translation.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.97
+ },
+ "https://www.nature.com/articles/s41598-026-70372-1": {
+  "guid": "https://www.nature.com/articles/s41598-026-70372-1",
+  "title": "Exosomal circ-SLC38A2 regulates LX2 cell activation via the miR-10a-5p/TM9SF3 axis in colorectal cancer",
+  "link": "https://www.nature.com/articles/s41598-026-70372-1",
+  "abstract": "Circular RNAs (circRNAs) are abundantly present in exosomes and have been implicated in the initiation and progression of various malignancies, including colorectal cancer (CRC). However, the role of exosome-delivered circRNAs in modulating liver tromal cells remains unclear. This study investigated the biological function and underlying mechanism of exosomal circ-SLC38A2 in hepatic stellate cell activation. Bioinformatics analyses predicted and subsequent experiments verified that circ-SLC38A2 functions as a molecular sponge for miR-10a-5p. Exosomes derived from SW480 cells induced LX2 cells activation, as indicated by increased expression of fibroblast activation protein (FAP), fibroblast-specific protein-1 (FSP1), Vimentin and alpha smooth muscle actin (a-SMA), accompanied by enhanced migratory and invasive capacities. Knockdown of exosomal circ-SLC38A2 inhibited LX2 cell activation, migration and invasion, was associated with upregulation of miR-10a-5p expression, whereas miR-10a-5p inhibition promoted LX2 cells activation. Furthermore, Transmembrane 9 Superfamily 3 (TM9SF3) was identified as a downstream target of miR-10a-5p, and circ-SLC38A2 overexpression influenced LX2 cell activation, proliferation, and migration via the circ-SLC38A2/miR-10a-5p/TM9SF3 axis. Additionally, protein interaction analysis and Co-immunoprecipitation assay suggested a potential interaction between TM9SF3 and cystic fibrosis transmembrane conductance regulator (CFTR). However, the functional role of CFTR in LX2 cell activation remains to be determined and should be considered a preliminary observation. Notably, circ-SLC38A2 was highly expressed in preoperative serum exosomes from CRC patients, with significantly higher levels than in healthy individuals, and exhibited the area under curve (AUC) of 0.992, indicating potential as a diagnostic biomarker. In conclusion, our findings suggest that exosomal circ-SLC38A2 promotes LX2 cell activation, migration and invasion through the circ-SLC38A2/miR-10a-5p/TM9SF3 axis and may contribute to the remodeling of the colorectal cancer liver metastasis (CRLM) microenvironment.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.85
  }
 }
