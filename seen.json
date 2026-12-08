@@ -2999,16 +2999,6 @@
   "type": "Article",
   "score": 0.91
  },
- "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00348-X?rss=yes": {
-  "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00348-X?rss=yes",
-  "title": "UniCure: A multi-modal model for predicting personalized cancer therapy response",
-  "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00348-X?rss=yes",
-  "abstract": "Chen et al. present UniCure, a multi-modal foundation model that predicts drug-induced transcriptomic responses across diverse cellular contexts. By bridging cancer cell line data with patient-derived models, UniCure enables personalized drug prioritization and patient stratification, with its predicted therapeutic rankings correlating strongly with clinical survival outcomes in real-world cohorts.",
-  "source": "Cancer Cell",
-  "date": "2026-09-09T00:00:00+00:00",
-  "type": "Article",
-  "score": 1.26
- },
  "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00394-6?rss=yes": {
   "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00394-6?rss=yes",
   "title": "Myeloid reprogramming generates myeloid-derived activating cells to potentiate radiotherapy and suppress metastasis",
@@ -9508,16 +9498,6 @@
   "date": "2026-10-29T00:00:00+00:00",
   "type": "Perspective",
   "score": 0.1
- },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)00940-2?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)00940-2?rss=yes",
-  "title": "Caloric restriction modulates genome-wide somatic mutation in mice",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)00940-2?rss=yes",
-  "abstract": "Mutations accumulate in cells with age, while caloric restriction extends lifespan across diverse animals. Gro\u0144ska-P\u0119ski et al. study the effect of caloric restriction on mutations genome-wide in mice, finding reduced mutation burdens across several tissues and cell types, thereby establishing that diet can alter mutation accumulation genome-wide during aging.",
-  "source": "Cell",
-  "date": "2026-09-09T00:00:00+00:00",
-  "type": "Short article",
-  "score": 0.83
  },
  "https://www.cell.com/cell/fulltext/S0092-8674(26)01003-2?rss=yes": {
   "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01003-2?rss=yes",
@@ -24818,5 +24798,165 @@
   "date": "2026-12-07T00:00:00+00:00",
   "type": "Article",
   "score": 0.55
+ },
+ "https://www.nature.com/articles/s41392-026-03152-y": {
+  "guid": "https://www.nature.com/articles/s41392-026-03152-y",
+  "title": "Neural control of immune assembly: how nociceptors limit tertiary lymphoid structures in lung cancer",
+  "link": "https://www.nature.com/articles/s41392-026-03152-y",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-08T00:00:00+00:00",
+  "type": "Research Highlight",
+  "score": 1.53
+ },
+ "https://www.nature.com/articles/s41598-026-80903-5": {
+  "guid": "https://www.nature.com/articles/s41598-026-80903-5",
+  "title": "In silico design of a multi-epitope therapeutic vaccine targeting HPV-35 E6 and E7 oncoproteins for African populations",
+  "link": "https://www.nature.com/articles/s41598-026-80903-5",
+  "abstract": "High-risk human papillomaviruses (HR-HPVs) are established aetiological agents of anogenital and oropharyngeal cancers, with a substantial burden in Africa. HPV35 is disproportionately prevalent in several African populations and is not directly targeted by current prophylactic vaccines. Because prophylactic vaccines do not treat established infection, E6 and E7 oncoproteins are attractive targets for therapeutic vaccine development. Here, HPV35 E6 and E7 sequences from African isolates were aligned to assess variability and generate consensus sequences for T-cell epitope prediction. An in silico multi-epitope subunit vaccine (MESV) was designed using Africa-informed HLA allele selection and evaluated by structural modelling, population-coverage analysis, immune simulation, molecular docking, molecular dynamics, and in silico cloning. The candidate was predicted to be antigenic, non-allergenic, soluble, and capable of eliciting cellular immune responses. Predicted combined HLA population coverage exceeded 99% in each African sub-region analysed. Codon optimisation and simulated cloning into pYES2 supported the technical feasibility of recombinant expression in Saccharomyces cerevisiae. These findings identify a computational HPV35 MESV candidate for experimental evaluation as a potential therapeutic vaccine for African populations.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-08T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.07
+ },
+ "https://www.nature.com/articles/s41392-026-03012-9": {
+  "guid": "https://www.nature.com/articles/s41392-026-03012-9",
+  "title": "Phase 1/2 studies of birelentinib (DZD8586), a novel LYN/BTK dual inhibitor, for relapsed or refractory chronic lymphocytic leukemia/small lymphocytic lymphoma",
+  "link": "https://www.nature.com/articles/s41392-026-03012-9",
+  "abstract": "Although Bruton tyrosine kinase (BTK) inhibitors have demonstrated efficacy in chronic lymphocytic leukemia (CLL) and small lymphocytic lymphoma (SLL), acquired resistance, especially through kinase-impaired BTK mutations, points to the emergence of compensatory pathways and continues to pose a therapeutic challenge. Birelentinib (DZD8586) is a LYN/BTK dual inhibitor, targeting B-cell receptor (BCR) pathways to overcome resistance to BTK inhibitors. Two phase 1/2 studies (ClinicalTrials.gov, NCT05824585 and NCT06539182) in patients with relapsed or refractory (r/r) CLL/SLL were conducted to evaluate its efficacy and safety and to determine its recommended phase 3 dose (RP3D). A total of 64 patients (59 efficacy evaluable, 38 at 50\u2009mg) were enrolled and received birelentinib at doses ranging from 25\u2009mg to 100\u2009mg once daily (QD). The RP3D was determined as 50\u2009mg QD. At the PR3D, birelentinib achieved an objective response rate (ORR) of 71% (27/38). Tumor responses were observed irrespective of baseline characteristics, including 17p deletion (4/9), TP53 mutation (8/12), and kinase-proficient (11/18) or impaired BTK mutations (5/10), and prior therapies, including covalent (19/30) and non-covalent BTK inhibitors (2/3), BTK degrader (1/2), and BCL2 inhibitors (7/11). With a median follow-up of 11.2 months, median progression-free survival (PFS) was not reached, with a 9-month PFS rate of 62%. The common drug-related adverse events (AEs) with grade \u22653 included neutropenia (35%) and pneumonia (14%), which resolved with supportive management. There were no reports of drug-related major bleeding or atrial fibrillation. A phase 3 randomized study comparing birelentinib versus investigator\u2019s choice in r/r CLL/SLL is ongoing.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-08T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.85
+ },
+ "https://www.nature.com/articles/s41598-026-81514-w": {
+  "guid": "https://www.nature.com/articles/s41598-026-81514-w",
+  "title": "Body composition analysis offers limited predictive ability for patient-reported outcomes in a heterogeneous pan-cancer cohort",
+  "link": "https://www.nature.com/articles/s41598-026-81514-w",
+  "abstract": "Patient-Reported Outcome Measure (PROMs), particularly cancer-related fatigue, are central to tailored supportive cancer care, yet their relationship to objectively measured patient characteristics\u2014like the body composition remains incompletely understood. We retrospectively analyzed 241 patients across a heterogeneous pan-cancer cohort at a two-site, cross-campus university cancer center, using a fully automated convolutional neural network (CNN)-based body composition analysis (BCA) algorithm to quantify tissue compartments, bone density, and derived indices from routine CT scans. PROMs (pain, fatigue, distress, and the MIDOS sum score) were assessed cross-sectionally during routine care. Across multivariable logistic regression models adjusted for age, sex, and BMI, no individual BCA feature showed a consistent association with PROMs across cohorts, and prespecified BCA-based predictive models for clinically relevant fatigue did not significantly outperform a demographic baseline (mean AUC range 0.57\u20130.65). Unsupervised clustering of residualized BCA features identified, in both the thoracic and abdominal cohorts, a smaller subgroup characterized by elevated soft-tissue and bone volumes alongside reduced bone density; in the thoracic cohort, this subgroup reported lower fatigue than the remainder of the cohort. The absence of strong univariate or predictive signals must be interpreted in the context of this study\u2019s design\u2014heterogeneous tumor entities with limited per-entity sample sizes, a low-to-moderate symptom burden (median fatigue score 3), and cross-sectional rather than longitudinal data. Whether CT-based BCA features predict patient-reported outcomes more reliably in larger, longitudinal, or tumor-homogeneous cohorts remains an open question.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-08T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.59
+ },
+ "https://www.nature.com/articles/s41416-026-03717-2": {
+  "guid": "https://www.nature.com/articles/s41416-026-03717-2",
+  "title": "Comment on: \u2018The effect of cigar, cigarillo and pipe smoking on lung cancer risk and screening eligibility\u2019",
+  "link": "https://www.nature.com/articles/s41416-026-03717-2",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Correspondence",
+  "score": 0.74
+ },
+ "https://www.nature.com/articles/s41588-026-02887-2": {
+  "guid": "https://www.nature.com/articles/s41588-026-02887-2",
+  "title": "MYC mutagenesis reveals broad noncoding dependencies",
+  "link": "https://www.nature.com/articles/s41588-026-02887-2",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Research Highlight",
+  "score": 1.27
+ },
+ "https://www.nature.com/articles/s41551-026-01882-6": {
+  "guid": "https://www.nature.com/articles/s41551-026-01882-6",
+  "title": "Author Correction: HBsAg-tagged tumour vaccine system eliminates solid tumours through virus-specific memory T cells",
+  "link": "https://www.nature.com/articles/s41551-026-01882-6",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Author Correction",
+  "score": 1.19
+ },
+ "https://www.nature.com/articles/s41418-026-01937-w": {
+  "guid": "https://www.nature.com/articles/s41418-026-01937-w",
+  "title": "Par3 loss unleashes OGDH to drive glutamine addiction and tumor growth in hepatocellular carcinoma",
+  "link": "https://www.nature.com/articles/s41418-026-01937-w",
+  "abstract": "Polarity proteins are increasingly recognized for their non-canonical functions beyond architectural regulation. Here we identify an unexpected mitochondrial role of Par3 that directly governs cell fate through metabolic control. Par3 translocates to the mitochondrial matrix via a conserved N-terminal targeting sequence and the TOM/TIM import machinery. Within the matrix, Par3 physically interacts with the \u03b1-ketoglutarate dehydrogenase (OGDH) complex and functions as an endogenous allosteric inhibitor, restricting tricarboxylic acid (TCA) cycle flux and glutamine-driven respiration. This interaction serves as a metabolic checkpoint coupling cellular architecture to energy production. In hepatocellular carcinoma (HCC), Par3 loss relieves this constraint, leading to OGDH hyperactivation, accelerated glutaminolysis, enhanced oxidative phosphorylation, and consequently, profound glutamine dependency that fuels proliferation under nutrient stress. Notably, Par3 deficiency creates a therapeutic vulnerability to pharmacological OGDH inhibition with CPI-613, suppressing tumor growth in vivo. These findings establish mitochondrial Par3 as a functional bridge linking polarity architecture to metabolic regulation and cell fate determination. Par3 loss represents a \u201cgain-of-metabolic-function\u201d transition that drives HCC progression while simultaneously creating a targetable dependency, with implications for biomarker-driven therapeutic strategies in glutamine-addicted tumors.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.47
+ },
+ "https://www.nature.com/articles/d41586-026-03734-4": {
+  "guid": "https://www.nature.com/articles/d41586-026-03734-4",
+  "title": "The oncologist who helped to develop a treatment for \u2018undruggable\u2019 pancreatic cancer",
+  "link": "https://www.nature.com/articles/d41586-026-03734-4",
+  "abstract": "Brian Wolpin is part of Nature\u2019s 10, a list of people who shaped science in 2026.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "",
+  "score": 1.22
+ },
+ "https://www.nature.com/articles/s41698-026-01806-2": {
+  "guid": "https://www.nature.com/articles/s41698-026-01806-2",
+  "title": "JUN promotes immune evasion and cuproptosis resistance in colorectal cancer",
+  "link": "https://www.nature.com/articles/s41698-026-01806-2",
+  "abstract": "Colorectal cancer (CRC) is a leading cause of cancer-related mortality, and radioresistance poses a major clinical challenge. This study integrated single-cell transcriptomic, spatial transcriptomic, and bulk RNA-seq data from GEO and TCGA databases to investigate the JUN/ANKRD1 axis in CRC progression and therapy resistance. JUN and ANKRD1 were upregulated in tumor tissues and associated with T-cell exhaustion-related features. Mechanistically, JUN promoted ANKRD1 transcription, and ANKRD1 interacted with TRIM25 and enhanced I\u03baB\u03b1 ubiquitination and degradation, accompanied by NF-\u03baB activation and increased PD-L1 expression. JUN/ANKRD1 perturbation also altered cuproptosis-associated proteins, copper/ROS-related readouts, and radiotherapy-response phenotypes. In vivo experiments using the MC38 CRC model showed that modulation of this axis affected tumor growth, antitumor immunity, and radiation response. These findings identify the JUN/ANKRD1/TRIM25/I\u03baB\u03b1 signaling module as a regulator of immune suppression and treatment response in CRC and support further investigation of its relationship with cuproptosis-associated phenotypes.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.38
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.03.771058v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.03.771058v1?rss=1",
+  "title": "Functional genomics reveals metabolic vulnerabilities of dhodh-inhibited non-small cell lung cancer",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.03.771058v1?rss=1",
+  "abstract": "Inhibitors of dihydroorotate dehydrogenase (DHODH), an essential enzyme of de novo pyrimidine synthesis, have shown limited efficacy in solid tumors including non-small cell lung cancer (NSCLC), implying that cancer cells may activate compensatory metabolic programs. To define these, we performed metabolism-focused loss-of-function CRISPR screens in two NSCLC cell lines, using both genetic ablation and pharmacological inhibition of DHODH, at the uridine concentrations we measured in the interstitial fluid of NSCLC tumors. These screens identified synthetic-lethal metabolic vulnerabilities in nucleotide, folate, glycosylation and lipid metabolism, which we validated in three NSCLC cell lines. Most hits belonged to the N-glycosylation pathway. Folate cycle hits contained direct targets of pemetrexed, a first-line antifolate in advanced non-squamous NSCLC whose efficacy is frequently limited by resistance. DHODH loss sensitized all three NSCLC models to pemetrexed, with thymidylate synthase (TYMS), not DHFR or GART, being the primary target. Pemetrexed induced caspase-dependent intrinsic apoptosis that was not affected by environmental factors such as high uric acid or low glucose, known to reduce effectiveness of antifolates or DHODH inhibitors. Pemetrexed suppressed growth of orthotopic DHODH-knockout but not parental NSCLC tumors. Intermittent pharmacological DHODH inhibition was less effective than the genetic knockout, indicating that sustained target engagement is required. Together, these findings identify metabolic vulnerabilities of DHODH-deficient NSCLC and provide a functional-genomics resource of the metabolic weaknesses created by pyrimidine-synthesis blockade.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "",
+  "score": 2.36
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.03.768716v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.03.768716v1?rss=1",
+  "title": "Single-Nucleus Transcriptomics of Archival Osteosarcoma Reveals Conserved Cell States and Genomic Alterations",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.03.768716v1?rss=1",
+  "abstract": "Osteosarcoma comprises a heterogeneous group of primary bone sarcomas characterized by diverse histologic and molecular phenotypes that are not fully captured by bulk sequencing approaches. Single-cell and single-nucleus transcriptomic studies have improved the resolution of tumor heterogeneity; however, their application to rare osteosarcoma subtypes is limited by rarity, which creates challenges when prospectively collecting fresh tissue specimens. To overcome this challenge, we evaluated whether archival formalin-fixed paraffin-embedded (FFPE) tissue could be used for single-nucleus RNA sequencing (snRNA-seq) using the Flex Fixed RNA Profiling (FRP) from 10x Genomics Flex platform. FFPE and Fixed-Frozen osteosarcoma specimens representing osteoblastic, chondroblastic, periosteal, and dedifferentiated low-grade subtypes were profiled and compared. Although FFPE samples yielded fewer nuclei and exhibited lower transcript complexity than matched Fixed-Frozen samples, likely due to RNA degradation and differences in tissue input, they retained the major transcriptional programs and cellular states characteristic of each subtype. Integrated analyses identified osteoblastic, chondroblastic, fibroblastic, periosteal, smooth muscle-like, mesenchymal stem cell-like, and dedifferentiated tumor populations, with strong concordance between matched FFPE and Fixed-Frozen specimens at both the transcriptomic and inferred copy-number levels. Gene expression signatures characteristic of each subtype was preserved across preservation methods, while copy-number analysis using inferCNV and CopyKAT identified recurrent genomic alterations typical of osteosarcoma. Collectively, these findings demonstrate that FRP reliably captures the biological features of osteosarcoma and provides a practical approach for retrospective single-cell studies of rare sarcoma subtypes using routinely archived clinical specimens.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "",
+  "score": 0.96
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.01.770258v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.01.770258v1?rss=1",
+  "title": "SOX4 Drives DBN1-Dependent Cytoskeletal Remodeling and Dissemination in Ovarian Precancerous Lesions",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.01.770258v1?rss=1",
+  "abstract": "Ovarian high-grade serous ovarian carcinoma (HGSC) is clinically unique and aggressive because it arises from the precancer lesion, serous tubal intraepithelial carcinoma (STIC), on the mucosal surface of the fallopian tubes, where STIC cells are prone to detach and spread directly within the peritoneum. The mechanisms by which these STIC cells migrate out of the tube remain unclear. Spatial transcriptomic analyses of more than 165 tubal precancer lesions identify SOX4 upregulation in STICs that show a morphological propensity for dissemination and proliferation. Immunohistochemistry confirmed SOX4 was elevated in HGSCs and STICs with budding and detached surfaces but not in those with cohesive surfaces or in normal fallopian tube epithelium. SOX4 depletion in SOX4-expressing HGSC cells impaired their proliferation. Interestingly, acute induction of SOX4 expression suppressed tumor growth in vitro and in vivo, and sensitized ovarian cancer cells to proteotoxic challenge. After passing this acute phase, recovered cells with sustained SOX4 expression remodeled the redox program and enhanced clonogenic adaptation. SOX4 increased DBN1 expression, which, through actin filament remodeling, promotes filopodia formation, single-cell motility, migration, and invasion; these phenotypes were suppressed by DBN1 knockdown. DBN1 protein was enriched in budding and detached STIC cells and in HGSCs, while SOX4 and DBN1 expression were positively correlated. Collectively, SOX4-expressing STIC cells, after tolerating proteotoxic stress, were selected in DBN1-mediated tumor progression for cell detachment and motility, exemplifying dynamic adaptation upon overexpression of cancer-promoting genes.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "",
+  "score": 1.01
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.01.770421v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.01.770421v1?rss=1",
+  "title": "Recurrent Malignant States and Altered Intercellular Communication in Primary and Lung Metastatic Osteosarcoma",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.01.770421v1?rss=1",
+  "abstract": "Pulmonary metastasis is a leading cause of mortality in osteosarcoma. While single-cell studies have begun to identify malignant transcriptional states and tumor microenvironment populations, it remains unclear whether lung metastasis is characterized by distinct malignant states or changes in states present in primary osteosarcoma. An osteosarcoma single-cell RNA-sequencing cohort of 13 primary and 9 lung metastasis samples were integrated using Seurat and scVI. Malignant cells were identified with SCEVAN and characterized by gene markers and pathway analyses. CellChat was used to assess inferred intercellular signaling between primary and metastatic osteosarcoma. Spatial validation was performed on an independent Visium cohort of 9 primary and 12 lung metastasis samples, and an independent single-cell RNA-sequencing cohort of 2 primary and 2 lung metastasis samples were used to validate the malignant subclusters. The integrated cohort contained 162,802 cells and identified six computational subclusters with distinct transcriptional states, including proliferative, chondroblastic, and interferon-signaling subtypes. These malignant states were represented across primary and lung metastatic OS and differed by pathway activity. Metastatic OS showed a greater inferred number and strength of cell-cell interactions, including lung epithelial cell VEGF signaling with endothelial cells and the reduction of detectable MHC-II signaling with myeloid cells. Spatial transcriptomics demonstrated localized malignant state features, including spatial concordance between the proliferative subcluster and hypoxia, as well as the interferon-associated subcluster and EMT. The recurrent malignant states were further reproduced in the single-cell RNA-sequencing validation cohort using reference mapping and unsupervised analysis. Across human single-cell RNA-sequencing and spatial transcriptomic cohorts, recurrent malignant transcriptional states were reliably detected in both primary and lung metastatic osteosarcoma. Lung metastases were differentiated by altered intercellular communication patterns, suggesting that metastatic progression is associated with remodeling of the tumor microenvironment surrounding shared malignant states.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "",
+  "score": 0.98
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.01.770541v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.01.770541v1?rss=1",
+  "title": "RESISTANCE AND TOLERANCE TO RAS INHIBITION CONVERGE ON A SHARED TARGETABLE VULNERABILITY IN NRAS-MUTANT MELANOMA",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.01.770541v1?rss=1",
+  "abstract": "NRAS-mutant (NRASMut) melanoma remains one of the most treatment-refractory cancers, lacking approved targeted therapies that deliver durable responses. Although RAS inhibitors (RASi) represent a therapeutic breakthrough, resistance limits efficacy. Furthermore, mechanisms underlying RASi tolerance in NRASMut melanoma have not yet been investigated. We show that S6K2-PPAR is a critical survival dependency in this setting and targeting this subnetwork sensitizes NRASMut melanoma to RASi. We demonstrate that a subset of NRASMut melanoma cells exists in a primed state prior to drug exposure, enabling survival through RASi treatment and fueling the emergence of acquired resistance. Intrinsic resistance, and drug-tolerant persistence converge on a shared S6K2-PPAR subnetwork dependency, identifying this pathway as a unified and therapeutically exploitable vulnerability of RASi failure in NRASMut melanoma. Combining two clinically approved agents that phenocopy S6K2 inhibition with the multi-RAS(ON) inhibitor daraxonrasib, depletes persister cells and prolongs tumor control. Our findings provide an immediately translatable strategy for targeting RASi resistance in NRASMut melanoma and reframe drug tolerance not as an unavoidable consequence of treatment but as an actionable, pre-existing cellular state.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "",
+  "score": 2.0
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.01.770565v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.01.770565v1?rss=1",
+  "title": "C* spliceosome interface mutations and YLPM1 loss drive aberrant splicing in cancer",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.01.770565v1?rss=1",
+  "abstract": "Splicing dysregulation is pervasive and therapeutically targetable in cancer, but only a few trans-acting drivers, such as SF3B1, have been characterized. Differential splicing analyses require sample groupings to be specified in advance, typically by mutation status in a candidate gene, and so they cannot recover programs driven by uncharacterized factors. Here we present Quetzal, a sequential matrix factorization approach that resolves axes of splicing variation from splice-junction counts alone, without phenotype labels or transcript annotation. We applied Quetzal to 10,608 TCGA tumor samples across 33 cancer types. Three genome-wide splicing programs were strongly associated with mutations in one or more trans-acting splicing factors. One recapitulated the SF3B1 hotspot phenotype, recovering 52 of 53 annotated hotspot mutants. A second was associated with damaging mutations in four physically interacting exon-ligation spliceosome (C* spliceosome) proteins, NKAP, PRPF8, FAM50A, and SLU7, and is marked by cryptic 3' splice-site use across tumor suppressors. A third was accounted for by YLPM1 loss of function, which is associated with widespread disruption of long-intron splicing. Splicing-disrupted tumors are therefore more common than splicing-factor mutation rates imply, enlarging the candidate population for splicing-directed therapy.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-07T00:00:00+00:00",
+  "type": "",
+  "score": 2.12
  }
 }
