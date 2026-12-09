@@ -2919,16 +2919,6 @@
   "type": "Preview",
   "score": 1.04
  },
- "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00390-9?rss=yes": {
-  "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00390-9?rss=yes",
-  "title": "Teamwork makes the dream work? Ensemble learning in computational pathology",
-  "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00390-9?rss=yes",
-  "abstract": "In this issue of Cancer Cell, Luo et al. report an ensemble approach that integrates five pretrained pathology foundation models into a slide-level representation to exploit their complementary information, yielding improvements in tumor subtyping, biomarker, and therapy-response prediction. This shows the potential of ensemble and multimodal approaches in computational pathology.",
-  "source": "Cancer Cell",
-  "date": "2026-09-10T00:00:00+00:00",
-  "type": "Preview",
-  "score": 0.59
- },
  "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00428-9?rss=yes": {
   "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00428-9?rss=yes",
   "title": "Hitting KRAS G12D without the gut punch: Can immunotherapy make it last?",
@@ -2988,16 +2978,6 @@
   "date": "2026-09-18T00:00:00+00:00",
   "type": "Article",
   "score": 1.33
- },
- "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00385-5?rss=yes": {
-  "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00385-5?rss=yes",
-  "title": "Ensemble learning of pathology foundation models for precision oncology",
-  "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00385-5?rss=yes",
-  "abstract": "Luo et al. develop ELF, a framework that ensembles five pathology foundation models to generate unified representations from whole-slide images. Trained on nearly 54,000 slides across 20 anatomical sites, ELF outperforms individual foundation models in disease classification, biomarker detection, and prediction of response to chemotherapy, targeted therapy, and immunotherapy.",
-  "source": "Cancer Cell",
-  "date": "2026-09-10T00:00:00+00:00",
-  "type": "Article",
-  "score": 0.91
  },
  "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00394-6?rss=yes": {
   "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00394-6?rss=yes",
@@ -25258,5 +25238,205 @@
   "date": "2026-12-07T00:00:00+00:00",
   "type": "",
   "score": 0.53
+ },
+ "https://www.nature.com/articles/s41598-026-83562-8": {
+  "guid": "https://www.nature.com/articles/s41598-026-83562-8",
+  "title": "A novel mutual information ranking based handcrafted feature selection for improved skin lesion classification",
+  "link": "https://www.nature.com/articles/s41598-026-83562-8",
+  "abstract": "Skin cancer is a grave disease that causes a significant number of fatalities which requires early and accurate diagnosis. The emergence of computer aided diagnostic systems is an effective method for the diagnosis of skin lesions. But, one of the drawbacks of current approaches is the absence of adaptive feature selection strategies. Numerous studies make use of the full feature set or adopt standard dimensionality reduction methods without taking into account the discriminative contributions of features which may have an impact on the classification performance. To overcome this, the proposed study introduces a feature selection framework that is based on mutual information ranking, which aims to select the most informative features for better skin lesion classification. Pre-processing stages such as noise removal, extraction of hair artifacts, data augmentation and tri-stage segmentation are performed on dermoscopic images to improve the visibility of the lesions and make feature extraction more reliable. Subsequently, a comprehensive set of handcrafted features were extracted which include texture features computed from Gray Level Co-occurrence Matrix (GLCM) and Local Binary Patterns (LBP), colour descriptors, shape features and multi resolution features using the Redundant Discrete Wavelet Transform (RDWT). A total of 56 handcrafted features are extracted and applied the MI based ranking method to select the most relevant features for the class labels. Features having MI values greater than 0.05 are retained which gives 15 selected features and 73.21% reduction in feature dimensionality. Support Vector Machine, Random Forest, Logistic Regression, Decision Tree, Na\u00efve Bayes and XGBoost classifiers are used to evaluate the selected features. The best accuracy, precision, sensitivity, specificity and an F1 score are obtained by the model of XGBoost with 85.92%, 86.90%, 89.00%, 78.30% and 87.93% respectively. The result indicates that the proposed feature selection technique based on MI enhances the classification accuracy by decreasing the number of features.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-09T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.57
+ },
+ "https://www.nature.com/articles/s41598-026-82559-7": {
+  "guid": "https://www.nature.com/articles/s41598-026-82559-7",
+  "title": "Iron doping modulates anti-cancer properties of Mn3O4 nanocrystals against lymphoma to reinforce oxidative stress",
+  "link": "https://www.nature.com/articles/s41598-026-82559-7",
+  "abstract": "Manganese oxide nanoparticles (NPs) have emerged as effective anti-cancer agents with their cytotoxicity linked to alterations of redox homeostasis and cell death induction. Biological properties of manganese oxide NPs can be modulated by their modifications, e.g., iron doping. In this study, iron-doped and non-doped manganese oxide (Mn3O4:Fe3+ and Mn3O4, respectively) NPs were tested in vitro against a range of diffuse large B-cell lymphoma (DLBCL) cell lines to compare their anti-lymphoma properties. Cytotoxicity of the synthesized and well-characterized NPs (analyzed by high-resolution transmission electron microscopy, energy-dispersive X-ray spectroscopy, powder X-ray diffraction, etc.) was tested using the Alamar Blue assay. Oxidase-mimicking activity in a cell-free environment was determined. The ability to trigger apoptosis was evaluated by the flow cytometry-based Annexin V-FITC/7-aminoactinomycin D staining and caspase-3/7 assay. Impairment of redox homeostasis triggered by Mn3O4:Fe3+ and Mn3O4 NPs was detected by flow cytometry using reactive oxygen species (ROS)-sensitive 2\u2019,7\u2019-dichlorodihydrofluorescein diacetate (H2DCFDA) staining, a BODIPY 581/591 C11 lipid peroxidation sensor, and a reduced glutathione (GSH)-sensitive ThiolTracker Violet probe. Iron was quantified by the FerroOrange probe. Unexpectedly, iron doping reduced the overall cell-killing properties of Mn3O4 nanocrystals, particularly their ability to induce caspase-associated apoptosis in OCI-Ly7 cells. Although the oxidase-mimicking activity of both NPs in a cell-free milieu was comparable, Mn3O4:Fe3+ NPs were found to be a more potent inducer of ROS production and lipid peroxidation in DLBCL cell lines. The difference between the impact of Mn3O4:Fe3+ and Mn3O4 NPs on redox homeostasis of DLBCL cells was shown to be at least partly associated with elevation of the intracellular Fe2+ content triggered by iron-doped NPs exclusively, suggesting the contribution of Fenton reaction-dependent, iron-mediated ROS production to Mn3O4:Fe3+ NP-induced oxidative stress. Importantly, the lack of noticeable Mn3O4 nanocrystal-mediated ROS production was linked to GSH upregulation. Iron-free Mn3O4 NPs are more effective anti-DLBCL agents in vitro than their iron-doped counterparts. Oxidative stress and ferrous iron accumulation triggered by Mn3O4:Fe3+ NPs do not improve their effectiveness against DLBCL cell lines in comparison to Mn3O4 NPs. Our study demonstrates the potential of manganese oxide nanomaterials as anti-lymphoma nanodrugs and underscores the importance of accurate optimization of metal oxide nanomaterials through their modification, such as metal doping.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-09T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.8
+ },
+ "https://www.nature.com/articles/s41388-026-04091-2": {
+  "guid": "https://www.nature.com/articles/s41388-026-04091-2",
+  "title": "MeCP2 recruits KDM2A to epigenetically drive pazopanib resistance in clear cell renal cell carcinoma",
+  "link": "https://www.nature.com/articles/s41388-026-04091-2",
+  "abstract": "Persistent drug resistance to tyrosine kinase inhibitors (TKIs) has become a major barrier to extending the survival of patients with clear cell renal cell carcinoma (ccRCC). In this study, we identified methyl-CpG-binding protein 2 (MeCP2) as a regulator associated with TKI resistance in ccRCC. Increased MeCP2 expression was observed in pazopanib-resistant ccRCC tissues and cell lines, where it was associated with lipid metabolic reprogramming and reduced sensitivity to pazopanib. Using coimmunoprecipitation coupled with LC\u2013MS/MS and confocal microscopy, we identified lysine demethylase 2A (KDM2A) as a MeCP2-associated protein linked to transcriptional regulation of MeCP2 target genes in conjunction with alterations in histone H3 lysine 36 methylation. Further investigation revealed that MeCP2 is involved in the regulation of lipid metabolism-related genes associated with lipid accumulation in pazopanib-resistant ccRCC cells. Together, our findings suggest that MeCP2 contributes to pazopanib resistance through lipid metabolic reprogramming and epigenetic regulation involving KDM2A, highlighting MeCP2 as a potential therapeutic target to improve sensitivity to TKIs in ccRCC. Clear cell renal cell carcinoma is the most common type of kidney cancer. Pazopanib can help control advanced disease, but many tumors eventually stop responding to treatment. We investigated why this resistance develops and whether it could be reversed. Using kidney cancer cells, patient samples, and mouse tumor models, we studied a protein called MeCP2. We found that MeCP2 was increased in pazopanib-resistant cancer cells and was linked to greater fat accumulation inside the cells. MeCP2 worked with another protein, KDM2A, to change the activity of genes involved in fat metabolism, making the cancer cells less sensitive to pazopanib. Reducing MeCP2 restored sensitivity to pazopanib in resistant models. These findings suggest that targeting MeCP2 or the processes it controls may provide a future way to improve treatment response in kidney cancer, although further research is needed before such an approach could be used in patients.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-09T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.42
+ },
+ "https://www.nature.com/articles/s41416-026-03654-0": {
+  "guid": "https://www.nature.com/articles/s41416-026-03654-0",
+  "title": "Scar-associated macrophages promote liver metastasis via an SPP1/GPNMB-ITGAV signaling axis",
+  "link": "https://www.nature.com/articles/s41416-026-03654-0",
+  "abstract": "Liver metastasis is the main cause of death from colorectal and pancreatic cancers. Alcoholic and nonalcoholic fatty liver diseases (ALD and NAFLD) promote liver metastasis, but the mechanism remains unclear. We established a CCl\u2084-induced liver injury model with intrasplenic tumour injection and tested SPP1/GPNMB function using knockout mice and co-culture assays. Cilengitide was evaluated as an ITGAV inhibitor. SAMs expanded in fibrotic livers and highly expressed SPP1 and GPNMB. SAM-derived SPP1 and GPNMB bound ITGAV on cancer cells, activating P-Fak/P-Src signalling to promote tumour progression. Cilengitide blocked this pathway and inhibited liver metastasis. Liver injury- and fibrosis-associated SAMs accelerate liver metastasis, suggesting that targeting SAMs may prevent cancer relapse.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-09T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.38
+ },
+ "https://www.nature.com/articles/s41598-026-83746-2": {
+  "guid": "https://www.nature.com/articles/s41598-026-83746-2",
+  "title": "Temporal trends in stage, treatment, and survival of pancreatic ductal adenocarcinoma in the S\u00e3o Paulo hospital cancer registry, Brazil, 2000\u20132024",
+  "link": "https://www.nature.com/articles/s41598-026-83746-2",
+  "abstract": "Large-scale real-world evidence on long-term changes in the care and outcomes of pancreatic ductal adenocarcinoma (PDAC) in Brazil is limited. We analyzed 12,918 patients with PDAC diagnosed between 2000 and 2024 in the hospital-based S\u00e3o Paulo State Hospital Cancer Registry. The proportion of PDAC among analytical cancer cases increased from 0.6% to 1.3%. After harmonization of staging across TNM editions, approximately 60% of patients with known stage presented with metastatic disease from 2006 onward, without a temporal trend. Recorded surgery decreased and chemotherapy increased. Median overall survival increased from 5.6 to 6.4 months. In non-metastatic disease, median survival increased from 8.3 to 15.0 months (adjusted hazard ratio [HR] for 2021\u20132024 vs. 2000\u20132005, 0.62; 95% confidence interval [CI], 0.56\u20130.70). In metastatic disease, median survival remained below 4 months (3.4 vs. 3.6 months), although 12-month survival increased from 12.6% to 19.4% (HR, 0.84; 95% CI, 0.76\u20130.93). Overall, 45.3% of patients with metastatic disease had no recorded chemotherapy, without change over time; early death and poor clinical condition were the most frequently recorded reasons. Over 25 years, progress in PDAC outcomes was modest and greatest in non-metastatic disease.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-08T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.1
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.03.771253v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.03.771253v1?rss=1",
+  "title": "Aberrant surface localization of intracellular proteins in AML expands the immunotherapeutically targetable landscape",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.03.771253v1?rss=1",
+  "abstract": "Immunotherapies have limited utility in acute myeloid leukemia (AML) due to lack of tumor-specific surface antigens. We use multiple methods of surface proteomics to comprehensively map the surfaceome of AML primary tumors and non-malignant comparators. We first identify CD209 as a promising AML antigen for antibody drug conjugate (ADC) targeting. We next examine the swath of identified proteins previously annotated as intracellularly localized. Through proteomic and biochemical validation, our data suggest multiple classes of typically intracellular proteins are aberrantly displayed on the AML surface. We specifically probe Golgi-annotated GORASP2, which we find via photocatalytic proximity labeling to have similar interactors to canonical AML membrane proteins. We validate GORASP2 as localized to the surface of AML tumors but not other cells, and can be targeted by an ADC. Together, our findings expand the AML surface landscape and suggest non-canonical protein localization on the plasma membrane represents an exploitable therapeutic feature in cancer.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-08T00:00:00+00:00",
+  "type": "",
+  "score": 1.03
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.04.771359v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.04.771359v1?rss=1",
+  "title": "Not Just Passengers: Shotgun Metagenomics Indicates Structured Tumour-Associated Microbiome in Non-Small Cell Lung Carcinoma",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.04.771359v1?rss=1",
+  "abstract": "Non-small cell lung carcinoma (NSCLC) is the leading cause of cancer-related deaths worldwide. Although the lung microbiome has been linked to NSCLC biology, it remains unclear whether reported microbial signals are truly tumour-associated or reflect background airway microbiota. To address this, we performed shotgun metagenomic sequencing of microbial DNA extracted from resected tumour and matched normal-adjacent lung tissue from NSCLC patients recruited at a tertiary healthcare centre in New Delhi, India, along with healthy-donor lung controls. Taxonomic and functional profiles were generated using Woltka and HUMAnN3, followed by a three-step taxonomic filtering strategy to remove healthy control-enriched taxa and shared disease-associated background signals before paired differential abundance, compositional, phylogenetic, network, and pathway analyses. The filtered paired analysis identified a small but reproducible set of tumour-enriched microbial taxa that distinguished tumour tissue from matched normal-adjacent tissue. These taxa were not randomly distributed across the microbial phylogeny, but grouped into coordinated tumour-associated clades that were elevated across most patient pairs. Tumour tissue also showed a denser co-occurrence network, with tumour-associated taxa occupying more central positions, and these clades were linked to functional programmes distinct from those associated with normal tissue. Together, these findings suggest that the NSCLC tumour microenvironment supports a structured and functionally coherent microbial community rather than a passive collection of colonising microbes. This study also highlights the value of paired resection-based sampling for identifying tumour-associated microbial signals in low-biomass lung tissue. Keywords: NSCLC, Lung Microbiome, Metagenomics, Intratumoural Microbiota, Genomics",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-08T00:00:00+00:00",
+  "type": "",
+  "score": 1.06
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.03.771174v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.03.771174v1?rss=1",
+  "title": "Tahoe Signatures: a validated gene-set resource for interpreting perturbation transcriptomics",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.03.771174v1?rss=1",
+  "abstract": "We present Tahoe Signatures, a compact panel of 37 gene-sets for interpreting cell-autonomous cancer processes. In cancer cell lines, 34 of the 37 tested processes had a validated readout. Gene-sets capturing various aspects of gene function and perturbation response are commonly used for genomics data analysis by biologists and, increasingly, AI agents. MSigDB is a popular and authoritative source. It includes a highly curated set of 50 hallmarks and 189 oncogenic signature gene-sets. While analyzing large-scale perturbation atlases, including non-public proprietary data, we discovered that MSigDB hallmark and oncogenic signatures do not always behave in the expected way. We are publishing Tahoe Signatures as a validated selection of MSigDB and other published gene-sets. We demonstrate that these gene-sets are better than randomly sampled ones, and capture more information than mere proliferation modulation. They constitute a compact and biologically grounded set of features to interpret transcriptomic drug response or other perturbation experiments relevant to oncology. The selected gene-sets and their validation evidence are listed in the supplementary tables.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-08T00:00:00+00:00",
+  "type": "",
+  "score": 1.08
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.01.770523v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.01.770523v1?rss=1",
+  "title": "Mechanosensing machinery in human bladder tumors is a myeloid program",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.01.770523v1?rss=1",
+  "abstract": "Mechanical force is treated as an instructive input to immune cells, yet whether the apparatus that transduces it is present in human tumors is rarely asked. We asked it in bladder cancer, a cyclically loaded organ whose standard immunotherapy acts at a mechanically distinctive surface. A GEO scan (772 series screened, 174 qualifying) yielded 21 bulk matrices (2,474 samples) and 13 single-cell or spatial datasets (1,227,041 cells and spots), interrogated for a 24-gene panel of channels, YAP/TAZ output, the adhesome, nuclear mechanics and galectins. Four of five modules rose with stage, but only one rise is specific. Against 5,000 size-matched random gene sets, only the YAP-target module cleared the background: pooled Hedges' g = +1.08 (95% CI +0.88 to +1.28), k = 7, empirical p = 0.015, reproduced in TCGA-BLCA. It alone survived adjustment for stromal content (+0.33), subtype and proliferation; the other three rises fell to zero. The channel module did not move because its genes oppose one another: PIEZO1 rose (+0.36) while PIEZO2 (-0.29) and TRPV4 (-0.33) fell; at fixed stromal content it falls (-0.42). In bulk tissue the machinery tracked stromal rather than lymphoid content, and among immune compartments the monocyte and macrophage lineage led (galectins, {rho}= +0.46, against +0.27 for T cells). Paired across 144 libraries, myeloid cells carried more machinery than T and NK cells for LGALS9 (+1.05, in 142 of 144), THBS1, LGALS1, LGALS3, ZYX, ITGAV, LMNA and TRPV4, led by dendritic cells, monocytes and macrophages. PIEZO1 was the exception, flat between myeloid and lymphoid cells, consistent only in endothelium. Polarization lean shifted panel expression reproducibly but weakly (|{rho}| [\u2264] 0.13), anatomy mattered more, LMNA differing by +1.95 log2 CPM between tumor tissue and blood. Two axes returned nulls: across 2,512 library-level tests no panel feature separated BCG-naive from BCG-recurrent or BCG-unresponsive disease (minimum q = 0.30), and none was prognostic. The machinery is present and myeloid-biased, and its YAP-target output is stage-graded, though the panel as a whole is not and most of the gradient tracks composition. It is not a readout of BCG response at the power available.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-08T00:00:00+00:00",
+  "type": "",
+  "score": 1.12
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.03.770307v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.03.770307v1?rss=1",
+  "title": "Novel OSM-induced Ribosome Biogenesis promotes HER2-negative breast cancer progression through EMT and cytoskeletal reorganization",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.03.770307v1?rss=1",
+  "abstract": "Five-year survival for breast cancer patients with invasive ductal carcinoma plummets from 95% (non-metastatic) to 27%(metastatic). Knowing HER2 status is critical to determine the best therapeutic option and improve disease outcomes for breast cancer patients. Oncostatin M (OSM), is a proinflammatory cytokine that promotes an epithelial-mesenchymal transition (EMT) in HER2- breast cancer cells, however its role in HER2+ remains poorly understood. EMT is characterized by a gain of mesenchymal characteristics, and is accompanied by cytoskeletal remodeling and changes in cell mechanics that promote migration and invasion. Cells undergoing EMT have increased protein synthesis requirements, and to meet the energetic demands these cells suffer, they must accelerate ribosomal synthesis, a limiting step in translational capacity. Here we identify ribosome biogenesis (RiBi) as a previously unrecognized HER2-dependent arm of OSM signaling: OSM engages RNA polymerase I and III to increase rRNA synthesis and protein translation, supporting the EMT program in HER2- breast cancer cells. Transcriptomics analysis from breast cancer patient's tissue, serum, and in vitro cell lines demonstrate the association between OSM and breast cancer survival in a HER2-dependent manner and reveal a new mechanism for OSM-promoted breast cancer progression in this patient subgroup. Unbiased analysis revealed an unexpected mechanism: the top OSM-induced processes in HER2- cells were all ribosomal RNA processing and ribosome biogenesis, and HER2- cells responded with roughly seven times more differentially expressed genes than HER2+ cells. In vitro, experimental studies show that OSM promotes migration and invasion in HER2- cells via loss of tight junction integrity (ZO-1, claudin-3), actin remodeling, and a ~45% decrease in cell stiffness, and that this phenotypical change was facilitated by increasing ribosome biogenesis. This novel association was also observed in vivo with increased tumor volumes and ribosome biogenesis markers in the OSM-overexpressing group. To our knowledge, this is the first study to link an inflammatory cytokine OSM to RNA pol-driven RiBi and increased translation, and to show that OSM alters tumor-cell mechanics. Overall these findings define an OSM-RiBi-EMT axis operating in HER2- BC and suggest that these patients are most likely to benefit from anti-OSM/OSMR therapy.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-08T00:00:00+00:00",
+  "type": "",
+  "score": 0.99
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.02.770692v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.02.770692v1?rss=1",
+  "title": "Spatial modeling reveals collagen IV guided motility as a driver of immune exclusion in immunotherapy-resistant clear cell renal cell carcinoma",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.02.770692v1?rss=1",
+  "abstract": "The treatment of clear-cell renal cell carcinoma has been revolutionized by the introduction of immune checkpoint inhibitor therapies, but many patients fail due to the development of resistance. Recent evidence indicates that resistance is not merely tumor-intrinsic, but also driven by interactions among tumor cells, immune populations, and the surrounding tumor microenvironment. Spatial computational models, such as agent-based models, are highly suitable to generate and test hypotheses regarding microenvironmental resistance, but are notoriously difficult to calibrate using non-spatial temporal data or single-timepoint spatial multiplex imaging data. Here we develop a parsimonious agent-based model of tumor-immune interactions and introduce a novel method for model calibration to patient samples before and after immunotherapy using spatial statistical measures. We consider three variants of the model: a well-mixed differential equation (assumes that tumor-immune interactions are not spatially dependent), a spatial model of local tumor-immune interactions, and a spatial model of local tumor-immune interactions with environmental-mediated immune exclusion driven by type IV collagen contact guidance. We show that the spatiotemporal dynamics of immunotherapy resistance can only be explained by environmental-mediated immune exclusion driven by collagen, suggesting a target for improving immunotherapy.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-08T00:00:00+00:00",
+  "type": "",
+  "score": 1.32
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.04.769273v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.04.769273v1?rss=1",
+  "title": "Tissue and solid tumor extracellular vesicles are restricted from the circulation by local phagocytes.",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.04.769273v1?rss=1",
+  "abstract": "Extracellular vesicles (EVs) from solid tumors are promising liquid biopsy analytes, yet their circulating fraction remains poorly defined. In patients with prostate or lung adenocarcinoma, epithelial EV signal was scarce in plasma despite robust local production. We developed EVRep, a multifunctional reporter, and a matched control, FLG, to distinguish vesicle-associated signal from free reporter, enabling sensitive quantification, fluorescence imaging, and affinity purification. Across ten matched genetically engineered mouse models spanning parenchymal tissues, hematopoietic compartments, and autochthonous solid tumors, tissue EVs were abundant locally but scarce in plasma, whereas hematopoietic EVs predominated. Malignant transformation did not overcome this restriction. Local phagocytes intercepted tissue and solid tumor EVs, with tissue-resident alveolar macrophages showing the greatest uptake in lung models. Pharmacologic phagocyte depletion markedly increased circulating EV representation. These findings identify local phagocytic interception as a modifiable biological barrier between local EV production and systemic dissemination, suggesting opportunities to improve liquid biopsy.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-08T00:00:00+00:00",
+  "type": "",
+  "score": 1.12
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.04.771471v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.04.771471v1?rss=1",
+  "title": "Epigenetic CBP-p300 paralog asymmetry governs stem-like T cell fate and anti-tumour immunity",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.04.771471v1?rss=1",
+  "abstract": "Adoptive T cell therapies can induce durable cancer regression in certain hematological malignancies, but their efficacy is often limited by poor persistence and T cell exhaustion. We identified non-redundant roles for the paralogous acetyltransferases CBP and p300 in regulating CD8 T cell fate. Endogenous degron models and integrated transcriptomic and epigenetic profiling demonstrated that selective CBP depletion promoted T cell stemness, destabilized effector- and exhaustion-associated chromatin states, and preserved memory-associated programs. A CBP-selective PROTAC phenocopied these effects, supporting CBP as the principal paralog controlling this differentiation program. Transient CBP perturbation during ex vivo activation enhanced T cell persistence and anti-tumour activity across multiple tumour models, including CAR T cell therapies. Together, these findings reveal a non-redundant role for CBP in regulating T cell differentiation and anti-tumour immunity.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-08T00:00:00+00:00",
+  "type": "",
+  "score": 1.62
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.04.771535v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.04.771535v1?rss=1",
+  "title": "Tumor endothelial cells promote metastasis as functional components of heterotypic tumor clusters",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.04.771535v1?rss=1",
+  "abstract": "Circulating tumor cell (CTC) clusters play an important role in hematogenous metastasis, and interactions with nonmalignant cells can enhance their metastatic potential. However, the presence and functional significance of endothelial cells (ECs) within heterotypic tumor clusters remain unclear. Here, we investigated the clinical relevance and metastatic function of heterotypic tumor-EC clusters in renal cell carcinoma (RCC). Histopathological analysis identified intravascular tumor cell clusters surrounded by ECs in primary RCC specimens, and their presence was associated with shorter progression-free survival in patients without distant metastasis. Using a marker-independent microfluidic device, multicellular clusters containing tumor cells and EC-associated components were detected in the peripheral blood of patients with RCC. To investigate the functional contribution of tumor endothelial cells (TECs), we established an experimental model of heterotypic tumor clusters that recapitulated the endothelial organization observed in clinical specimens. Clusters containing TECs exhibited enhanced pulmonary metastasis compared with tumor-only or normal EC-containing clusters despite comparable initial lung accumulation. This metastatic advantage was accompanied with increased transendothelial migration, survival under nutrient-restricted conditions, and tumorigenic potential. Mechanistically, TEC-derived TGF{beta}2 induced the expression of MMP2 in tumor cells, and the knockdown of either TEC-derived TGF{beta}2 or tumor cell MMP2 suppressed transendothelial migration. Similar metastasis-promoting effects of TECs were observed in a melanoma model. Collectively, these findings indicate the previously underappreciated role of TECs as functional components of heterotypic tumor clusters that promote hematogenous metastasis, thereby highlighting the potential clinical significance of tumor-EC clusters.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-08T00:00:00+00:00",
+  "type": "",
+  "score": 0.98
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.07.772100v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.07.772100v1?rss=1",
+  "title": "CD40 agonism and epigenetic reprogramming enhance immunotherapy response in high-risk neuroblastoma",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.772100v1?rss=1",
+  "abstract": "High-risk neuroblastoma remains a leading cause of pediatric cancer mortality despite anti-GD2 immunotherapy, owing in part to poor immunogenicity, defective antigen presentation, and an immunosuppressive tumor microenvironment. Here, we investigated whether CD40 agonism and epigenetic reprogramming could overcome mechanisms of immune resistance in high-risk neuroblastoma. In syngeneic flank and orthotopic high-risk neuroblastoma models, CD40 agonism augmented the antitumor activity of anti-GD2 therapy, while the addition of the DNA methyltransferase inhibitor guadecitabine and the histone deacetylase inhibitor entinostat further improved tumor control and survival. These epigenetic modifier inhibitors restored tumor expression of antigen-processing machinery and MHC-I in murine and human neuroblastoma models, consistent with reversal of immune-evasion programs. Single-cell transcriptomics, ex vivo live-tissue metabolic imaging, and flow cytometric analyses revealed extensive remodeling of tumor, stromal, and immune compartments, including shifts in tumor-cell states, fibroblast composition, extracellular matrix organization, and myeloid-cell activation programs. These changes were accompanied by broad metabolic reprogramming and preceded the delayed accumulation activated, cytotoxic CD8+ T-cells required for therapeutic efficacy. Collectively, these findings identify epigenetic reprogramming as a strategy that restores tumor immunogenicity and promotes coordinated remodeling of the tumor microenvironment, thereby enabling effective anti-GD2/CD40-based immunotherapy in high-risk neuroblastoma.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-08T00:00:00+00:00",
+  "type": "",
+  "score": 1.21
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.04.771481v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.04.771481v1?rss=1",
+  "title": "Human B-cell leukemia arises from a targetable preleukemic stem cell reservoir",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.04.771481v1?rss=1",
+  "abstract": "Many leukemias arise from preleukemic cells that carry the founder mutation but are not malignant, persisting silently for years. In myeloid malignancy they are well characterized and therapeutically targetable. In B-cell acute lymphoblastic leukemia (B-ALL), they survive therapy and seed relapse, yet their dependencies are unknown. We induced the endogenous Philadelphia chromosome translocation by CRISPR/Cas9 in human primary hematopoietic stem and progenitor cells, followed by xenotransplantation. This generated a preleukemic state arising in hematopoietic stem cells that expanded inflammatory ProB cells without leukemic self-renewal, requiring a cooperating lesion to transform. Preleukemic hematopoietic stem cells depended on oxidative phosphorylation, shared by Philadelphia-like and other high-risk B-ALL. Inhibiting oxidative phosphorylation depleted this human preleukemic reservoir in xenografts and in hematopoietic stem cells from B-ALL patients.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-08T00:00:00+00:00",
+  "type": "",
+  "score": 1.06
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.04.771282v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.04.771282v1?rss=1",
+  "title": "Hematopoietic stem cell derived macrophage restricted delivery platform for gliomas",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.04.771282v1?rss=1",
+  "abstract": "Glioblastoma (GBM) has shown limited responsiveness to current immunotherapies. Tumor-associated macrophages (TAMs) constitute up to 50% of the cellular composition with 85% of TAMs originating from infiltrating macrophages/monocytes, while the remaining 15% are brain-resident microglia. Current adoptive cell therapies have shown limited frequency, distribution, and persistence in the glioma tumor microenvironment (TME). To overcome this, we developed a macrophage-restricted gene delivery platform using lentiviral engineered hematopoietic stem cells (HSCs). To achieve lineage specificity, the human CD68 (hCD68) promoter was utilized which demonstrates strong gene expression across both human and murine macrophages. Transplantation of donor CD45.1 HSCs into lethally irradiated recipient CD45.2 mice leads to reconstitution of blood lineages that were stably maintained over a 2-month monitoring period. Intracranial implantation of murine glioma cells seven weeks post-HSC transplantation resulted in infiltration of over 90% donor-derived CD68 positive myeloid cells into the brain TME. In a post-tumor implantation cohort, recipient mice underwent intracranial implantation of murine glioma cells followed by transplantation. Using a hCD68 promoter-driven mCherry lentivirus reporter system, mCherry expression was detected in 40.1% plusmn 6.3% of CD68 positive donor-derived TAMs but was absent in donor-derived CD68 positive lineages from the spleen, peripheral blood, and bone marrow. Collectively, these results demonstrate the potential of utilizing our macrophage-restricted, TME-induced, HSC-based gene delivery platform for a variety of payloads, alone, or in combination with existing immunotherapies, for glioma and other immunosuppressive malignancies.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-08T00:00:00+00:00",
+  "type": "",
+  "score": 1.9
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.04.771445v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.04.771445v1?rss=1",
+  "title": "Progesterone receptor reprograms estrogen signaling in endometrial cancer through altered genomic binding",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.04.771445v1?rss=1",
+  "abstract": "Progesterone is effective at opposing estrogen-driven growth in endometrial cancer (EC); however, the molecular basis of progesterone receptor (PR) and estrogen receptor alpha (ER) antagonism remains poorly understood. In breast cancer, where progesterone and estrogen can act cooperatively, ER and PR work together through shared genomic binding sites. To determine how PR and ER influence each other's actions in EC, we established Ishikawa and HCI-EC-23 cells with inducible PR expression. Treatment with progesterone reduced growth specifically in PR-expressing cells. The addition of progesterone to PR-expressing models attenuated estrogen-induced gene expression, while much of the progesterone-associated expression pattern remained unaffected by combined treatment. ER chromatin occupancy was altered at thousands of sites in the combination treatment compared to estrogen alone, with the majority of gained ER sites also occupied by PR. Reduced ER bound sites were found near estrogen-induced genes that lost their induction in the combination treatment, while gained ER sites were found near progesterone-induced genes that maintained expression in the combination treatment. In contrast to EC cells, T-47D breast cancer cells exhibited increased growth with progesterone treatment. T-47D cells showed similar relocalization of ER upon combination treatment, although there was more binding and transcriptional response overlap between estrogen-only and progesterone-only treated samples. PR bound sites differed substantially between cell-types, consistent with the opposite effects on growth. Overall, we found that similar molecular mechanisms underlie ER and PR joint activity in breast and EC cells, but with phenotypic and transcriptional cooperativity observed in breast cancer and antagonism found in EC.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-08T00:00:00+00:00",
+  "type": "",
+  "score": 0.66
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.03.770819v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.03.770819v1?rss=1",
+  "title": "Targeting MDM2 and Thymidylate Synthesis Suppresses Neurofibromatosis Type 1 Premalignant Peripheral Nerve Sheath Tumors in Human and Murine Preclinical Models",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.03.770819v1?rss=1",
+  "abstract": "Atypical neurofibromatous neoplasms of uncertain biological potential (ANNUBPs) represent a critical premalignant transition in Neurofibromatosis type 1 (NF1), characterized by co-deletion of CDKN2A/B in NF1-deficient Schwann cells and a high propensity to transform into life-threatening malignant peripheral nerve sheath tumors. To overcome the limitations of current immunocompetent ANNUBP models, we generated a syngeneic murine platform using inducible CRISPR-Cas9 co-deletion of Cdkn2a/b in primary Nf1-deficient Schwann cells, complemented by gene-edited human induced pluripotent stem cell (iPSC)-derived Schwann cells. Syngeneic allograft tumors and cross-species multi-omic profiling demonstrated that CDKN2A/B loss drives pro-migratory phenotypes, microenvironmental remodeling, and in vivo reactivation of E2F and MYC cell-cycle programs alongside a conserved disruption of pyrimidine and one-carbon metabolism. Integrated metabolomic analysis and nucleoside rescue assays identified a rate-limiting dependency on de novo thymidylate synthesis in ANNUBP model cells, where direct inhibition of thymidylate synthase selectively triggered replication fork stalling, DNA damage, and apoptosis. Additional drug screening uncovered selective sensitivities to MDM2 inhibition and antifolates. Crucially, combining the MEK inhibitor mirdametinib with methotrexate or the MDM2 inhibitor navtemadlin yielded potent cytotoxicity in vitro, while mirdametinib combined with methotrexate significantly prolonged survival in vivo. Overall, our findings describe the functional consequences of CDKN2A/B loss in premalignant peripheral nerve sheath tumors, nominating MEK-directed rational combinations and metabolic pathway inhibition as clinically relevant approaches for therapeutic intervention in NF1-associated ANNUBPs.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-08T00:00:00+00:00",
+  "type": "",
+  "score": 2.0
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.04.771436v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.04.771436v1?rss=1",
+  "title": "Exploiting the temporal asymmetry of reversible addiction to suppress kinase inhibitor resistance",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.04.771436v1?rss=1",
+  "abstract": "Drug addiction renders malignancies vulnerable to treatment breaks, but a rationale on how such breaks should be designed is lacking. Combining longitudinal experiments in cells derived from Anaplastic Large Cell Lymphoma (ALCL) patient-derived xenografts exposed to Anaplastic Lymphoma Kinase (ALK) inhibitors with mathematical models quantified the gradual, reversible evolution of resistance and addiction to kinase inhibitors. We show that the relative time scale at which addiction and resistance are acquired and lost is key to designing therapeutic strategies that maximize response by maintaining addiction. There exists a striking temporal asymmetry: drug sensitivity recovered five times faster upon treatment withdrawal than resistance developed during drug exposure. This asymmetry favors intermittent treatment schedules with short drug breaks, a prediction subsequently validated experimentally. Extending these findings to long-term treatment simulations, we demonstrate that short treatment breaks in both intermittent and adaptive therapy can exploit addiction to induce stable population decrease.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-08T00:00:00+00:00",
+  "type": "",
+  "score": 1.5
  }
 }
