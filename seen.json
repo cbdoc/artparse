@@ -1059,16 +1059,6 @@
   "type": "",
   "score": 1.35
  },
- "https://www.nature.com/articles/s41568-026-00982-4": {
-  "guid": "https://www.nature.com/articles/s41568-026-00982-4",
-  "title": "Making breast cancer innovation deliver for every woman",
-  "link": "https://www.nature.com/articles/s41568-026-00982-4",
-  "abstract": "Nature Reviews Cancer, Published online: 11 September 2026; doi:10.1038/s41568-026-00982-4 Despite remarkable advances in our understanding of breast cancer biology and in the diagnosis and treatment of the disease, outcomes remain deeply influenced by where people live, how health systems function and whether care pathways are effectively coordinated. In this Comment, Miriam Mutebi outlines how we can translate innovation into equitable patient benefits.",
-  "source": "Nature Reviews Cancer",
-  "date": "2026-09-11T00:00:00+00:00",
-  "type": "",
-  "score": 0.56
- },
  "https://www.nature.com/articles/s41392-026-03039-y": {
   "guid": "https://www.nature.com/articles/s41392-026-03039-y",
   "title": "Histone H4K5 lactylation-driven feedback loop modulates glycerol-linked immunosuppressive activity of tumor-associated T regulatory cells",
@@ -9499,16 +9489,6 @@
   "type": "Article",
   "score": 1.0
  },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)00944-X?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)00944-X?rss=yes",
-  "title": "Glycocalyx-edited mesenchymal stem/stromal cell therapy in advanced osteoporosis",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)00944-X?rss=yes",
-  "abstract": "Mesenchymal stem/stromal cell (MSC)-based therapy holds promise for reversal of bone loss in osteoporosis. This phase 1 study establishes the safety and feasibility of intravenous administration of glycocalyx-engineered human MSCs and provides evidence that MSCs derived from the bone marrow of older individuals with osteoporosis retain clinically meaningful osteoregenerative capacity.",
-  "source": "Cell",
-  "date": "2026-09-11T00:00:00+00:00",
-  "type": "Article",
-  "score": 0.17
- },
  "https://www.cell.com/cell/fulltext/S0092-8674(26)01203-1?rss=yes": {
   "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01203-1?rss=yes",
   "title": "A fluctuation test for gastruloid heterogeneity",
@@ -9528,16 +9508,6 @@
   "date": "2026-10-08T00:00:00+00:00",
   "type": "Resource",
   "score": 0.21
- },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)00997-9?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)00997-9?rss=yes",
-  "title": "Metax enables accurate cross-domain taxonomic profiling of metagenomes",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)00997-9?rss=yes",
-  "abstract": "Metax is a cross-domain metagenomic profiler that uses genome-wide coverage evidence to improve species-level microbial profiling and distinguish supported taxa from artifacts. Across diverse datasets, Metax enables robust taxonomic profiling, pathogen detection, contamination assessment, and discovery of disease-associated bacterial and viral signatures.",
-  "source": "Cell",
-  "date": "2026-09-11T00:00:00+00:00",
-  "type": "Resource",
-  "score": 0.25
  },
  "https://www.cell.com/cell/fulltext/S0092-8674(26)01217-1?rss=yes": {
   "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01217-1?rss=yes",
@@ -19979,16 +19949,6 @@
   "type": "Article",
   "score": 2.65
  },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)00996-7?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)00996-7?rss=yes",
-  "title": "Mitochondrial ATP promotes T cell differentiation through chromatin accessibility",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)00996-7?rss=yes",
-  "abstract": "Cell-mediated immunity requires cytotoxic CD8+ T cells that adopt and maintain an effector phenotype. Here, D-\u03b1-hydroxybutyrate (DAHB) is shown to act as a metabolic adjuvant, driving the conversion of proliferating CD8+ T cells into cytotoxic effector cells by linking mitochondrial ATP production to chromatin remodeling and gene expression.",
-  "source": "Cell",
-  "date": "2026-09-11T00:00:00+00:00",
-  "type": "Article",
-  "score": 1.29
- },
  "https://www.cell.com/cell/fulltext/S0092-8674(26)01004-4?rss=yes": {
   "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01004-4?rss=yes",
   "title": "Programmed ribosomal frameshifting triggers translational stress to promote viral replication",
@@ -25788,5 +25748,95 @@
   "date": "2026-12-09T00:00:00+00:00",
   "type": "",
   "score": 2.07
+ },
+ "https://www.nature.com/articles/s41392-026-03014-7": {
+  "guid": "https://www.nature.com/articles/s41392-026-03014-7",
+  "title": "Dynamic oncogene activity metabolically reprograms the tryptophan\u2013kynurenine\u2013AHR axis driving immune evasion and tumor progression in Ewing sarcoma",
+  "link": "https://www.nature.com/articles/s41392-026-03014-7",
+  "abstract": "The extent to which dynamic changes in oncogene activity shape cancer cell metabolism and drive disease progression remains poorly understood. Ewing sarcoma (EwS), driven by EWSR1::ETS fusion transcription factors, constitutes an ideal model to interrogate this question, as fluctuations in fusion activity direct divergent transcriptional programs. While EWSR1::ETS-high cells display a rather sessile but proliferative phenotype, EWSR1::ETS-low cells are more invasive. Yet, the mechanisms underlying these different phenotypes remain poorly characterized. Here, by employing an integrative functional metabolomics approach, we link reduced EWSR1::ETS activity in primary EwS tumors to adverse clinical outcome and pronounced activation of the aryl hydrocarbon receptor (AHR) pathway. Low EWSR1::ETS states foster tryptophan catabolism and accumulation of the endogenous AHR agonist kynurenine, which in turn promotes an immunosuppressive tumor microenvironment characterized by impaired natural killer (NK) cell cytotoxicity and enrichment of immunoregulatory infiltrates. Functionally, AHR silencing or pharmacological inhibition improves NK cell-mediated killing of EwS cells, while also directly suppressing EwS cell proliferation, clonogenicity, and spheroid growth in plasma-like media. Both knockdown and inhibition of AHR reduces tumor burden in subcutaneous xenograft models, while genetic inhibition of AHR was further shown in an orthotopic model to reduce metastatic competence of EwS tumors. These findings reveal a mechanistic link between oncogene fluctuation, kynurenine metabolism, and immune evasion, positioning AHR as a central mediator of EwS progression and a tractable therapeutic vulnerability.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-10T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.32
+ },
+ "https://www.nature.com/articles/s41598-026-73119-0": {
+  "guid": "https://www.nature.com/articles/s41598-026-73119-0",
+  "title": "Quantum-enhanced graphene\u2013plasmonic metasurface spr biosensor for ultrasensitive multiplex cancer biomarker detection",
+  "link": "https://www.nature.com/articles/s41598-026-73119-0",
+  "abstract": "Cancer remains one of the leading causes of death with the requirement of an ultra sensitive biosensing platform capable of detecting many clinically relevant biomarkers down to early stages of disease. In this paper we present a quantum enhanced surface plasmon resonance (SPR) biosensor platform, which benefits from quantum tunneling effects taking place in the gap between the plasmonic nanomaterials, and enhances electromagnetic field confinement and resonance sensitivity enabling high sensitivity screening of multiple types of cancer based on the multiplex detection of prostate-specific antigen (PSA), carcinoembryonic antigen (CEA), alpha-fetoprotein (AFP) and circulating tumor DNA (ctDNA).Structural and optical characterisations showed the fidelity of the designed device, a high quality factor of 220 and a sharp resonance peak at ~\u2009785&nbsp;nm, which proved the effectiveness of the device design in the sense of nanostructured design. The results of the sensitivity analysis showed an excellent material response of ~\u20091250&nbsp;nm/RIU, much higher than that of traditional SPR systems, and figure-of-merit (FOM) values\u2009&gt;\u2009320. Limit-of-detection experiments showed femtomolar detection of ctDNA as low as 2 fM, high specificity and no cross reaction with non-target biomolecules. Real-time kinetic measurements were made which confirmed strong probe\u2013target associations, and good operating stability under continuous operation. The high surface-to-volume ratio of graphene combined with the nanogap-enhanced plasmonic fields was key to such performance. Further, the use of microfluidic delivery systems, plus AI-supporting spectral interpretation, rendered the test more reproducible, with a lower degree of noise, and better diagnostics accuracy. It was found that the developed biosensors were more sensitive, had lower detection limits and better applicability in clinical settings compared to the best in class biosensors. This work highlights the hybrid graphene\u2013plasmonic metasurface resonator as a promising platform for cancer detection and fluid biopsies by demonstrating its potential. This work highlights the potential of advanced nanomaterials and plasmonics towards revolutionizing precision oncology and future biosensing technologies requiring intelligent data processing.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-10T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.92
+ },
+ "https://www.nature.com/articles/s41391-026-01181-w": {
+  "guid": "https://www.nature.com/articles/s41391-026-01181-w",
+  "title": "Establishing the role of robotic prostate biopsy",
+  "link": "https://www.nature.com/articles/s41391-026-01181-w",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-10T00:00:00+00:00",
+  "type": "Editorial",
+  "score": 0.47
+ },
+ "https://www.nature.com/articles/s41598-026-83310-y": {
+  "guid": "https://www.nature.com/articles/s41598-026-83310-y",
+  "title": "Cross dataset transcriptomic characterization of a five gene replication program during mouse liver regeneration",
+  "link": "https://www.nature.com/articles/s41598-026-83310-y",
+  "abstract": "To characterize a five-gene S-phase-associated transcriptional program during mouse liver regeneration after partial hepatectomy (PHx) and examine its temporal, metabolic, and spatial relationships. Bulk time courses from GSE70593, GSE167034, and GSE278618 were analyzed together with GSE151309 single-cell data and two LISTA Stereo-seq sections. Candidate nomination combined temporal expression, co-expression, and feature-selection statistics. The five-gene panel was compared with expression- and connectivity-matched replication genes. Metabolic associations were estimated within time points and hepatocyte states after adjustment for a disjoint proliferation score and sequencing depth. Spatial associations were evaluated with Moran spectral randomization and normalization sensitivity analyses. Virtual knockouts compared candidates and replication controls in a common regulatory network. Mouse liver qPCR compared 4 and 36&nbsp;h after PHx. Hells, Esco2, Mcm5, Mcm6, and Rad51 showed their highest mean panel score at the sampled 36-h discovery point and at 48&nbsp;h or day 2 in the other principal bulk series. Five genes were originally retained by rank truncation; the panel size was not optimized. The GSE278618 day-2 versus baseline panel-score difference was not exceptional relative to matched replication-gene sets (tail fraction 0.152). Within cycling hepatocyte-like cells at 24, 48, and 96&nbsp;h, nucleotide-program partial Spearman correlations were 0.420, 0.470, and 0.764, respectively; mitochondrial/NAD associations were less consistent. Normalized D2 spatial scores showed positive spatial cross-association with a disjoint cycling score, but the proliferation term did not provide clear additional explanation after zonation, coordinates, and depth adjustment (spatial-null P\u2009=\u20090.204). Candidate virtual knockouts affected 33\u201346 genes at FDR\u2009&lt;\u20090.05, compared with 42\u201344 for matched replication controls. Hells, Esco2, Mcm5, Mcm6, and Rad51 describe an S-phase-associated transcriptional program during the sampled 36\u201348-h proliferative phase, with behavior comparable to other S-phase genes. Within cycling hepatocyte-like cells, the panel co-varies with nucleotide-synthesis genes. Shared G1/S regulation may partly explain this association; functional coupling between replication machinery and nucleotide supply remains unresolved.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-10T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.65
+ },
+ "https://www.nature.com/articles/s41746-026-03517-1": {
+  "guid": "https://www.nature.com/articles/s41746-026-03517-1",
+  "title": "Interpretable risk-stratified decision support for occult cervical lymph node metastasis in cN0 papillary thyroid carcinoma",
+  "link": "https://www.nature.com/articles/s41746-026-03517-1",
+  "abstract": "Accurate preoperative identification of occult cervical lymph node metastasis (LNM) in papillary thyroid carcinoma (PTC) remains challenging, particularly in clinically node-negative (cN0) patients. We developed and externally validated an interpretable machine learning model using routinely available preoperative clinical, ultrasonographic, and laboratory variables from a multicenter retrospective cohort. A total of 2993 patients with preoperative cN0 PTC from three institutions were included; two centers formed the development cohort and an independent third center served for external validation. Among nine candidate algorithms, CatBoost achieved the best overall performance, with an AUC of 0.873 in the internal test set and 0.907 (95% CI, 0.877\u20130.933) in the external validation cohort. After Platt scaling, external calibration improved, with a calibration slope of 0.980 and a Brier score of 0.120. Decision curve, cumulative gain, and lift analyses suggested clinical utility and effective high-risk patient enrichment. SHAP interpretation identified tumor size, age, and sex as dominant predictors, while routine laboratory variables provided complementary predictive information. The model was implemented as a web-based decision-support tool and may complement ultrasonography by supporting individualized risk stratification, further evaluation, referral decisions, and shared decision-making in preoperative cN0 PTC.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-10T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.56
+ },
+ "https://www.nature.com/articles/s41598-026-83700-2": {
+  "guid": "https://www.nature.com/articles/s41598-026-83700-2",
+  "title": "UHPLC-HRMS/MS-based untargeted metabolomics and biochemometrics analysis revealed cytotoxic metabolites from the bark of Dovyalis abyssinica (A.Rich.) Warb",
+  "link": "https://www.nature.com/articles/s41598-026-83700-2",
+  "abstract": "Natural products remain a vital source of anticancer drug leads, yet African medicinal plants are frequently underexplored. Dovyalis abyssinica (A.Rich) Warb (Salicaceae), an indigenous East African shrub used in traditional medicine, has shown promising cytotoxic activity in initial screenings. This study aimed to evaluate the cytotoxic activity of primary fractions and micro-fractions obtained from the bark of D. abyssinica and to identify the metabolites responsible for the observed bioactivity through bioassay-guided fractionation integrated with biochemometric analysis. The 80% methanolic crude bark extract was fractionated using solvent\u2013solvent partitioning followed by automated flash chromatography. The in vitro cytotoxicity was assessed against MCF-7 breast and PC-3 prostate cancer cell lines using the MTT assay. The fractions were analyzed by UHPLC-HRMS/MS, and metabolomics data were correlated with bioactivity using partial least squares regression. Putative compound identification was performed using SIRIUS and GNPS molecular networking. Several fractions exhibited potent cytotoxicity, with IC50 values\u2009&lt;\u20090.01&nbsp;\u00b5g/mL. The biochemometric modeling highlighted key metabolites strongly associated with cytotoxic activity. Putative bioactive compounds included p-coumaric acid, trans-ferulic acid, and 8-hydroxypinoresinol. The Lipinski\u2019s rule-of-five analysis suggested favorable drug-likeness for all of the candidates. This study demonstrates that D. abyssinica is a rich source of cytotoxic metabolites and highlights the power of integrating bioassay-guided fractionation with biochemometrics for natural product drug discovery. The identified compounds provide a strong foundation for future isolation, structural confirmation, and mechanistic anticancer studies.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-10T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.16
+ },
+ "https://www.nature.com/articles/s41418-026-01913-4": {
+  "guid": "https://www.nature.com/articles/s41418-026-01913-4",
+  "title": "The YTHDF2-PTX3 axis: a novel mechanism of USP25/28-driven tumor immune escape",
+  "link": "https://www.nature.com/articles/s41418-026-01913-4",
+  "abstract": "USP25 and USP28 are two highly homologous deubiquitinases (DUBs) essential for the stability of key oncoproteins, including c-MYC and KRAS. Here, we demonstrate that beyond their established roles in sustaining cancer cell proliferation, USP25 and USP28 are critical drivers of tumor immune evasion. Mechanistically, these DUBs stabilize the m6A reader YTHDF2, which in turn suppresses tumoral secretion of PTX3, a pentraxin that normally shapes the tumor microenvironment (TME) toward an immunostimulatory state. Genetic or pharmacological dual inhibition of USP25/28 triggers the proteasomal degradation of YTHDF2, resulting in the stabilization of PTX3 transcripts and increased PTX3 levels in the TME. This accumulation of PTX3 antagonizes C5a/C5aR1 signaling, thereby abrogating protumoral macrophage polarization and enhancing cytotoxic T-cell infiltration. Treatment with the potent dual inhibitor CT1113 dramatically sensitizes tumors to anti-PD-1 therapy in vivo. Notably, the clinical relevance of this axis is underscored by the observation that elevated USP25/28 expression correlates with poor immunotherapy response in patients. Furthermore, CT1113 has recently demonstrated a favorable safety profile in a Phase 1 clinical trial, establishing the USP25/28-YTHDF2-PTX3 circuit as a promising target for boosting the efficacy of immunotherapy.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-10T00:00:00+00:00",
+  "type": "Article",
+  "score": 2.2
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.07.771788v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.07.771788v1?rss=1",
+  "title": "Distinct Roles of AKT1 and AKT2 in Liver Tumorigenesis Driven by PTEN loss",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.771788v1?rss=1",
+  "abstract": "Clinical targeting of PI3K/AKT/mTOR signaling in liver cancer is limited by on-target toxicities and an incomplete understanding of individual PI3K and AKT isoform functions. In mice with liver-specific Pten deletion (PtenloxP/loxP; Alb-Cre+/-; LiPten), which progress from steatosis to combined hepatocellular carcinoma (HCC) and intrahepatic cholangiocarcinoma (iCCA), AKT2 loss (PtenloxP/loxP; Akt2loxP/loxP; Alb-Cre+/-; LiPtenA2) blocked steatosis and tumor development but induced polycystic liver disease, whereas AKT1 loss (PtenloxP/loxP; Akt1loxP/loxP; Alb-Cre+/-; LiPtenA1) abrogated iCCA while sparing HCC. On the other hand, AKT1 loss arrested bile duct ectasia under steatotic and cholestatic liver injury while AKT2 is dispensable in this process. Consistent with their divergent roles on tumorigenesis, AKT2 loss had a greater impact than AKT1 loss on Pten-deficient liver proteome and phosphoproteome. Deletion of each isoform produced divergent kinase profiles, implicating acidophilic kinase activity in LiPtenA1 and proline-directed kinase activity in LiPtenA2 livers. Furthermore, phosphorylation of basophilic R-x-x-S/T substrates depended more on AKT2 than AKT1 in LiPten livers. Combined deletion of both isoforms accelerated tumorigenesis in Pten-deficient but not Pten-intact livers. Together, this work provides insight into hepatic AKT isoform-specific functions with implications for isoform-directed targeting in liver cancer.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-10T00:00:00+00:00",
+  "type": "",
+  "score": 1.41
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.07.772012v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.07.772012v1?rss=1",
+  "title": "The Adenosine Derivative IFC-305 Induces Transcriptomic Reprogramming and Attenuates Wnt/\u03b2-catenin Activity in HepG2 cells",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.772012v1?rss=1",
+  "abstract": "Hepatocellular carcinoma (HCC) is characterized by aberrant activation of Wnt/{beta}-catenin, which regulates cell proliferation, differentiation and migration, thereby contributing to tumor progression. IFC-305, an adenosine derivative previously investigated by our group for its antifibrotic and chemiopreventive anticancer effect in rats models of liver injury, has shown antiproliferative effects in these models, although its molecular targets remain poorly understood. The present study investigated the effects of IFC-305 on gene expression in HepG2. Transcriptomic analysis was performed by RNA-seq after 10 days of IFC-305 exposure, identifying 119 differentially expressed genes. IFC-305 treatment altered transcription programs related to glucose metabolism reducing gene expression of ALDOA, ALDOB and LDHA, as well reduced expression of HCC-associated biomarkers AFP, GPC3 and GLUL. Inference of signaling pathway activity indicated increased activity in several pathways including Wnt. We further examined Wnt/{beta}-catenin signaling and found that IFC-305 increased NKD2 expression, a negative regulator of the signaling pathway, and reduced {beta}-catenin transcriptional activity, cell number, migration and colony formation. In conclusion, IFC-305 induces transcriptomic changes associated with the attenuation of cellular processes linked to the malignant phenotype of HepG2 cells. This study provides new insights into the molecular effects of IFC-305 in liver cancer cells and supports further investigation into its potential as an antitumor treatment.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-09T00:00:00+00:00",
+  "type": "",
+  "score": 1.24
  }
 }
