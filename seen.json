@@ -26418,5 +26418,345 @@
   "date": "2026-12-10T00:00:00+00:00",
   "type": "",
   "score": 1.08
+ },
+ "https://www.nature.com/articles/s43018-026-01322-z": {
+  "guid": "https://www.nature.com/articles/s43018-026-01322-z",
+  "title": "Author Correction: GPNMB-directed CAR T cell therapy against MiT/TFE-family fusion-driven solid tumors",
+  "link": "https://www.nature.com/articles/s43018-026-01322-z",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "Author Correction",
+  "score": 0.91
+ },
+ "https://www.nature.com/articles/s43018-026-01321-0": {
+  "guid": "https://www.nature.com/articles/s43018-026-01321-0",
+  "title": "Author Correction: A T cell receptor targeting a recurrent driver mutation in FLT3 mediates elimination of primary human acute myeloid leukemia in vivo",
+  "link": "https://www.nature.com/articles/s43018-026-01321-0",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "Author Correction",
+  "score": 0.82
+ },
+ "https://www.nature.com/articles/s41420-026-03489-x": {
+  "guid": "https://www.nature.com/articles/s41420-026-03489-x",
+  "title": "Tumor microenvironment: remodeling strategies and mechanisms in cancer therapy",
+  "link": "https://www.nature.com/articles/s41420-026-03489-x",
+  "abstract": "The tumor microenvironment (TME) represents a complex and dynamic ecosystem that critically influences tumor cell survival, progression, and therapeutic resistance, thereby playing a decisive role in cancer pathogenesis and treatment outcomes. This review systematically delineates the essential components and functions of the TME, with an emphasis on its central role in cancer therapy. It specifically highlights diverse therapeutic strategies targeting the TME, including immunomodulation, metabolic intervention, vascular normalization, stromal remodeling, and the development of intelligent drug delivery systems engineered in response to TME-specific characteristics. We further discuss how tumor-type-specific TME features inform precision targeting strategies. By integrating recent research findings, this article aims to elucidate both the potential and the challenges of targeting the TME in cancer treatment. It seeks to provide a theoretical foundation and outline future directions for the development of more effective, integrated therapeutic regimens capable of overcoming resistance and improving patient outcomes.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "Review Article",
+  "score": 1.25
+ },
+ "https://www.nature.com/articles/s41419-026-09497-0": {
+  "guid": "https://www.nature.com/articles/s41419-026-09497-0",
+  "title": "BRD4/H3K27Ac epigenetic reprogramming orchestrates chemotherapy-induced polyploid giant cancer cell formation and glioma progression",
+  "link": "https://www.nature.com/articles/s41419-026-09497-0",
+  "abstract": "Glioma chemoresistance is a primary driver of disease recurrence and poor patient survival. In this study, we demonstrate that glioma resistance to temozolomide (TMZ) is directly linked to the formation of polyploid giant cancer cells (PGCCs), both in vivo and in vitro. The number of PGCCs progressively increases with increasing glioma stage and is correlated with poorer overall survival in patients with high-grade glioma. Notably, compared with their parental counterparts, PGCCs derived from both U87 and U251 glioma cells exhibit consistently increased tumorigenicity, invasiveness, and chemoresistance. Integrated RNA-seq and CUT&amp;Tag profiling reveal that these aggressive traits are linked to profound epigenetic reprogramming, characterized by increased BRD4 and H3K27Ac chromatin occupancy and consequent activation of downstream oncogenic pathways. Accordingly, targeting this epigenetic state with bromodomain and extra-terminal domain inhibitors (BETis) diminishes PGCC-associated stemness, invasion, and chemoresistance. Moreover, we identify tyrosine kinase with immunoglobulin-like and EGF-like domains 1 (TIE1) as a novel, PGCC-specific transcriptional target of the BRD4/H3K27Ac axis. Silencing TIE1 abolishes the cancer stem cell (CSC)-like phenotype, invasiveness, and chemoresistance of PGCCs by inhibiting the PI3K/AKT/GSK3\u03b2/\u03b2-catenin pathway. Collectively, the results of this study reveal that PGCC formation and the accompanying BRD4/H3K27Ac-driven epigenetic reprogramming are pivotal mechanisms of glioma chemoresistance, suggesting that synergistically targeting BET is a promising strategy for overcoming glioma chemoresistance.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "Article",
+  "score": 2.26
+ },
+ "https://www.nature.com/articles/s41467-026-80159-7": {
+  "guid": "https://www.nature.com/articles/s41467-026-80159-7",
+  "title": "Penpulimab combined with anlotinib and epirubicin for the first-line treatment of soft tissue sarcoma: a multicenter, single-arm phase I/II study (ALTER-S007)",
+  "link": "https://www.nature.com/articles/s41467-026-80159-7",
+  "abstract": "Optimal first-line treatment for unresectable locally advanced or metastatic soft tissue sarcoma (STS) remains unclear. The multicenter, single-arm phase I/II ALTER-S007 study (ChiCTR2100048014) evaluated penpulimab (anti-PD-1 inhibitor) plus anlotinib (multi-target antiangiogenic agent) and epirubicin based on potential synergy. In phase I, the maximum tolerated dose was determined to be 10\u2009mg for anlotinib and 60\u2009mg/m2 for epirubicin and 200\u2009mg for penpulimab. Phase II met the primary endpoint, with median progression-free survival (PFS) of 11.2 months exceeding the pre-specified target of 7.5 months. Among the 50 evaluable patients across phase I and phase II, median PFS and overall survival (OS) were 10.6 months (95% CI, 8.0\u201315.4) and 28.6 months (95% CI, 15.3\u2013not estimable), respectively. The confirmed objective response rate (ORR) was 26.0%, with a median duration of response of 19.0 months. In a post-hoc subgroup analysis, median PFS and OS in dedifferentiated liposarcoma (DDLPS) (n\u2009=\u200925) were 10.5 and 27.8 months, respectively. Of the 51 patients evaluable for safety, grade \u22653 treatment-related adverse events occurred in 47.1%, most commonly hypertriglyceridemia (13.7%). No treatment-related deaths occurred. Exploratory analyses suggested that higher intratumoral lymphocyte infiltration may be associated with prolonged PFS in DDLPS, requiring validation in larger cohorts. Penpulimab plus anlotinib and epirubicin may represent a potential first-line treatment for unresectable locally advanced or metastatic STS. Combining antiangiogenic, immunotherapy and chemotherapy has shown promise in patients with advanced soft tissue sarcoma (STS) but its potential role in first-line care is unclear. Here, the authors report the results of the phase I/II ALTER-S007 trial evaluating penpulimab (anti-PD-1), anlotinib (multi-target tyrosine kinase inhibitor) and epirubicin (chemotherapy) as first-line therapy in patients with unresectable locally advanced or metastatic STS.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.18
+ },
+ "https://www.nature.com/articles/s41420-026-03488-y": {
+  "guid": "https://www.nature.com/articles/s41420-026-03488-y",
+  "title": "LDHA orchestrates PD-L1\u207a neutrophil infiltration via the CSF2/p-STAT3 axis in cervical cancer",
+  "link": "https://www.nature.com/articles/s41420-026-03488-y",
+  "abstract": "Aberrant glycolysis drives tumor progression and immune evasion, yet the mechanistic role of its gatekeeper enzyme lactate dehydrogenase A (LDHA) in remodeling the tumor microenvironment (TME) of cervical cancer (CC) remains undefined. In this study, through integrated multi-omics analyses of data from The Cancer Genome Atlas (TCGA), in-house single-cell RNA sequencing (scRNA-seq), and spatial transcriptomics (ST), we investigated the impact of dysregulated LDHA on the TME and prognosis in CC, and further validated concluded findings both in vitro and in vivo. We identified LDHA as a prognostic biomarker linked to immunosuppressive TME remodeling in CC. Although LDHA ablation exhibited minimal impact on CC cell proliferation, it robustly reduced CSF2 expression, which consequently inhibited PD-L1 upregulation in neutrophils via reduced STAT3 phosphorylation, a pathway rigorously validated across in vitro co-cultures, syngeneic models, and clinical biopsies. Importantly, pharmacological inhibition of LDHA with FX-11 synergistically enhanced anti-PD-1 efficacy in CC xenograft models. Corroborating these findings, multi-level clinical analyses using data from the&nbsp;clinical&nbsp; trial revealed a significant enrichment of PD-L1\u207a neutrophils in patients exhibiting an incomplete response to immunotherapy. In summary, our work establishes the LDHA/CSF2/p-STAT3 axis as a master regulator of PD-L1\u207a neutrophil infiltration in CC, thereby enhancing the understanding of TME remodeling and providing a promising target for improving immunotherapy in CC.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.24
+ },
+ "https://www.nature.com/articles/s42003-026-11430-2": {
+  "guid": "https://www.nature.com/articles/s42003-026-11430-2",
+  "title": "Medium-Chain fatty Acids enhance the anti-tumor response of CD8\u207a T cells to suppress lung cancer",
+  "link": "https://www.nature.com/articles/s42003-026-11430-2",
+  "abstract": "Metabolic reprogramming in lung cancer remodels the tumor microenvironment, with fatty acids serving as pivotal immunomodulators. While short- and long-chain fatty acids regulate CD8+ T cells function, the role of medium-chain fatty acids (MCFAs) is less well understood. Targeted metabolomics of patient plasma revealed elevated MCFAs\u2014nonanoic acid and decanoic acid\u2014as potential metabolic biomarkers of lung cancer. In tumor models, MCFA suppressed tumor growth by enhancing intratumoral CD8+ T cells infiltration and activation. scRNA sequencing, transcriptomics, and in vitro analysis demonstrated nonanoic acid-induced upregulation of lymphocyte activation and inhibition of exhaustion. Mechanistically, \u03b2-oxidation of nonanoic acid generates propionyl-CoA to fuel mitochondrial activity and OXPHOS level to enhance TCR signaling; In exhaustion, nonanoic acid promotes the transcription factor Klf4 expression to inhibit CD8+ T cells exhaustion. Critically, nonanoic acid potentiated CAR-T cell cytotoxicity and mitigated exhaustion. This study establishes MCFAs as immune-metabolic modulators that optimize CD8+ T cells anti-tumor function and exhaustion resistance, offering potential strategies to improve cancer immunotherapy.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.9
+ },
+ "https://www.nature.com/articles/s41419-026-09448-9": {
+  "guid": "https://www.nature.com/articles/s41419-026-09448-9",
+  "title": "Melanoma hijacks the tanning pathway to sustain growth in distant organs",
+  "link": "https://www.nature.com/articles/s41419-026-09448-9",
+  "abstract": "Metastatic outgrowth is not solely dictated by tumor intrinsic programs but depends on the ability of disseminated cancer cells to exploit organ-specific signaling environments. In melanoma, successful growth at distant sites requires a phenotypic switch from a migratory to a proliferative state, a transition controlled by cAMP-dependent activation of the melanocyte lineage regulator MITF, a central component of the UV-induced tanning pathway. This dependence suggests that melanoma cells hijack elements of the tanning machinery to sustain growth beyond the skin. However, the receptors that mediate cAMP accumulation within metastatic niches remain poorly defined. Here, we performed an in vivo genetic screen targeting all GPCRs previously reported to activate adenylate cyclase and identified ADRB1 and GPR63 as critical regulators of melanoma outgrowth in the lung. Functional loss of these receptors selectively impaired metastatic expansion without affecting early dissemination, demonstrating their requirement for sustained tumor growth in distant organs. Mechanistically, these GPCRs enable melanoma cells to interpret organ-derived ligands and reactivate tanning-associated cAMP\u2013MITF signaling within the pulmonary microenvironment. Together, these findings reveal that melanoma co-opts the tanning pathway to support metastatic growth at distant sites and highlight GPCR-mediated cAMP signaling as a vulnerable axis for limiting melanoma colonization of vital organs.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.21
+ },
+ "https://www.nature.com/articles/s41416-026-03659-9": {
+  "guid": "https://www.nature.com/articles/s41416-026-03659-9",
+  "title": "Normalized lymphatic and blood vessels with activated T and dendritic cells eradicate pleural and established tumors: a pleural vascular imaging study",
+  "link": "https://www.nature.com/articles/s41416-026-03659-9",
+  "abstract": "Cancer causes dysfunctional lymphatic and blood vessels, creating an immunosuppressive tumour microenvironment and often induces pleural metastasis. Sunitinib inhibits lymphangiogenesis and angiogenesis. MD5-1, an anti-DR5 antibody, induces tumour apoptosis and dendritic cell (DC) activation, whereas anti-CTLA-4 antibody activates T cells. Immune development requires lymphatic and blood vessel circulatory systems; however, tumour-associated lymphatic normalisation and pleural tumour-associated vascular changes remain poorly understood. Moreover, the anti-tumour effects of anti-vascular therapy combined with immunotherapy on DC and T cell activation remain unclear. We addressed these issues. Immunostaining, confocal microscopy and RNA sequencing analysed the vasculatures and immune cells in whole-mount pleura from a breast cancer pleural tumour model. The orthotopic model evaluated tumour growth, findings confirmed using colorectal cancer models. Treatments included sunitinib, MD5-1, anti-CTLA-4 antibody and their triple therapy. Pleural tumours induced pathological lymphangiogenesis and angiogenesis with abnormal structures and hypoxia. Sunitinib normalised the vasculatures and improved the tumour microenvironment. Triple-therapy normalised lymphatic and blood vessels, enhanced effector immune cell infiltration and eradicated tumours. Notably, while immunotherapy failed to eradicate all the established tumours, triple-therapy did and prevented recurrence after tumour re-inoculation. These findings highlight the potential of combining vascular normalisation with immunotherapy to eradicate tumours.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.62
+ },
+ "https://www.nature.com/articles/s41598-026-82404-x": {
+  "guid": "https://www.nature.com/articles/s41598-026-82404-x",
+  "title": "EfficientNet-driven DeepLabV3+ with self-attention and strip pooling for fast and accurate brain tumour segmentation",
+  "link": "https://www.nature.com/articles/s41598-026-82404-x",
+  "abstract": "Brain tumours remain one of the deadliest cancers globally, requiring fast and precise diagnosis for treatment planning. Magnetic resonance imaging is the primary diagnostic tool, but manual tumour delineation by radiologists is time-consuming and prone to variability. Deep learning models have shown promise in automating this task, yet many existing approaches demand heavy computational resources that limit their use in real clinical settings. We present a lightweight architecture that merges an EfficientNet-B0 encoder with an enhanced DeepLabV3+ decoder, incorporating atrous spatial pyramid pooling, multi-head attention, squeeze-and-excitation blocks, and strip pooling for context extraction. Our validation used two datasets: BraTS 2020 (369 high-grade glioma cases) and Figshare (3064 MRI scans). The model achieved a patient-level volumetric Dice of $$96.2\\%\\pm 0.4\\%$$ on whole tumour segmentation with just 7.2 million parameters and 84&nbsp;ms per-slice inference time (approximately 15 s end-to-end per volume on GPU). Compared to U-Net, Attention U-Net, and standard DeepLabV3+, our method showed better accuracy whilst being significantly faster. What sets this work apart is the combination of strip pooling with self-attention specifically tuned for real-time clinical hardware, an approach we found works well across different datasets.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.74
+ },
+ "https://www.nature.com/articles/s41698-026-01846-8": {
+  "guid": "https://www.nature.com/articles/s41698-026-01846-8",
+  "title": "Metastatic papillary renal cell carcinoma without identified primary lesion: therapeutic insights from genomic profiling",
+  "link": "https://www.nature.com/articles/s41698-026-01846-8",
+  "abstract": "A 64-year-old patient presented with a rapidly progressive papillary renal cell carcinoma (PRCC) revealed by bone-only metastases, followed by rapid hepatic progression, without an identifiable primary renal tumor lesion. Histopathological review supported the presumed diagnosis of papillary renal cell carcinoma, and genomic profiling of tissue and liquid biopsies provided molecular evidence of a renal origin. Combined treatment with nivolumab and cabozantinib was initiated, based on molecular insights from liquid biopsy. A partial response was observed within eight weeks, along with clinical improvement (disappearance of pain and discontinuation of analgesics). Disease control was confirmed by imaging and ctDNA monitoring (ctDNA tumor fraction initially measured at 11% became undetectable after four months of treatment). This case study illustrates the value of genomic profiling and liquid biopsy for the diagnosis and management of extra-renal PRCC, as well as the potential efficacy of combined therapies with immune checkpoint inhibitors (ICI) and tyrosine kinase inhibitors (TKI) in this rare setting.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "Case Report",
+  "score": 1.28
+ },
+ "https://www.nature.com/articles/s41698-026-01812-4": {
+  "guid": "https://www.nature.com/articles/s41698-026-01812-4",
+  "title": "Single-cell spatial profiling of routine biomarkers reveals phenotypic heterogeneity and early spatial immune reorganisation in HER2-positive breast cancer",
+  "link": "https://www.nature.com/articles/s41698-026-01812-4",
+  "abstract": "The substantial molecular heterogeneity of HER2-positive breast cancer (BC) is not captured by classical diagnostic biomarkers and poses challenges in predicting response to HER2-targeted therapy. Here, we performed spatial profiling at single-cell resolution of routine pathology biomarkers using a clinically compatible multiplex immunohistochemistry approach. Longitudinal tumour biopsies from patients receiving neoadjuvant dual HER2 blockade without chemotherapy were analysed to characterise tumour cell phenotypic states, treatment-induced dynamics, and spatial interactions with CD8\u207a T cells within the tumour microenvironment. Over one million tumour cells from 136 biopsies were analysed and classified into 16 phenotypic classes based on combinatorial expression of HER2, ER, PR, and Ki67. HER2-positive BC exhibited substantial intratumoural phenotypic heterogeneity at baseline. Short-term HER2-targeted therapy selectively depleted proliferative HER2-positive cell states and reshaped tumour composition. Responding tumours showed early spatial CD8\u207a T-cell reorganisation during treatment, whereas non-responders retained comparatively stable spatial patterns. Exploratory models integrating clinical variables with immune and NGI-derived features suggested that these spatial measures may contain response-associated information after two weeks of therapy. These findings show that biological insights can be derived from standard diagnostic markers when analysed at single-cell spatial resolution, providing a framework to investigate response-associated tumour and immune remodelling during chemotherapy-free HER2 blockade.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.99
+ },
+ "https://www.nature.com/articles/s41419-026-09482-7": {
+  "guid": "https://www.nature.com/articles/s41419-026-09482-7",
+  "title": "FBXO2 promotes ubiquitination and degradation of glycosylated CD276 to enhance antitumor immunity in bladder cancer",
+  "link": "https://www.nature.com/articles/s41419-026-09482-7",
+  "abstract": "Bladder cancer (BCa) remains poorly responsive to current immune checkpoint blockade, underscoring the urgent need for novel therapeutic targets. CD276 (B7-H3) is a promising immune checkpoint that is broadly overexpressed in BCa, yet the post-translational mechanisms governing its protein stability remain poorly defined. Here, we identify FBXO2, the substrate-recognition component of the SCF ubiquitin ligase complex, as a key regulator of CD276 proteasomal degradation in BCa. FBXO2 recognizes glycosylated CD276 through its FBA domain and promotes K48- and K29-linked polyubiquitination predominantly at residue K371. We further identify EGR1 as a direct positive transcriptional regulator of CD276, thereby delineating distinct transcriptional and post-translational mechanisms that jointly regulate CD276 abundance. Functionally, FBXO2 overexpression destabilized CD276, enhanced CD8+ T-cell infiltration and effector function, and augmented the antitumor efficacy of anti\u2013PD-L1 therapy in immunocompetent mice. Our findings establish the FBXO2\u2013CD276 axis as an important regulator of immune evasion in bladder cancer and provide a mechanistic rationale for FBXO2-directed combinatorial immunotherapy.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.3
+ },
+ "https://www.nature.com/articles/s41698-026-01822-2": {
+  "guid": "https://www.nature.com/articles/s41698-026-01822-2",
+  "title": "TGF\u03b21-driven IL4I1+ macrophages reshape tumor-specific CD8+ T-cell states in COPD-associated NSCLC",
+  "link": "https://www.nature.com/articles/s41698-026-01822-2",
+  "abstract": "Chronic obstructive pulmonary disease (COPD) is associated with improved responses to immune checkpoint blockade in non-small cell lung cancer (NSCLC), yet the cellular mechanisms underlying this phenomenon remain poorly understood. Here, we integrated single-cell transcriptomics, T-cell receptor sequencing, spatial transcriptomics and experimental validation to investigate how COPD remodels the NSCLC immune microenvironment. We identify an immunosuppressive niche in COPD-associated NSCLC characterized by elevated TGF\u03b21 expression in malignant cells and enhanced crosstalk with IL4I1\u207a tumor-associated macrophages. Macrophage-derived galectin-9 (Gal-9) is associated with the remodeling of tumor-specific CD8\u207a T-cell states and promotes CXCL13 and CD82 expression, while CXCL13\u207aCD82\u207a tumor-specific CD8\u207a T cells predominantly exhibit a terminal-exhaustion-associated phenotype rather than a progenitor/Tpex-like state. These findings define a TGF\u03b21\u2013IL4I1\u207a macrophage\u2013Gal-9 axis that reshapes CD8\u207a T-cell states and contributes to differential immunotherapy responses in COPD-associated NSCLC.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.96
+ },
+ "https://www.nature.com/articles/s41598-026-82845-4": {
+  "guid": "https://www.nature.com/articles/s41598-026-82845-4",
+  "title": "Metabolic collapse in pancreatic cancer via combined inhibition of lactate export and thioredoxin reductase",
+  "link": "https://www.nature.com/articles/s41598-026-82845-4",
+  "abstract": "Pancreatic cancer is one of the most poorly prognosed types of cancer, with a low survival rate, thus there is an urge for developing new treatment strategies. Auranofin (Aura) and syrosingopine (Syro) are two small molecules that show potential in targeting the altered cancer metabolism. Aura induces oxidative stress in cells by generating reactive oxygen species (ROS). Meanwhile, Syro is an inhibitor of the two lactate transporters, MCT1 and MCT4, which contribute to intracellular acidification. Our studies on in vitro and in vivo pancreatic cancer models demonstrated that simultaneous induction of oxidative stress by Aura and inhibition of lactate transporters by Syro has high biological activity in directing cancer cells to apoptosis. Thus, using this combination of drugs may open new possibilities in developing new therapeutic approaches against pancreatic cancer.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.92
+ },
+ "https://www.nature.com/articles/s41598-026-72782-7": {
+  "guid": "https://www.nature.com/articles/s41598-026-72782-7",
+  "title": "Betulinic acid attenuates benign prostatic hyperplasia by modulating androgen-associated inflammation, oxidative stress, and apoptosis",
+  "link": "https://www.nature.com/articles/s41598-026-72782-7",
+  "abstract": "Benign prostatic hyperplasia (BPH) is a common non-malignant prostatic disorder in aging males, typically marked by excessive prostate tissue growth, persistent inflammation, and disrupted androgen-associated responses. Betulinic acid (BA), a natural pentacyclic triterpenoid with anti-inflammatory, antioxidant, antiproliferative, and proapoptotic activities, may have therapeutic potential for BPH, although its role remains unclear. In this study, testosterone propionate (TP)-induced BPH rats and TP-stimulated RWPE-1 human prostate epithelial cells were used to evaluate the protective effects of BA and investigate associated molecular alterations. In vivo, BA administration markedly alleviated TP-induced prostatic hyperplasia, as demonstrated by reductions in prostate mass, epithelial layer thickness, and serum dihydrotestosterone concentrations. BA also partially improved oxidative stress-related changes, with enhanced antioxidant enzyme activity and a non-significant decreasing trend in malondialdehyde levels. At the molecular level, BA was associated with alterations in androgen-related markers, as reflected by decreased transcript and protein abundance of androgen receptor, 5\u03b1-reductase type 2, and prostate-specific antigen. In RWPE-1 cells, BA attenuated inflammatory responses by suppressing IL-6, TNF-\u03b1, phosphorylated NF-\u03baB, and COX-2. Moreover, BA was associated with apoptosis-related alterations, as reflected by increased Bax, cleaved caspase-3, cleaved caspase-9, cytochrome c, and cleaved PARP1 levels, together with decreased Bcl-2 expression. Collectively, these findings provide experimental evidence that BA attenuates TP-induced prostatic hyperplasia, accompanied by alterations in androgen-associated responses, inflammatory responses, oxidative stress, cell cycle regulation, and apoptosis-related processes.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.59
+ },
+ "https://www.nature.com/articles/s41746-026-03605-2": {
+  "guid": "https://www.nature.com/articles/s41746-026-03605-2",
+  "title": "AI with prognostic potential for recurrence risk stratification in acral melanoma using case-level whole-slide learning",
+  "link": "https://www.nature.com/articles/s41746-026-03605-2",
+  "abstract": "Acral melanoma is an underrepresented melanoma subtype for which recurrence risk assessment may benefit from histopathologic information beyond established clinicopathologic factors. We developed a case-level multiple-instance learning (MIL) framework that aggregates tumor-enriched patches across whole-slide images (WSIs) from each patient. The study included 210 internal patients (862 WSIs) and 108 patients from an independent external institution (168 WSIs). Performance was assessed using fixed-test five-fold validation and repeated patient-level random splits across five seeds. In the external cohort, case-level MIL achieved a mean area under the receiver operating characteristic curve (AUC) of 0.716, compared with 0.670 for slide-level MIL, under fixed-test validation; corresponding AUCs were 0.724 and 0.676 across repeated splits. Tumor-enriched patch selection yielded higher external AUCs than whole-tissue sampling, while combining MIL scores with clinicopathologic variables showed higher mean AUCs than clinical-only models. However, the observed performance improvements were not statistically significant, and the limited number of recurrence events and variable follow-up durations constrain interpretation. These findings support the feasibility of case-level WSI learning for recurrence risk stratification in acral melanoma, warranting further validation in larger, longitudinally characterized cohorts.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.55
+ },
+ "https://www.nature.com/articles/s42003-026-11392-5": {
+  "guid": "https://www.nature.com/articles/s42003-026-11392-5",
+  "title": "Migrasomes hijack mitochondria by KIF5B to drive macrophage M2 polarization and enhance ovarian cancer cisplatin resistance",
+  "link": "https://www.nature.com/articles/s42003-026-11392-5",
+  "abstract": "Cisplatin (DDP) resistance in ovarian cancer (OC) is a clinically urgent challenge. Migrasomes, migration-dependent organelles formed during cell migration, mediate intercellular communication within the tumor microenvironment. However, the involvement of migrasomes in mediating tumor drug resistance remains poorly studied. Here, we found that migrasomes derived from DDP-resistant cancer cells reduced the efficacy of DDP treatment in vivo. These migrasomes were primarily taken up by macrophages, promoting M2 polarization. Moreover, the migrasomes educated M2 macrophages promoted the chemoresistance of sensitive OC cells. Migrasomes mediated the transfer of mitochondria from DDP-resistant cancer cells to macrophages, a process that was abrogated by the knockdown of Rab35, a key migrasome formation molecule. Notably, the reintroduction of wild-type Rab35 restored mitochondrial transfer, whereas the mutant form did not confer this rescue effect. Mechanistically, kinesin family member 5B (KIF5B) promoted the packaging of mitochondria of resistant cancer cells into migrasomes, which induced p105 phosphorylation by releasing ATP and drove macrophage M2 polarization. In summary, our study revealed that KIF5B-dependent migrasomes transfer mitochondria from resistant cancer cells to macrophages, inducing p105 phosphorylation and M2 polarization, thereby conferring DDP resistance to sensitive OC cells. This study offers novel insights into the mechanisms of chemoresistance in OC.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.23
+ },
+ "https://www.nature.com/articles/s41598-026-78166-1": {
+  "guid": "https://www.nature.com/articles/s41598-026-78166-1",
+  "title": "Examination of DNA methylation patterns in pancreatic ductal adenocarcinoma",
+  "link": "https://www.nature.com/articles/s41598-026-78166-1",
+  "abstract": "Pancreatic Ductal Adenocarcinoma (PDAC) is a deadly cancer with a 5-year survival rate of ~\u200913%. PDAC treatment options are limited and are often given based on patient fitness rather than molecular characteristics. Transcriptomic analysis characterizes PDAC into molecular subtypes which could help guide patient treatment based on tumour profiles. The accepted classical and basal-like PDAC subtypes are characterized by the expression of pancreatic developmental genes or epithelial to mesenchymal transition genes, respectively. However, single cell RNA sequencing of PDAC tumours suggests significant tumour heterogeneity within and between patients, reflective of a continuum between the two subtypes. While this information may be translated to prognosis, the approach does not provide a viable diagnostic option to implement routinely in clinical settings. In this study, we explored DNA methylation, a heritable epigenetic mark more stable than gene expression. DNA methylation patterns were assessed in 62 patient-derived organoids, originating from two clinical trial studies, using a targeted analysis involving methylation arrays. Differential analysis between basal-like and classical PDOs confirmed hypermethylation of basal-like samples. In addition, an unbiased analysis identified four distinct clusters based solely on DNA methylation patterns. Methylation profiles aligned with biological processes linked to differentiated or poorly-differentiated subtypes which further characterized PDAC heterogeneity. The identification of these DNA methylation signatures may uncover nuanced biological mechanisms that drive PDAC biology.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.12
+ },
+ "https://www.nature.com/articles/s41598-026-83968-4": {
+  "guid": "https://www.nature.com/articles/s41598-026-83968-4",
+  "title": "Multimodal CT radiomics and laryngoscopic deep learning for prediction of thyroid gland invasion in laryngeal and hypopharyngeal squamous cell carcinoma",
+  "link": "https://www.nature.com/articles/s41598-026-83968-4",
+  "abstract": "This study aimed to develop and externally validate a multimodal model integrating CT radiomics and laryngoscopic deep-learning (DL) features for the preoperative prediction of thyroid gland invasion (TGI) in patients with laryngeal and hypopharyngeal squamous cell carcinoma (LHSCC). A total of 375 patients were enrolled, consisting of 185 patients in the development cohort and 55 and 135 patients in external validation cohorts 1 and 2, respectively. Pathologically confirmed TGI was observed in 20/185 (10.81%), 6/55 (10.91%), and 11/135 (8.15%) patients, respectively. CT radiomics models were developed from intratumoral and 1-, 3-, and 5-mm peritumoral regions. Multichannel laryngoscopic DL models jointly analyzed two white-light and one narrow-band images. The retained CT radiomics features and laryngoscopic DL features were combined and used to construct the multimodal models. The results demonstrated that the multimodal models achieved numerically higher AUCs than individual CT radiomics, laryngoscopic DL models, and conventional radiological assessment. The optimal multimodal model achieved AUCs of 0.855 and 0.859 in the two external validation cohorts, demonstrating moderate discriminative performance. SHAP analysis and Grad-CAM visualization further revealed the contributions of radiomics and DL features to model decision-making. This study suggested that multimodal integration of CT and laryngoscopic images may improve the accuracy of preoperative TGI prediction and assist in individualized surgical planning for patients with LHSCC.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.58
+ },
+ "https://www.nature.com/articles/s41746-026-03622-1": {
+  "guid": "https://www.nature.com/articles/s41746-026-03622-1",
+  "title": "A scoping review of fully automated digital interventions promoting cancer screening uptake among underserved populations",
+  "link": "https://www.nature.com/articles/s41746-026-03622-1",
+  "abstract": "Fully automated digital interventions are increasingly used to promote cancer screening uptake among underserved populations, yet the extent to which they incorporate behavioural, adaptive and culturally responsive design remains unclear. We conducted a scoping review of studies evaluating fully automated digital interventions targeting breast, cervical or colorectal cancer screening among underserved populations. Searches of seven databases, ClinicalTrials.gov and WHO ICTRP identified 77 reports describing 68 interventions, most conducted in the United States among ethnic minority populations. Behavioural theory was infrequently applied. Interventions relied largely on information provision and reminders, with limited self-regulatory techniques and individual tailoring. Cultural adaptations less consistently addressed beliefs, goals and social contexts. Sustainability, cost and integration into routine healthcare delivery were infrequently assessed. Heterogeneous screening uptake effects highlight the need to better leverage the behavioural and adaptive capabilities of digital technologies. Future research should prioritise theoretically grounded, tailored and culturally responsive interventions evaluated beyond early implementation phases.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.44
+ },
+ "https://www.nature.com/articles/s41598-026-83106-0": {
+  "guid": "https://www.nature.com/articles/s41598-026-83106-0",
+  "title": "Dual TNF/EGFR targeting suppresses growth and enhances drug responsiveness in an MDA-MB-231-derived tri-cell organoid model",
+  "link": "https://www.nature.com/articles/s41598-026-83106-0",
+  "abstract": "Triple-negative breast cancer (TNBC) is an aggressive breast cancer subtype characterized by the absence of estrogen receptor (ER), progesterone receptor (PR), and HER2 overexpression, together with activation of interconnected inflammatory and growth factor signaling networks. Here, we evaluated whether concurrent TNF and EGFR blockade with infliximab (Inf) and panitumumab (Pani), respectively, could modulate tumor-associated phenotypes within an MDA-MB-231 cellular context, focusing on NF-\u03baB signaling as a convergent downstream response. Dual pathway inhibition did not induce marked cytotoxicity but significantly reduced cell proliferation, migration, and NF-\u03baB (RelA/p65) activation in 2D cultures. In addition, pretreatment enhanced the responsiveness of MDA-MB-231 cells to Doxorubicin (Dox) in 2D cultures. To assess the effects of TNF/EGFR blockade in a multicellular 3D setting, we used a tri-cell organoid model composed of MDA-MB-231 cells, fibroblasts, and THP-1-derived macrophage-like cells. In agreement with the 2D data, treated organoids showed a lower Ki-67 proliferation index and reduced NF-\u03baB (RelA/p65) positive cells. These findings suggest that dual TNF/EGFR inhibition holds potential for targeting aggressive phenotypes in TNBC; however, given the known heterogeneity of this subtype, further validation across a broader panel of TNBC cell lines and patient-derived models is warranted.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.18
+ },
+ "https://www.nature.com/articles/s41698-026-01819-x": {
+  "guid": "https://www.nature.com/articles/s41698-026-01819-x",
+  "title": "Multi-omic characterization of dysfunctional immune remodeling associated with neoadjuvant chemoradiotherapy resistance in esophageal squamous cell carcinoma",
+  "link": "https://www.nature.com/articles/s41698-026-01819-x",
+  "abstract": "Neoadjuvant chemoradiotherapy (nCRT) improves outcomes in esophageal squamous cell carcinoma (ESCC), yet responses remain heterogeneous. We profiled tumors from 51 patients receiving nCRT using whole-exome (n\u2009=\u200948) and bulk RNA sequencing (n\u2009=\u200952, pre- and post-treatment), assessing response by pathological regression. To explore potential cellular mechanisms of resistance, we analyzed an external single-cell RNA sequencing dataset of nCRT-resistant ESCC, focusing on cell states, pseudotime trajectories, and ligand-receptor interactions. RICTOR amplification was enriched in responders, whereas 8q amplification was more frequent in non-responders. Bulk transcriptomics showed responders had relatively immune-quiescent tumors at baseline, whereas non-responders exhibited higher baseline inflammation. Single-cell analyses of resistant tumors revealed an immunosuppressive microenvironment with regulatory/exhausted T cells and M2-like macrophages. Pseudotime trajectories suggested progression from early effector activity (CXCL13) to inhibitory/regulatory programs (CTLA4, TIGIT, FOXP3, IL2RA). Ligand-receptor analysis highlighted persistent inhibitory circuits (MIF-CD74 and CD99-CD99) limiting CD8\u2009+\u2009T cell function, with antigen presentation skewed toward MHC-II-suppressive T cell interactions. These multi-omic analyses provide hypothesis-generating insights into nCRT resistance in ESCC, suggesting that baseline immune dysfunction and sustained inhibitory signaling may contribute to poor treatment response and highlighting T cell suppression as a candidate area for future investigation.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.86
+ },
+ "https://www.nature.com/articles/s41523-026-01084-y": {
+  "guid": "https://www.nature.com/articles/s41523-026-01084-y",
+  "title": "MRI imaging phenotype of WGS-defined homologous recombination deficiency in breast cancer",
+  "link": "https://www.nature.com/articles/s41523-026-01084-y",
+  "abstract": "Homologous recombination deficiency (HRD) is a clinically actionable breast cancer phenotype relevant to PARP inhibitor eligibility. Although HRD extends beyond germline BRCA1/2 alterations, its assessment relies on tissue-based molecular analyses, and no imaging biomarker has been established. Breast MRI provides spatially comprehensive information on the whole tumor volume, but associations between MRI features and HRD remain largely unexplored. In a prospective cohort of 284 patients with invasive breast cancer, we analyzed pretreatment breast MRI radiomics to characterize the HRD imaging phenotype, with HRD determined by whole-genome sequencing. A distinct phenotype was identified in HRD-positive tumors: higher sphericity, lower surface-area-to-volume ratio, and lower informational measure of correlation 1, independently associated with HRD after adjustment and concordant with established genomic measures. These radiomic features may reflect the influence of DNA repair deficiency on tumor growth dynamics, suggesting a biologically grounded MRI phenotype of HRD that, once validated, may support imaging-based HRD assessment.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.98
+ },
+ "https://www.nature.com/articles/s41591-026-04841-5": {
+  "guid": "https://www.nature.com/articles/s41591-026-04841-5",
+  "title": "Multiomic determinants of adjuvant abemaciclib benefit in HR+, HER2\u2212 early breast cancer in the monarchE trial",
+  "link": "https://www.nature.com/articles/s41591-026-04841-5",
+  "abstract": "Adjuvant CDK4/6 inhibitor therapy is the standard of care for HR+, HER2\u2212, high-risk early breast cancer, yet biomarkers predictive of treatment response remain undefined. We performed exploratory multiomic analyses of tumours from patients in the global, open-label, randomised phase 3 monarchE trial of adjuvant endocrine therapy (ET) with or without abemaciclib (median follow-up: 6.3 years). The trial met its primary endpoint of invasive disease-free survival benefit (HR 0.73, 95% CI 0.66\u20130.82). Among the 5,637 intent-to-treat patients, histology was available for all, RNA-exome sequencing for 3,747 (66%), whole-exome sequencing for 2,660 (47%), and both whole-exome and RNA-exome sequencing data were available for 2,237 (40%) patients. Abemaciclib plus ET showed consistent invasive disease-free survival (IDFS) benefit compared to ET across intrinsic subtypes and inferred 21-gene recurrence risk subgroups. IDFS benefit was preserved for most genomic alterations, except those with MYC, CCNE2, and RB1 alterations. Numerically attenuated abemaciclib benefit was observed in patients with lobular disease and in those with PIK3CA-mutated tumours. These exploratory data support adjuvant abemaciclib benefit across most subgroups, identify candidate resistance biomarkers for prospective validation, and characterise a potentially actionable PIK3CA-mutant subgroup. They highlight the potential role of tumour genomic profiling in the future care of HR+, HER2\u2212 breast cancer. ClinicalTrials.gov identifier: NCT03155997 Multiomic analyses of the phase 3 monarchE trial, including more than 3,000 patients with HR+, HER2\u2212 high-risk early breast cancer, support adjuvant abemaciclib benefit across most molecular subgroups, and identify candidate resistance biomarkers.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.01
+ },
+ "https://www.nature.com/articles/s41598-026-80885-4": {
+  "guid": "https://www.nature.com/articles/s41598-026-80885-4",
+  "title": "Tertiary lymphoid structures and spatial immune changes in recurrent non-muscle-invasive bladder cancer after Bacillus Calmette\u2013Gu\u00e9rin induction",
+  "link": "https://www.nature.com/articles/s41598-026-80885-4",
+  "abstract": "Intravesical Bacillus Calmette\u2013Gu\u00e9rin (BCG) is widely used for non-muscle-invasive bladder cancer. However, longitudinal changes in the tumor immune microenvironment after induction of BCG are not completely characterized. This study examined tertiary lymphoid structures (TLS) emergence and spatial immune-cell changes in urothelial tumors recurring after BCG. In this retrospective, selected paired-tissue cohort study, tumors obtained before the induction of BCG and at recurrence were analyzed in 13 patients who completed eight induction instillations of BCG at 80&nbsp;mg per instillation without maintenance. Multiplex immunofluorescence was used to quantify intratumoural and peritumoural immune populations. Acute bacterial cystitis specimens were utilized as non-malignant inflammatory controls. TLSs were not detected in the evaluated pre-BCG tumors or inflammatory controls but were observed in 9 (69%) of 13 post-BCG recurrence specimens. All nine discordant tumor pairs changed from TLS-negative before BCG to TLS-positive at recurrence. The events comprised seven low-grade and six high-grade non-muscle-invasive bladder cancer recurrences. pT2 progression was not represented. Among these selected recurrent cases, the median times to recurrence were 10.1&nbsp;months in TLS-positive cases and 22.6&nbsp;months in TLS-negative cases. Recurrence within 12&nbsp;months occurred in seven of nine TLS-positive and zero of four TLS-negative cases. Peritumoural CD20\u207a and CD38\u207a cell densities increased after BCG in 10 of 13 patients, whereas no intratumoural population showed a statistically significant paired change. In the current cohort, the emergence of TLS was observed across both low- and high-grade events and was accompanied by peritumoural B-lineage enrichment in exploratory analyses. These findings highlight the peritumoural immune compartment as a focus for future studies evaluating responses to bladder-preserving therapies after BCG.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.99
+ },
+ "https://www.nature.com/articles/s41418-026-01917-0": {
+  "guid": "https://www.nature.com/articles/s41418-026-01917-0",
+  "title": "Fusobacterium nucleatum drives CD8\u207a T cell exhaustion and promotes esophageal squamous cell carcinoma chemoresistance via the MMP1\u2013NRF2 pathway",
+  "link": "https://www.nature.com/articles/s41418-026-01917-0",
+  "abstract": "Esophageal squamous cell carcinoma (ESCC) is a highly aggressive malignancy with limited treatment options, largely owing to pervasive chemoresistance. Emerging evidence highlights the crucial role of the tumor-associated microbiome in modulating cancer progression and therapeutic response. In this study, we demonstrate that Fusobacterium nucleatum, frequently colonizing the oropharyngeal mucosa, drives the upregulation of matrix metalloproteinase-1 (MMP1) in ESCC cells. Elevated MMP1 subsequently activates the NRF2 signaling pathway, leading to reduced accumulation of reactive oxygen species, impaired chemotherapy-induced apoptosis, and weakened CD8\u207a T cell-mediated cytotoxicity. To explore the therapeutic potential of local MMP inhibition, we developed a microneedle-based delivery system for Ilomastat, a broad-spectrum MMP inhibitor with potent activity against MMP1. This approach efficiently disrupted F. nucleatum-driven oncogenic signaling, restored oxidative stress-induced apoptotic responses, enhanced chemosensitivity, and amplified antitumor immune activity in vivo. Collectively, our findings uncover a previously unrecognized microbiota-tumor interaction that promotes chemoresistance in ESCC, provide mechanistic insights into its immune modulation, and establish a promising translational strategy for overcoming therapeutic resistance.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "Article",
+  "score": 2.12
+ },
+ "https://www.nature.com/articles/s43587-026-01272-2": {
+  "guid": "https://www.nature.com/articles/s43587-026-01272-2",
+  "title": "TSPAN13 spatially organizes epidermal growth factor signaling to support divergent functional outcomes in senescence and cancer",
+  "link": "https://www.nature.com/articles/s43587-026-01272-2",
+  "abstract": "Regulation of cellular signaling pathways, such as growth factor signaling, involves spatial coordination, which can become aberrant in contexts such as aging and cancer. Here we report that the membrane scaffold factor TSPAN13 regulates endosomal condensation of the epidermal growth factor receptor (EGFR), which functions as a constitutively active signaling hub in both cellular senescence and cancer. In senescent cells and cancer cells carrying oncogenic EGFR mutations, TSPAN13 promotes liquid\u2212liquid phase separation of the adaptor protein GRB2 with EGFR, thereby preventing lysosomal degradation of EGFR and supporting its prolonged activation. In senescent cells, endosomal EGFR condensates support the senescence-associated secretory phenotype, whereas, in cancer cells, these condensates enhance proliferation. Targeting these condensates alleviates high-fat-diet-induced senescence and metabolic syndrome and also suppresses tumor growth in mice. Together, these findings identify TSPAN13 as a spatial organizer that confines active EGFR to endosomes for pathological persistence, serving as a therapeutic node in contexts characterized by abnormal EGFR activity. Kim, Choi et al. identify a mechanism by which TSPAN13 regulates endosomal condensation and sustained signaling of EGFR, with divergent effects. In senescent cells, EGFR condensates support the senescence-associated secretory phenotype; in cancer cells, condensates enhance proliferation.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.91
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.10.772818v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.10.772818v1?rss=1",
+  "title": "Screening of NF-\u03baB-directed inhibitors against Small Cell Lung Cancer Circulating Tumor Cell lines",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.10.772818v1?rss=1",
+  "abstract": "Background: Nuclear factor-{kappa}B (NF-{kappa}B) is a family of transcription factors that activate genes associated with proliferation, immune responses, inflammation and survival. In tumors, NF-{kappa}B activation causes increases in tumor cell proliferation, survival, metastasis, angiogenesis and chemoresistance. Small cell lung cancer (SCLC) is highly metastatic cancer and appears as an ultimately chemoresistant tumor that is associated with an extremely poor survival. NF-{kappa}B signaling plays an important role in promoting SCLC, thus targeting the I{kappa}B kinase/NF-{kappa}B pathway is a promising therapeutic avenue. Methods: In this project, a large compound library including 33 NF-{kappa}B inhibitors was screened against two unique SCLC circulating tumor cell lines (CTC), namely BHGc10 and BHGc16, using MTT cell viability tests. Results: A subset of fourteen NF-{kappa}B inhibitors appears to be most closely related to the NF-{kappa}B pathway, in contrast to the majority of compounds that target multiple cellular mechanisms. These inhibitors revealed IC50-values ranging from < 10 nM to 4 mikroM for both SCLC CTC cell lines (correlation coefficient r2 = 0.6). Compounds such as Bay-11-785, CLEFMA and Parthenolide exhibit marked antiproliferative activity at low concentrations against SCLC CTCs, corroborating the significance of NF-{kappa}B for this tumor entity. These three compounds synergize with cisplatin, the main cytotoxic drug in first-line treatment of SCLC. Conclusion: Several of these compounds with a favorable preclinical safety profile may be employed to treat SCLC patients and ameliorate their dismal prognosis. Efficient drug concentrations can be more easily achieved in peripheral circulation targeting CTCs for suppression of tumor dissemination. Furthermore, several of these compounds are reported here to increase the cytotoxicity of chemotherapeutics synergistically and may be employed in combination chemotherapy.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "",
+  "score": 1.52
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.10.772843v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.10.772843v1?rss=1",
+  "title": "Inhibition of IGF1R by Linsitinib sensitizes cells to platinum-based chemotherapy in three-dimensional patient avatars of high-grade ovarian cancer",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.10.772843v1?rss=1",
+  "abstract": "Ovarian cancer (OC) is the leading cause of cancer related deaths in gynecological malignancies. Poor prognosis is largely caused by development of chemotherapy resistance during disease progression. Inhibition of A disintegrin and metalloprotease 17 (ADAM17) has been showing promising results in in vitro experiments to sensitize cancer cells to chemotherapy. Yet, there are no FDA-approved inhibitors available for clinical therapy. For identification of alternative targets downstream of ADAM17, we investigated the effect of Cisplatin induced, ADAM17 dependent activation of Receptor Tyrosine Kinase (RTK) and the ability to exploit targeted RTK inhibition for re-sensitization to Cisplatin treatment. Using semi-quantitative screening methods, we showed that Insulin-like growth factor 1 receptor (IGF1R) is highly phosphorylated during chemotherapy, which can be reduced by ADAM17 inhibition. We confirmed that in vitro inhibition of IGF1R using Linsitinib sensitizes OC cells to platinum-based chemotherapy. Using primary OC spheroids and organoids we demonstrated that co-treatment of Linsitinib and platinum strongly reduced the required dose of platinum to induce similar cytotoxic effects, suggesting a potential clinical usage to reduce chemotherapy-induced side effects. Importantly, in 3D-set-ups, significantly lower amounts of Linsitinib were required to induce a similar cytotoxic effect compared to 2D-set-ups. Applying functional testing in organoids revealed resistant patient groups that benefited most of either combinatorial treatment with Cisplatin and Linsitinib or Linsitinib-only. These results highlight the importance of functional patient stratification before treatment and re-evaluation of RTKs like IGF1R as essential mediators in chemoresistance in the era of personalized medicine and functional in vitro testing. Patient stratification and combinatorial treatments with comparably low dose of therapeutics might be an efficient way to overcome treatment resistance to platinum monotherapy in OC.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "",
+  "score": 1.17
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.09.772715v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.09.772715v1?rss=1",
+  "title": "Lymphocyte and epithelial contributions to CDKN2A expression in colorectal cancer: a single-cell and bulk tissue study",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.09.772715v1?rss=1",
+  "abstract": "Lymphocytes accounted for most recovered CDKN2A transcripts in 12 of 16 colorectal tumors. We analyzed 47,808 single cells from 16 tumors and seven adjacent mucosal samples, estimated expression within each cell population, and compared tissues using models clustered by patient. CD4 T cells had a 4.99-fold higher transcript rate in tumors than in normal mucosa (95% confidence interval 1.55-16.09). Malignant epithelial cells, identified from inferred chromosome-scale copy-number profiles without using CDKN2A counts, had an estimated rate 3.83 times that of normal epithelium (95% confidence interval 0.98-14.95, P = 0.052). The interval narrowly included one. Six tumors met the classification criteria, and only two patients provided both tissue types for this comparison. In a separate colon cancer cohort, higher bulk CDKN2A expression had an uncertain association with overall survival after adjustment for age and stage (hazard ratio 1.23 per standard deviation, 95% confidence interval 0.98-1.55). The adjusted hazard ratio was 1.07 (0.79-1.45) in the independent microarray validation subset. Lymphocytes and malignant epithelium both contributed CDKN2A RNA to the dissociated specimens. A bulk measurement alone cannot determine how much either population contributed in an individual patient.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "",
+  "score": 1.19
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.09.771791v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.09.771791v1?rss=1",
+  "title": "CHEK2 haploinsufficiency drives immune responsiveness in meningiomas",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.09.771791v1?rss=1",
+  "abstract": "Meningiomas are the most common primary central nervous system tumor in adults, and clinically aggressive tumors have limited therapeutic options once surgery and radiotherapy are exhausted. Despite increasing interest in immune checkpoint blockade (ICB), only a subset of meningioma patients derives durable benefit, highlighting the need to identify robust biomarkers and mechanistically defined therapeutic opportunities. Most high-grade meningiomas harbor loss of the NF2 gene on chromosome 22q, frequently accompanied by co-deletion of nearby CHEK2. Here, we investigated whether CHEK2 haploinsufficiency defines an immune-responsive meningioma state and whether CHEK2 pathway inhibition can sensitize CHEK2-intact tumors to immunotherapy. CHEK2 copy-number loss was enriched in high-grade meningiomas and was associated with reduced CHEK2 expression, immune-enriched methylation subtypes, and immune-infiltrated transcriptional states. Bulk, single-cell, and spatial transcriptomic analyses linked CHEK2-low malignant-cell states with immune-activated transcriptional programs. Human meningioma tissue microarrays (TMA) were used to identify an inverse association between CHEK2 protein expression and CD8 T cell infiltration. Genetic or pharmacologic CHEK2 perturbation in human and mouse meningioma cell lines and mouse meningioma slice cultures increased cytosolic DNA, activated the stimulator of interferon genes (STING) pathway, and increased MHC and PD-L1 expression. In an immunocompetent model, combined radiation, CHEK2 inhibition, and PD-1 blockade enhanced antitumor responses and markedly increased survival. These findings identify CHEK2 status as a candidate biomarker and therapeutic vulnerability for precision immunotherapy in aggressive meningiomas.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "",
+  "score": 1.4
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.09.772623v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.09.772623v1?rss=1",
+  "title": "SNCA downregulation in glioblastoma: Stiffness-dependent regulation and association with proliferative signaling",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.09.772623v1?rss=1",
+  "abstract": "Glioblastoma (GBM) is a highly aggressive brain malignancy characterized by uncontrolled cell proliferation. Increased extracellular matrix stiffness promotes proliferative signaling, yet the underlying molecular mechanisms remain incompletely understood. Alpha-synuclein (SNCA), a presynaptic neuronal protein extensively studied in neurodegenerative disorders, has recently emerged as a potential regulator of GBM progression and a direct transcriptional target of the tumor suppressor protein p53. In this study, bulk transcriptomic analysis revealed consistent SNCA downregulation across four independent human GBM datasets, while Ingenuity Pathway Analysis linked SNCA downregulation to predicted activation of proliferation-associated pathways. Single-cell RNA sequencing supported these findings, demonstrating markedly reduced SNCA expression in human GBM cell populations. Imaging mass cytometry further revealed reduced SNCA expression within U87 xenograft tumors compared with surrounding brain tissue. To investigate the relationship between matrix stiffness, SNCA expression, and GBM cell proliferation, U87 human GBM cells were cultured on stiffness-tunable polyacrylamide hydrogels of varying stiffness. Increased substrate stiffness suppressed SNCA expression while promoting cell cycle activity. Functionally, siRNA-mediated SNCA knockdown under low-stiffness conditions increased the expression of cell cycle-associated proteins, suggesting that endogenous SNCA restrains proliferative signaling. Consistent with these findings, SNCA knockdown increased spheroid size and altered morphology in GBM cells in a cell line-dependent manner, with comparatively modest changes in astrocytes. Together, these findings identify SNCA as a stiffness-responsive protein in U87 cells and suggest that its depletion may contribute to proliferative signaling in GBM.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "",
+  "score": 1.44
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.09.772646v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.09.772646v1?rss=1",
+  "title": "Effective targeting of Myc in pancreatic cancer with the combination of BET and MNK inhibitors",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.09.772646v1?rss=1",
+  "abstract": "The Myc oncogene is a central driver of tumor development and progression. Although bromo- and extra-terminal (BET) domain inhibitors were initially developed to suppress Myc transcription, they have failed to demonstrate single-agent efficacy as cancer cells continue to activate compensatory mechanisms to maintain Myc protein levels. In this study, we identify a translational mechanism mediated by the Mnk2-eIF4E axis that can limit the efficacy of BET inhibitors in pancreatic ductal adenocarcinoma (PDAC). We show that Mnk2 deficiency lowers baseline Myc protein levels and enhances response to BET inhibitors in vitro and in vivo. Mechanistically, our data show that Mnk2-deficient cells are defective in Myc mRNA translation, which reduces protein output and lowers the Myc survival threshold. Titrated Myc knockdown demonstrated that apoptosis occurs only when Myc levels fall below a critical threshold, and ectopic expression of Myc rescued Mnk2-deficient cells from BET inhibitor effects. These findings suggest that effective targeting of Myc can induce apoptosis in PDAC and can be achieved by co-targeting its translation and transcription. As a proof-of-concept, we show that combined MNK and BET inhibition suppresses Myc levels and induces apoptosis in the autochthonous KPC mouse model and in PDAC models with acquired resistance to the pan-RAS inhibitor daraxonrasib. Collectively, this study provides a mechanistic rationale for the clinical development of combinations of BET and MNK inhibitors to target Myc in PDAC.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-11T00:00:00+00:00",
+  "type": "",
+  "score": 2.47
  }
 }
