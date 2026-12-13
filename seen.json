@@ -1,44 +1,4 @@
 {
- "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00357-0?rss=yes": {
-  "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00357-0?rss=yes",
-  "title": "Molecular residual disease: Charting a new path for treating resectable solid tumors",
-  "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00357-0?rss=yes",
-  "abstract": "Molecular residual disease (MRD), detected via circulating tumor DNA (ctDNA) after curative-intent surgery, identifies resectable solid tumor patients at high recurrence risk, thereby enabling enriched trials with larger effect sizes and smaller samples. Yet enrichment narrows the eligible population and thus challenges conventional randomized designs. We propose an MRD Registry as an external control cohort that integrates quantitative ctDNA data with outcomes to validate ctDNA dynamics as response indicators\u2014facilitating efficient MRD-based trial design and accelerating novel therapy development.",
-  "source": "Cancer Cell",
-  "date": "2026-09-14T00:00:00+00:00",
-  "type": "Commentary",
-  "score": 1.31
- },
- "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00352-1?rss=yes": {
-  "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00352-1?rss=yes",
-  "title": "Pancreatic ductal adenocarcinoma: The Vision of Heracles",
-  "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00352-1?rss=yes",
-  "abstract": "Pancreatic ductal adenocarcinoma (PDAC) remains among the deadliest malignancies, as tumors evolve faster than therapies. Resistance is ecological, not merely KRAS driven, involving overlooked players like high-grade pancreatic intraepithelial neoplasias (PanINs), peripancreatic fat, stromal mechanics, myeloid-neural circuits, metabolic rewiring, and systemic host responses. We propose precision interception targeting PanIN/intraductal papillary mucinous neoplasm (IPMN) biology, spatial-functional-proteogenomic classification beyond transcriptomics, the Heracles Protocol (measure, prime, strike, and adapt), and integrated technologies from AI pathology to exosomal delivery and CRISPR-based synergy mapping, together making PDAC more tractable.",
-  "source": "Cancer Cell",
-  "date": "2026-09-14T00:00:00+00:00",
-  "type": "Commentary",
-  "score": 1.49
- },
- "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00358-2?rss=yes": {
-  "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00358-2?rss=yes",
-  "title": "Scherer\u2019s map, remapped",
-  "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00358-2?rss=yes",
-  "abstract": "Scherer\u2019s century-old classification of expansive and infiltrative glioma growth remains foundational to neuro-oncology. In this issue of Cancer Cell, Hoefflin et al. use spatial RNA and protein profiling of IDH-mutant gliomas to reveal hypoxia and necrosis as organizing centers of expansive growth and white-matter tracts as guides and constraints on invasion.",
-  "source": "Cancer Cell",
-  "date": "2026-09-14T00:00:00+00:00",
-  "type": "Preview",
-  "score": 1.16
- },
- "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00382-X?rss=yes": {
-  "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00382-X?rss=yes",
-  "title": "Spatial analysis reveals the evolving organization of IDH-mutant glioma",
-  "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00382-X?rss=yes",
-  "abstract": "Hoefflin et al. define organizational principles of IDH-mutant gliomas using multimodal spatial profiling. They identify three spatial archetypes across histological grades and reveal that brain anatomy and hypoxia represent distinct spatial organizing forces, with the white-gray matter junction acting as a functional barrier to invasion.",
-  "source": "Cancer Cell",
-  "date": "2026-09-14T00:00:00+00:00",
-  "type": "Report",
-  "score": 1.13
- },
  "https://www.cell.com/cell/fulltext/S0092-8674(26)01071-8?rss=yes": {
   "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01071-8?rss=yes",
   "title": "Glioma margins gain a third dimension before surgery ends",
@@ -9468,16 +9428,6 @@
   "date": "2026-10-29T00:00:00+00:00",
   "type": "Perspective",
   "score": 0.1
- },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)01003-2?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01003-2?rss=yes",
-  "title": "Copper ion-induced MYH9 polymerization executes cuproptosis",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01003-2?rss=yes",
-  "abstract": "Copper binding drives MYH9 polymerization, triggering cytoskeletal collapse and cuproptosis. HThPA releases intracellular copper through glutathione depletion, exposing a therapeutic vulnerability in drug-resistant tumors.",
-  "source": "Cell",
-  "date": "2026-09-14T00:00:00+00:00",
-  "type": "Article",
-  "score": 1.56
  },
  "https://www.cell.com/cell/fulltext/S0092-8674(26)01073-1?rss=yes": {
   "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01073-1?rss=yes",
@@ -26039,16 +25989,6 @@
   "type": "Resource",
   "score": 1.18
  },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)01006-8?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01006-8?rss=yes",
-  "title": "Norway spruce spatiotemporal programs of conifer reproductive development",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01006-8?rss=yes",
-  "abstract": "Spatiotemporal transcriptomics across conifer reproductive and vegetative shoots reveals candidate developmental regulators and evolutionarily conserved tissue patterning genes in seed plants.",
-  "source": "Cell",
-  "date": "2026-09-14T00:00:00+00:00",
-  "type": "Resource",
-  "score": 0.1
- },
  "https://www.nature.com/articles/s43018-026-01318-9": {
   "guid": "https://www.nature.com/articles/s43018-026-01318-9",
   "title": "A foundation model integrates spatial proteomics datasets",
@@ -26948,5 +26888,75 @@
   "date": "2026-12-12T00:00:00+00:00",
   "type": "",
   "score": 1.22
+ },
+ "https://www.nature.com/articles/s41417-026-01105-9": {
+  "guid": "https://www.nature.com/articles/s41417-026-01105-9",
+  "title": "USP14 deubiquitinates and stabilizes MCL-1 to drive cisplatin resistance in cancer cells",
+  "link": "https://www.nature.com/articles/s41417-026-01105-9",
+  "abstract": "A poor prognosis is typically observed in oral squamous cell carcinoma (OSCC), which tends to recur and develop chemoresistance after conventional therapy, necessitating the identification of new therapeutic targets. The antiapoptotic factor Mcl-1 appears to significantly contribute to the development of drug resistance, making it a candidate of interest for targeted therapy against OSCC. Here, we found that USP14 interacts with and deubiquitinates Mcl-1, thereby inhibiting its proteasomal degradation. From a functional perspective, suppressing USP14 via either gene knockdown or a selective inhibitor promoted OSCC cell apoptosis, impaired cell proliferation and colony formation, and strongly suppressed tumor progression in murine xenografts. Targeting USP14 for deletion or suppression rendered OSCC cells more responsive to cisplatin (CDDP), whereas restoring Mcl-1 expression counteracted this sensitizing effect. Altogether, intervening in the USP14-Mcl-1 pathway might offer a novel approach to OSCC therapy.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-13T00:00:00+00:00",
+  "type": "Article",
+  "score": 2.23
+ },
+ "https://www.nature.com/articles/s41598-026-84133-7": {
+  "guid": "https://www.nature.com/articles/s41598-026-84133-7",
+  "title": "Estrogen receptor-positive breast cancer in premenopausal women is associated with an imbalanced gut microbial community: a population-based case\u2013control pilot study",
+  "link": "https://www.nature.com/articles/s41598-026-84133-7",
+  "abstract": "Despite the increasing body of evidence suggesting a link between gut microbiota and the development of breast cancer, limited research has specifically examined the relationship between gut microbiota and breast cancer with varying estrogen receptor expression status. We performed 16&nbsp;S rRNA gene sequencing analysis on the gut microbiota of six distinct groups: 51 premenopausal breast cancer patients who were estrogen receptor-positive, 22 premenopausal breast cancer patients who were estrogen receptor-negative, 39 premenopausal healthy controls, 49 postmenopausal breast cancer patients who were estrogen receptor-positive, 26 postmenopausal breast cancer patients who were estrogen receptor-negative, and 29 postmenopausal healthy controls. Microbial diversity was significantly reduced in estrogen receptor-positive premenopausal breast cancer patients compared to premenopausal healthy controls. LEfSe analysis revealed taxa including p_Bacteroidota, c_Bacteroidia, o_Bacteroidales, f_Prevotellaceae, g_Prevotella, s_Prevotella_copri, and s_Prevotella_stercorea were significantly enriched in estrogen receptor-positive premenopausal breast cancer patients, while taxa such as p_Firmicutes, p_Actinobacteriota, c_Clostridia, f_Ruminococcaceae, and g_Faecalibacterium were significantly enriched in premenopausal healthy controls. Further functional analysis indicated that estrogen receptor-positive premenopausal breast cancer patients showed enrichment primarily in pathways related to long-chain fatty acid biosynthesis. Compared with premenopausal healthy controls, estrogen receptor-positive premenopausal breast cancer patients showed significant dysbiosis in the composition and functions of the gut microbial community.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-13T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.56
+ },
+ "https://www.nature.com/articles/s41598-026-84405-2": {
+  "guid": "https://www.nature.com/articles/s41598-026-84405-2",
+  "title": "A multicenter longitudinal study on development and validation of the lung cancer scale under the system of quality of life instruments for cancer patients (QLICP-LU V2.0)",
+  "link": "https://www.nature.com/articles/s41598-026-84405-2",
+  "abstract": "The objective of this study was to develop and validate the second version of the lung cancer scale by modular approach under the system of Quality of Life Instruments for Cancer Patients, QLICP-LU (V2.0). The Scale QLICP-LU (V2.0) was developed based on procedural decision-making methods and combining the general module and the specific module. The QLICP-LU(V2.0) and Chinese version of the FACT-L(V4.0) were used to investigate 344 lung cancer patients admitted and discharged. The reliability, validity and responsiveness of QLICP-LU (V2.0) were evaluated by correlation analysis, multi-trait scaling analysis, structural equation modeling, as well as t-tests. The Cronbach coefficient, test-retest reliability, and intraclass correlation coefficients for the QLICP-LU(V2.0) scale were 0.75, 0.89, and 0.89, respectively. However, at domain levels, the common symptoms and side effects domain showed relatively low internal consistency (Cronbach\u2019s \u03b1\u2009=\u20090.40). There were strong correlations between items and their own domains (most correlation coefficients were higher than 0.4). For criterion-related validity, the correlations between corresponding domains of QLICP-LU(V2.0) and FACT-L(V4.0) were moderate to high, reaching 0.62 between the Physical domain and the physical well-being subscale (PWB) and 0.70 between the Physical domain and the functional well-being subscale (FWB), whereas the Psychological domain correlated only weakly with the emotional well-being subscale (r\u2009=\u20090.17). Confirmatory factor analysis of the specific module indicated an acceptable fit (\u03c72/df\u2009=\u20092.316, TLI\u2009=\u20090.904, CFI\u2009=\u20090.928, RMSEA\u2009=\u20090.048, SRMR\u2009=\u20090.062), and all paths between items and their respective facets and domains were statistically significant. Except for the specific domain, all domains showed a statistically significant change before and after treatment (p\u2009&lt;\u20090.05), with an SRM ranging from 0.18 to 0.71. Nevertheless, the two out of three facets of the specific domain have statistically significant change with higher SRM (Cough and phlegm 0.48, Treatment side effects 0.51). QLICP-LU(V2.0) demonstrated acceptable psychometric properties in reliability, validity and responsiveness, but the common symptoms and side effects domain showed low internal consistency (Cronbach\u2019s \u03b1\u2009=\u20090.40) and the specific domain was not sensitive to short-term change during hospitalization (SRM\u2009=\u20090.10). The scale can therefore be used as an effective tool to evaluate the quality of life of lung cancer patients, provided that the specific domain is interpreted mainly at facets level and that responsiveness is assessed over longer follow-up intervals.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-13T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.68
+ },
+ "https://www.nature.com/articles/s41416-026-03664-y": {
+  "guid": "https://www.nature.com/articles/s41416-026-03664-y",
+  "title": "mTOR inhibition enhances the efficacy of FGFR inhibitor in FGFR2 fusion-positive intrahepatic cholangiocarcinoma",
+  "link": "https://www.nature.com/articles/s41416-026-03664-y",
+  "abstract": "While FGFR inhibitors show promise for FGFR2 fusion-positive intrahepatic cholangiocarcinoma (iCCA), acquired resistance limits their efficacy, necessitating new therapeutic strategies. Using multiple FGFR2 fusion-driven iCCA models and high-throughput sequencing, we investigated oncogenic signaling and synergistic targets. Therapeutic responses were validated through both in vitro and in vivo experiments. FGFR2 fusions significantly drive tumor progression via the PI3K/AKT pathway. Notably, sustained activation of the PI3K/AKT pathway was observed following FGFR inhibition, suggesting that feedback activation mechanisms may undermine the therapeutic effectiveness of FGFR inhibitors. Through several candidate drug screening, we identified that mTOR inhibition markedly enhanced the anti-tumor effects of FGFR inhibitors, leading to significant tumor suppression across diverse in vitro and in vivo models. Single-cell RNA sequencing further revealed that FGFR2-high epithelial subpopulations relied on the PI3K/AKT pathway, and mTOR blockade substantially improved the suboptimal response to FGFR inhibition. Finally, the robust antitumor efficacy of combined FGFR and mTOR inhibition was further validated using patient-derived organoids from FGFR2 fusion-positive iCCA. Our findings elucidate the mechanism by which PI3K/AKT/mTOR pathway feedback activation undermines FGFR inhibitor efficacy and, importantly, identify mTOR as a promising target to enhance FGFR-targeted therapies.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-12T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.72
+ },
+ "https://www.nature.com/articles/s41598-026-84144-4": {
+  "guid": "https://www.nature.com/articles/s41598-026-84144-4",
+  "title": "State level variation in self reported cancer diagnosis among adults aged 45 years and older in India",
+  "link": "https://www.nature.com/articles/s41598-026-84144-4",
+  "abstract": "India's population of adults aged 45&nbsp;years and older is growing rapidly, yet population-level data on how self-reported cancer diagnosis varies across states remain limited. We used nationally representative survey data to describe state-level variation in self-reported cancer diagnosis, accounting for age, sex and the complex survey design, and to identify individual-level correlates of reporting a diagnosis. We analysed 66,433 respondents aged 45&nbsp;years and above from Wave 1 (2017\u20132019) of the Longitudinal Ageing Study in India (LASI), covering all 36 states and union territories. Survey-weighted prevalence of self-reported physician-diagnosed cancer was estimated nationally and by state, accounting for sampling weights, strata and clustering. State estimates were age-sex standardised directly and as standardised prevalence ratios (SPRs), with false-discovery-rate control. Observed-to-expected ratios were examined across assumed expected prevalences of 0.5\u20132.5%. Survey-weighted logistic regression estimated associations with demographic, socio-economic and comorbidity characteristics, and the same socio-economic model was fitted to other self-reported diagnoses to assess ascertainment. Weighted national prevalence was 0.64% (442/66,433; 95% CI 0.53\u20130.78%). After age-sex standardisation, four of 36 states and union territories differed from national rates: Sikkim (no cases) and Nagaland were lower, and Kerala (SPR 2.78, 95% CI 1.76\u20134.38) and Himachal Pradesh (SPR 3.79, 95% CI 2.27\u20136.32) were higher; only the two higher classifications were robust to a conservative allowance for clustering. The number of states classified as below expectation ranged from 2 to 31 across assumed benchmark values. In fully adjusted models, self-reported cancer diagnosis was associated with female sex (adjusted OR 1.86, 95% CI 1.24\u20132.78), the richest consumption quintile (adjusted OR 2.33, 95% CI 1.31\u20134.14) and stroke (adjusted OR 2.24, 95% CI 1.18\u20134.25), and was less likely among Scheduled Tribe respondents (adjusted OR 0.51, 95% CI 0.28\u20130.96). Wealth gradients of similar magnitude were observed for diagnosed hypertension, diabetes and heart disease. Self-reported cancer diagnosis among older adults in India is uncommon and, after accounting for age, sex and survey design, differs from national rates in only a few states. Socio-economic gradients shared with other diagnosed conditions suggest that self-reported diagnosis partly reflects contact with health services. These descriptive, hypothesis-generating findings support linking survey data with registry and clinical sources to separate differences in incidence from differences in diagnosis.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-12T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.54
+ },
+ "https://www.nature.com/articles/s41698-026-01836-w": {
+  "guid": "https://www.nature.com/articles/s41698-026-01836-w",
+  "title": "A proteomic landscape of primary and metastatic colorectal cancer",
+  "link": "https://www.nature.com/articles/s41698-026-01836-w",
+  "abstract": "Metastasis causes most cancer-related deaths, and one poorly understood aspect of metastatic cancer is the adaptability of cells from a primary tumor to create new niches and survive in multiple, different secondary sites. In this study, we performed an integrated analysis using proteomics data collected from 103 samples, including 25 primary tumors (T), 34 lymph-node metastases (LNM), 11 liver metastases (LIM), 13 lung metastases (LUM), and 20 normal adjacent tissues (NAT). We interestingly found that the pentose phosphate pathway was continuously enhanced with the development of colorectal cancer (CRC) (from NAT to T to M), and confirmed PFKL, ALDOA, and PRPS1L1 as potential pro-tumor and pro-metastatic proteins in CRC. Furthermore, we show that CRC cells with differential metastatic distribution acquire unique molecular features and downregulate colon-specific protein profiles. In addition, we explored the regulatory effects of AEBP1 on extracellular matrix (ECM) proteins in LUM and Lactotransferrin (LTF) on ECM proteins in LNM, which are implicated in the metastatic adaptation of CRC cells. Collectively, our findings provide a valuable resource for exploring how metastatic cancer cells adapt to and colonize distant tissue microenvironments.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-12T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.01
+ },
+ "https://www.nature.com/articles/s41698-026-01815-1": {
+  "guid": "https://www.nature.com/articles/s41698-026-01815-1",
+  "title": "CircLRCH3 promotes colorectal cancer progression by facilitating IGF2BP2-dependent stabilization of TRIB3 mRNA",
+  "link": "https://www.nature.com/articles/s41698-026-01815-1",
+  "abstract": "Colorectal cancer (CRC) remains a major cause of cancer-related mortality worldwide, yet how circular RNAs (circRNAs) cooperate with the RNA-binding protein IGF2BP2 to drive CRC progression remains incompletely understood. Here, we investigated whether circLRCH3 (hsa_circ_0002319) promotes CRC progression by facilitating IGF2BP2-dependent stabilization of TRIB3 mRNA. CircLRCH3 was identified by circRNA microarray profiling and was upregulated in CRC, with higher expression associated with advanced T stage and shorter overall survival. Mechanistic analyses showed that circLRCH3 associated with IGF2BP2 and promoted the association of IGF2BP2 with TRIB3 mRNA, thereby increasing TRIB3 mRNA stability without significantly altering global RNA m\u2076A levels or TRIB3 mRNA m\u2076A enrichment. TRIB3 associated with TCF4, while TCF4 was enriched at the proximal TRIB3 promoter and enhanced TRIB3 transcription, supporting a self-reinforcing TRIB3\u2013TCF4 regulatory circuit. CircLRCH3 knockdown suppressed CRC cell proliferation, colony formation, migration, and invasion, attenuated stemness- and EMT-related molecular programs, reduced patient-derived organoid growth and viability, and inhibited xenograft growth. TRIB3 restoration partially reversed these effects. These findings identify a circLRCH3\u2013IGF2BP2\u2013TRIB3 regulatory axis that promotes CRC progression and may represent a potential therapeutic target.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-12T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.0
  }
 }
