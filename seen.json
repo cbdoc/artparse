@@ -1009,16 +1009,6 @@
   "type": "",
   "score": 1.99
  },
- "https://www.nature.com/articles/s41568-026-00977-1": {
-  "guid": "https://www.nature.com/articles/s41568-026-00977-1",
-  "title": "Viral mimicry escape as a necessary feature of malignant transformation",
-  "link": "https://www.nature.com/articles/s41568-026-00977-1",
-  "abstract": "Nature Reviews Cancer, Published online: 15 September 2026; doi:10.1038/s41568-026-00977-1 Viral mimicry is the activation of antiviral immune responses by endogenous nucleic acids that have accumulated in the cytosol. In this Review, Chen et al. highlight how cancer-associated epigenetic and transcriptional dysregulation promotes the generation of immunogenic nucleic acids, which can limit tumour progression. They further outline the mechanisms tumours use to suppress these responses, and the evidence that escape from viral mimicry is central to tumour evolution and a potential target for therapy.",
-  "source": "Nature Reviews Cancer",
-  "date": "2026-09-15T00:00:00+00:00",
-  "type": "",
-  "score": 1.35
- },
  "https://www.nature.com/articles/s41392-026-03039-y": {
   "guid": "https://www.nature.com/articles/s41392-026-03039-y",
   "title": "Histone H4K5 lactylation-driven feedback loop modulates glycerol-linked immunosuppressive activity of tumor-associated T regulatory cells",
@@ -2828,16 +2818,6 @@
   "date": "2026-10-12T00:00:00+00:00",
   "type": "",
   "score": 1.01
- },
- "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00387-9?rss=yes": {
-  "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00387-9?rss=yes",
-  "title": "Chronotherapy with immune checkpoint inhibitors: The knowns, the unknowns, and the contested",
-  "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00387-9?rss=yes",
-  "abstract": "Emerging data indicate that immune checkpoint inhibitors can exhibit time-of-day-dependent effects in pre-clinical models. Furthermore, multiple retrospective clinical trials associate earlier anti-tumor treatment timing with improved outcomes. However, key questions remain regarding the reproducibility of these findings, the underlying mechanisms, and their clinical implications. This commentary discusses these open questions and provides an outlook on the field.",
-  "source": "Cancer Cell",
-  "date": "2026-09-15T00:00:00+00:00",
-  "type": "Commentary",
-  "score": 1.0
  },
  "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00388-0?rss=yes": {
   "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00388-0?rss=yes",
@@ -19899,16 +19879,6 @@
   "type": "Article",
   "score": 2.65
  },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)01004-4?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01004-4?rss=yes",
-  "title": "Programmed ribosomal frameshifting triggers translational stress to promote viral replication",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01004-4?rss=yes",
-  "abstract": "Viruses such as SARS-CoV-2 can use programmed ribosomal frameshifting to turn off host translation and promote viral replication, expanding the known uses of programmed ribosomal frameshifting by viruses.",
-  "source": "Cell",
-  "date": "2026-09-15T00:00:00+00:00",
-  "type": "Article",
-  "score": 0.62
- },
  "https://www.cell.com/cell/fulltext/S0092-8674(26)01065-2?rss=yes": {
   "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01065-2?rss=yes",
   "title": "Single-cell visual proteomics of a minimal bacterium reveals structural coordination of gene expression machineries",
@@ -19928,16 +19898,6 @@
   "date": "2026-09-25T00:00:00+00:00",
   "type": "Article",
   "score": 0.54
- },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)01009-3?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01009-3?rss=yes",
-  "title": "Single-cell-resolved genome atlas of prokaryoplankton inhabiting the ocean\u2019s interior",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01009-3?rss=yes",
-  "abstract": "GORG-Dark presents genomes of 9,698 individual bacterial and archaeal cells from the ocean\u2019s sunless interior. The atlas resolves depth stratification to abyssal waters, uncovers particle-attached Pelagibacterales, maps chemolithoautotrophy and biosynthetic gene clusters, and identifies a rhodopsin clade specific to the dark ocean.",
-  "source": "Cell",
-  "date": "2026-09-15T00:00:00+00:00",
-  "type": "Resource",
-  "score": 0.03
  },
  "https://www.cell.com/cell/fulltext/S0092-8674(26)01263-8?rss=yes": {
   "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01263-8?rss=yes",
@@ -25899,16 +25859,6 @@
   "type": "Article",
   "score": 0.75
  },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)01010-X?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01010-X?rss=yes",
-  "title": "Gliomas phenocopy an inborn error of metabolism to drive neuronal activity and tumor growth",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01010-X?rss=yes",
-  "abstract": "Glioma-derived guanidinoacetate depolarizes neighboring neurons through \u03b3-aminobutyric acid (GABA) A receptors, and depleting this metabolite reduces both neuronal activity and glioma growth.",
-  "source": "Cell",
-  "date": "2026-09-15T00:00:00+00:00",
-  "type": "Article",
-  "score": 1.72
- },
  "https://www.cell.com/cell/fulltext/S0092-8674(26)01081-0?rss=yes": {
   "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01081-0?rss=yes",
   "title": "Spatial evolution of a cachexia-promoting microenvironment in pancreatic cancer",
@@ -27148,5 +27098,215 @@
   "date": "2026-12-12T00:00:00+00:00",
   "type": "",
   "score": 2.54
+ },
+ "https://www.nature.com/articles/s43018-026-01281-5": {
+  "guid": "https://www.nature.com/articles/s43018-026-01281-5",
+  "title": "MRG004A, an antibody\u2013drug conjugate targeting tissue factor, in advanced solid tumors and pancreatic cancer: safety, pharmacokinetics and antitumor activity of a phase Ia/b study",
+  "link": "https://www.nature.com/articles/s43018-026-01281-5",
+  "abstract": "Tissue factor (TF) is overexpressed in solid tumors, including pancreatic ductal adenocarcinoma (PDAC), and is a potential target for antibody\u2013drug conjugate (ADC) therapy. We conducted a first-in-human, open-label phase Ia/b trial of MRG004A, a humanized TF-ADC conjugated to monomethyl auristatin E using site-specific technology in advanced solid tumors, with dose expansion in PDAC. The primary endpoints were safety and tolerability, and determination of the maximum tolerated dose and recommended phase 2 dose; secondary endpoints included pharmacokinetics, immunogenicity and antitumor activity assessed using the objective response rate, disease control rate, duration of response and progression-free survival. Overall, 161 patients received MRG004A, including 89 with PDAC treated at 2.0 or 2.4\u2009mg\u2009kg\u22121 every 3 weeks. Grade 3 or higher treatment-related adverse events occurred in 37.9% of patients, with most ocular and cutaneous events being low grade and manageable. Safety, pharmacokinetic and efficacy analyses supported 2.0\u2009mg\u2009kg\u22121 as the recommended phase 2 dose. In an exploratory second-line subgroup treated at this dose (n\u2009=\u200910), the confirmed objective response rate was 20.0% (95% confidence interval 2.5\u201355.6), with median progression-free and overall survival of 5.8 and 13.2 months, respectively. These preliminary findings support further evaluation of TF-ADC therapy in PDAC and other solid tumors. ClinicalTrials.gov identifier: NCT04843709 Park and colleagues present results from a phase Ia/b study, showing the safety, pharmacokinetics and preliminary antitumor activity of the tissue-factor-targeting antibody\u2013drug conjugate MRG004A in advanced solid tumors and pancreatic cancer.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "Article",
+  "score": 2.21
+ },
+ "https://www.nature.com/articles/s41419-026-09516-0": {
+  "guid": "https://www.nature.com/articles/s41419-026-09516-0",
+  "title": "Tumor-derived KIAA1199 orchestrates the hepatic pre-metastatic niche via HSC-mediated SDC4+ macrophage lipid metabolic reprogramming",
+  "link": "https://www.nature.com/articles/s41419-026-09516-0",
+  "abstract": "Colorectal cancer (CRC) liver metastasis is a leading cause of cancer-related mortality, yet the mechanisms by which primary tumors remotely prime the hepatic pre-metastatic niche (PMN) remain incompletely understood. Here, we identify tumor-secreted KIAA1199 (CEMIP) as a contributor to this process. Through single-cell RNA-sequencing analysis and analysis of patient serum samples, we demonstrate that circulating KIAA1199 correlates with liver metastasis and promotes remodeling of the hepatic immune landscape. Mechanistically, KIAA1199-associated extracellular vesicle (EV) preparations elicit hepatic stellate cell (HSC) responses involving NOD-like receptor pyrin domain-containing protein 3 (NLRP3). KIAA1199-associated HSC responses are accompanied by increased Fibronectin 1 (Fn1), and Fn1 exposure enhances oxidized low-density lipoprotein (ox-LDL) uptake in Syndecan-4-positive (SDC4\u207a) macrophages. Increased ox-LDL uptake is accompanied by reactive oxygen species (ROS) accumulation, altered nuclear factor-\u03baB (NF-\u03baB) pathway protein expression and CXCL2 secretion. CXCL2 neutralization reduces polymorphonuclear myeloid-derived suppressor cell (PMN-MDSC) migration, and PMN-MDSCs suppress CD8-positive T-cell effector-marker expression in co-culture. Pharmacological inhibition of NLRP3 or CXCR2 reduces niche-associated immune changes and liver metastatic burden in mouse models. Furthermore, a combined KIAA1199\u2013CXCL2 serum signature shows exploratory prognostic discrimination with bootstrap internal validation in patients without liver metastasis at baseline. These findings support a role for KIAA1199-associated HSC\u2013macrophage crosstalk in hepatic niche formation and provide a preclinical rationale for further investigation of NLRP3-directed interventions.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.17
+ },
+ "https://www.nature.com/articles/s41392-026-03113-5": {
+  "guid": "https://www.nature.com/articles/s41392-026-03113-5",
+  "title": "Reprogramming the cold tumor microenvironment for multi-modal immunotherapeutic strategies in cancer",
+  "link": "https://www.nature.com/articles/s41392-026-03113-5",
+  "abstract": "Immune checkpoint blockade and other immunotherapies have transformed cancer treatment, yet durable clinical benefit remains limited in many patients owing to tolerogenic tumor microenvironments (TMEs) or immune-cold TMEs. These tumors are characterized by defective antigen presentation, impaired immune priming, restricted T-cell infiltration and widespread immunosuppressive remodeling, creating multiple barriers to effective antitumor immunity. Consequently, strategies that simply stimulate immune responses are frequently insufficient. In this Review, we synthesize current understanding of the molecular, metabolic, stromal, vascular and spatial mechanisms that establish immune-cold TMEs and examine how these processes converge on common functional bottlenecks that sustain immune resistance across diverse cancer types. We further discuss emerging therapeutic strategies that integrate innate immune activation, stromal remodeling, metabolic normalization, vascular reprogramming and myeloid modulation to overcome these complementary barriers. Finally, we propose a mechanistic framework for biomarker development, patient stratification and rational combination therapies that align therapeutic intervention with the dominant biological constraints of individual tumors. By reframing immune-cold TMEs as products of convergent regulatory networks rather than isolated defects, and by introducing a paradigm of state-transition engineering that identifies the dominant functional bottleneck governing each tumor and sequences intervention accordingly, this Review provides a conceptual framework for reengineering immune-cold tumors into immune-responsive states and advancing precision cancer immunotherapy.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "Review Article",
+  "score": 1.34
+ },
+ "https://www.nature.com/articles/s41556-026-02186-2": {
+  "guid": "https://www.nature.com/articles/s41556-026-02186-2",
+  "title": "Author Correction: SLC2A1+ tumour-associated macrophages spatially control CD8+ T cell function and drive resistance to immunotherapy in non-small-cell lung cancer",
+  "link": "https://www.nature.com/articles/s41556-026-02186-2",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "Author Correction",
+  "score": 1.71
+ },
+ "https://www.nature.com/articles/s41422-026-01326-5": {
+  "guid": "https://www.nature.com/articles/s41422-026-01326-5",
+  "title": "TRIM22: a potential human-radiotherapy/immunotherapy checkpoint",
+  "link": "https://www.nature.com/articles/s41422-026-01326-5",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "Research Highlight",
+  "score": 1.3
+ },
+ "https://www.nature.com/articles/s41514-026-00590-4": {
+  "guid": "https://www.nature.com/articles/s41514-026-00590-4",
+  "title": "Benzimidazole class molecules in metabolic reprogramming, autophagy, and implications for healthy ageing",
+  "link": "https://www.nature.com/articles/s41514-026-00590-4",
+  "abstract": "Benzimidazoles exert pleiotropic effects on glycolysis, AMPK-mTOR signalling, autophagy, mitochondrial function, redox homeostasis, senescence, and inflammation. This review examines their potential as metabolic stress modulators, emphasising fenbendazole and comparisons with geroscience interventions. Although preclinical findings suggest relevance to healthy ageing, clinical efficacy and long-term safety remain unestablished. While benzimidazoles are approved for veterinary use and as human anthelmintics, no indication or clinical evidence supports longevity benefits.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "Review",
+  "score": 0.76
+ },
+ "https://www.nature.com/articles/s41598-026-84296-3": {
+  "guid": "https://www.nature.com/articles/s41598-026-84296-3",
+  "title": "Prevalence and severity of tooth wear in leukemia and lymphoma patients undergoing chemotherapeutic management: a cross-sectional study",
+  "link": "https://www.nature.com/articles/s41598-026-84296-3",
+  "abstract": "Tooth wear has received limited attention among patients receiving chemotherapy for hematological malignancies, and its burden in this population remains poorly characterized. This study aimed to determine the frequency and severity of tooth wear and its association with Oral Health-Related Quality of Life (OHRQoL). A cross-sectional study was conducted among 94 adults receiving chemotherapy for leukemia or lymphoma at Aga Khan University Hospital, Karachi. Tooth wear was assessed using the Basic Erosive Wear Examination (BEWE), and OHRQoL was measured using the validated Urdu version of the Oral Health Impact Profile-14 (OHIP-14). Tooth wear was identified in 91 participants (96.8%), with attrition (84.0%) and erosion (81.9%) being the predominant patterns. Greater tooth-wear severity was associated with increasing age (B\u2009=\u20091.108; p\u2009=\u20090.001), male gender (B\u2009=\u2009\u2212\u20091.606; p\u2009=\u20090.013), and chemotherapy-induced nausea and vomiting (B\u2009=\u20092.499; p\u2009=\u20090.019). No significant association was observed between tooth wear and OHRQoL (p\u2009=\u20090.866). These findings indicate a substantial burden of tooth wear in this population and highlight the importance of early dental assessment and preventive care during chemotherapy.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.51
+ },
+ "https://www.nature.com/articles/s41467-026-80359-1": {
+  "guid": "https://www.nature.com/articles/s41467-026-80359-1",
+  "title": "An automated microfluidic platform for rapid drug screening with patient derived microtumour clusters",
+  "link": "https://www.nature.com/articles/s41467-026-80359-1",
+  "abstract": "Preclinical models often have limited capacity to preserve the microenvironment, support dynamic culture, and provide standardized workflows for drug testing. Here we develop an automated high-throughput drug screening platform that integrates decellularized extracellular matrix hydrogels, microfluidic self-perfusion chips, and patient-derived microtumour clusters. Using an automated workstation, the platform cultures hydrogel-embedded microtissues and patient-derived microtumour clusters through pump-free, evaporation-driven medium renewal. We show that the platform maintains three-dimensional tumour architecture and selected microenvironment-associated features, enabling assessment of cytotoxic drug responses across patient-derived samples within three days. Side-by-side comparison of free drugs and liposomal formulations in this dynamic model reveals drug- and formulation-dependent efficacy-toxicity profiles. We find that in selected settings, liposomal formulations preserve antitumour efficacy while reducing toxicity to normal microtissues, resulting in higher calculated normal-to-tumour sensitivity ratios under the tested ex vivo conditions. This platform provides a standardized in vitro framework for cytotoxic drug screening, organ-specific toxicity profiling, and preclinical evaluation of drug delivery formulations. Here the authors present an automated microfluidic platform that uses patient-derived tumor clusters to compare anticancer drug responses, normal-tissue toxicity and liposomal formulations in dynamic 3D culture.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.36
+ },
+ "https://www.nature.com/articles/s41556-026-02173-7": {
+  "guid": "https://www.nature.com/articles/s41556-026-02173-7",
+  "title": "Author Correction: Recognition of RNA N6-methyladenosine by IGF2BP proteins enhances mRNA stability and translation",
+  "link": "https://www.nature.com/articles/s41556-026-02173-7",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "Author Correction",
+  "score": 1.32
+ },
+ "https://www.nature.com/articles/s42003-026-11505-0": {
+  "guid": "https://www.nature.com/articles/s42003-026-11505-0",
+  "title": "Multi-omic longitudinal analysis of canine osteosarcoma identifies inter-patient heterogeneity and immune enrichment in metastatic lesions",
+  "link": "https://www.nature.com/articles/s42003-026-11505-0",
+  "abstract": "Osteosarcoma (OS) exhibits substantial genomic complexity and inter-patient heterogeneity, necessitating longitudinal, patient-matched analyses to understand acquired features of tumor evolution. However, most published OS data is limited to primary tumor samples, constraining insight into patient-specific resistance mechanisms. To address this, we characterized the genomic landscape of paired primary and metastatic tumor samples from dogs with spontaneous OS. Whole-genome and single-cell RNA sequencing reveal mutation and gene expression profiles that are predominantly organized by patient identity. Mutational burden and pathway alterations, including those involving PI3K, NOTCH, TP53, MAPK, RTK-RAS, DNA-damage repair, and epigenetic regulation, were identified in both primary and metastatic samples. Mutations present in tumor tissue are readily detectable in paired cfDNA samples, demonstrating the assay\u2019s usefulness for minimally invasive detection of tumor alterations. Analysis of bulk RNA-seq data to estimate cell-type composition shows greater representation of immune cells in metastases, underscoring the importance of the metastatic immune microenvironment. These findings show that patient-specific genomic and transcriptional programs are preserved across disease stage, with modest increases in mutation burden and immune representation in metastatic samples.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.09
+ },
+ "https://www.nature.com/articles/s41598-026-84305-5": {
+  "guid": "https://www.nature.com/articles/s41598-026-84305-5",
+  "title": "Evaluating neoadjuvant chemotherapy biochemical response in pancreatic ductal adenocarcinoma: three-dimensional quantitative methods based on dual-layer spectral detector CT",
+  "link": "https://www.nature.com/articles/s41598-026-84305-5",
+  "abstract": "Accurate evaluation of response to neoadjuvant chemotherapy (NAC) in pancreatic ductal adenocarcinoma (PDAC) remains challenging. This retrospective longitudinal study evaluated whether three-dimensional (3D) quantitative parameters derived from dual-layer spectral detector CT (DLCT) reflect CA19-9-defined biochemical response to NAC. Sixty patients with PDAC who underwent contrast-enhanced DLCT before and after NAC were included; response was defined as a\u2009\u2265\u200950% reduction in serum CA19-9. Longest diameter (LD), region-of-interest (ROI)-based iodine concentration (IC) and effective atomic number (Zeff), tumor volume (TV), and volume-weighted IC and Zeff (ICVOI, ZeffVOI) were measured on portal venous phase images. In responders (n\u2009=\u200924), TV, ICVOI and ZeffVOI decreased significantly after NAC (all p\u2009&lt;\u20090.001), whereas LD and ROI-based parameters did not. The change rates (\u0394) of TV, ICVOI and ZeffVOI discriminated responders from non-responders with areas under the curve (AUCs) of 0.750, 0.745 and 0.752, respectively, and their combination achieved an AUC of 0.818. \u0394ICVOI was the only significant variable in univariable logistic regression (odds ratio 3.39; p\u2009=\u20090.029). LD- and ROI-based changes showed poor discrimination (AUCs 0.439\u20130.550). These preliminary findings suggest that 3D DLCT quantitative parameters may complement CA19-9 in evaluating NAC response in PDAC.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.04
+ },
+ "https://www.nature.com/articles/s41598-026-82827-6": {
+  "guid": "https://www.nature.com/articles/s41598-026-82827-6",
+  "title": "Transcriptomic characterization of CSF1R-high advanced gastric cancer reveals a macrophage-rich phenotype associated with diffuse-type histology and peritoneal metastasis",
+  "link": "https://www.nature.com/articles/s41598-026-82827-6",
+  "abstract": "Advanced gastric cancer (GC) shows heterogeneous outcomes, and biomarkers capturing adverse tumor biology and its associated tumor microenvironment (TME) remain undefined. Although tumor-associated macrophages (TAMs) may contribute to tumor progression in GC, the significance of CSF1R expression, which regulates macrophage survival, remains unclear. We examined the clinical and transcriptomic correlates of CSF1R expression using whole-transcriptome data from 270 patients with advanced GC in the MONSTAR-SCREEN-2 study. CSF1R-high tumors were enriched for diffuse-type histology and peritoneal metastasis and were associated with shorter overall survival (hazard ratio [HR] 1.43, 95% confidence interval [CI] 1.01\u20132.01; P = 0.040). After additional adjustment for histology and peritoneal and liver metastasis, the association was attenuated (HR 1.39, 95% CI 0.96\u20132.01; P = 0.077), and continuous CSF1R expression was not significantly associated with survival. Exploratory analyses showed greater immune and stromal content, macrophage enrichment, inflammatory pathway activation, and higher expression of co-stimulatory, checkpoint- and T-cell exhaustion-associated transcripts in CSF1R-high tumors. High CSF1R expression therefore marks a macrophage-rich TME that co-segregates with the adverse diffuse-type, peritoneal-metastatic phenotype rather than providing independent prognostic information, and these findings require external validation.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.07
+ },
+ "https://www.nature.com/articles/s41698-026-01851-x": {
+  "guid": "https://www.nature.com/articles/s41698-026-01851-x",
+  "title": "Cellular mechanisms underlying melanoma brain metastasis",
+  "link": "https://www.nature.com/articles/s41698-026-01851-x",
+  "abstract": "Brain metastasis is a major contributor to melanoma-related mortality, driven by genomic alterations and dynamic adaptations to the brain microenvironment. Tumor cells must cross the blood\u2013brain barrier and exploit brain-specific signaling and metabolic landscapes to establish metastases. Brain metastases display molecular and phenotypic programs distinct from other organs, reflecting pre-existing and acquired mutations during progression. In this cohort-based study, we analyzed genomic datasets from primary melanoma, extracranial metastatic melanoma, and a heterogeneous brain-tumor cohort to identify shared and distinct mutated proteins and signaling pathways associated with melanoma progression. Mutated proteins mapped to neurotrophin, MAPK, and PI3K/AKT signaling pathways, providing a literature-informed framework for generating mechanistic hypotheses. These shared signaling networks may facilitate tumor-cell adaptation to the brain microenvironment by supporting survival and proliferation. Pharmacology-wise, rational strategies such as combining c-KIT and VEGFR inhibitors may suppress converging oncogenic pathways and mitigate resistance in advanced melanoma. Co-targeting neurotrophin receptors with MAPK pathway members, particularly with BRAF inhibitors, appears a promising approach for limiting melanoma progression and brain metastases. Our findings map mutations and pathway alterations across melanoma progression, shaped by interconnected signaling networks, and reveal that a brain-tumor cohort diverges molecularly from primary and metastatic melanoma.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.77
+ },
+ "https://www.nature.com/articles/s41698-026-01809-z": {
+  "guid": "https://www.nature.com/articles/s41698-026-01809-z",
+  "title": "Deep learning-based screening for POLE mutations on histopathology slides in mismatch repair-proficient endometrial cancer",
+  "link": "https://www.nature.com/articles/s41698-026-01809-z",
+  "abstract": "POLE sequencing informs prognosis and guides adjuvant therapy in endometrial cancer, but cost and required infrastructure limit uptake, leading to unnecessary radiotherapy or chemotherapy. We developed POLARIX, an interpretable deep learning model predicting POLE mutation status from routine hematoxylin and eosin whole-slide images in mismatch repair-proficient endometrial cancer. POLARIX was trained on 2238 cases from eleven cohorts and externally evaluated across three cohorts (481 cases), achieving high discriminative performance (pooled AUC 0.95, 95%CI 0.91\u20130.98). A decision threshold at POLARIX-score 0.005 showed 93% (95%CI 85\u201399%) sensitivity while reducing DNA-sequencing by 77% (95%CI 73\u201381%). Simulated implementation using PORTEC-3 data missed only 1/38 POLE-mutant cases, while prognostic stratification achieved by DNA-confirmed POLE testing was preserved. Attention-based visualisation and expert pathology review highlighted morphologic patterns consistent with POLE mutation. POLARIX carries potential for clinical implementation, reducing POLE sequencing while identifying POLE-mutant tumors for confirmatory sequencing.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.65
+ },
+ "https://www.nature.com/articles/s41598-026-84019-8": {
+  "guid": "https://www.nature.com/articles/s41598-026-84019-8",
+  "title": "Pediatric-onset follicular thyroid carcinoma with recurrent disease, bone metastasis, and DICER1 alterations",
+  "link": "https://www.nature.com/articles/s41598-026-84019-8",
+  "abstract": "DICER1 alterations are enriched in pediatric follicular-patterned thyroid neoplasms, but benign-appearing histology and molecular heterogeneity among lesions can complicate their recognition. We describe a patient whose thyroid disease began at age 8 and followed a prolonged course of recurrent cervical masses repeatedly diagnosed as adenomatous hyperplasia or follicular adenoma before thyroid-derived bone metastasis was documented in adulthood. Radiofrequency ablation of the iliac metastatic lesion followed by high-dose radioactive iodine treatment was associated with no evidence of active disease during surveillance through September 2024. Tumor\u2013blood whole-exome sequencing identified the germline DICER1 splice-acceptor variant c.5528\u200b\u2212\u200b1G\u200b&gt;\u200bA and targeted DNA Sanger sequencing detected the somatic DICER1 mutation E1813Q in four of five tumor specimens. The hotspot variant was not detected in either blood or the tested normal tissue. RT-PCR and Sanger sequencing demonstrated exon 26 skipping. Bulk RNA sequencing identified distinct DICER1 splice junctions in three patient-derived specimens and enrichment of KRAS-associated signaling relative to reference follicular tumors. In conclusion, this clinically challenging case of DICER1-associated thyroid tumorigenesis, consistent with the established two-hit model, emphasizes the need to integrate clinical history, histology, and molecular testing across multiple specimens when evaluating pediatric-onset recurrent follicular thyroid neoplasia.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.12
+ },
+ "https://www.nature.com/articles/s41375-026-03203-x": {
+  "guid": "https://www.nature.com/articles/s41375-026-03203-x",
+  "title": "Blockade of CD95/CD95L death signaling enhances CAR-T cell persistence and antitumor efficacy",
+  "link": "https://www.nature.com/articles/s41375-026-03203-x",
+  "abstract": "Anti-CD19 chimeric antigen receptor T (CAR-T) cell therapy induces high response rates in B-cell malignancies, yet insufficient in vivo persistence remains a major cause of relapse. Here, we show that CAR-T cells express high levels of CD95 (FAS) and rapidly upregulate CD95 ligand (CD95L) upon antigen encounter, rendering them susceptible to activation-induced cell death (AICD) during repeated stimulation. Using CRISPR/Cas9-mediated gene editing during manufacturing, we generated CD95-deficient CAR-T cells that retained CAR expression and effector functions, but were resistant to CD95L-mediated apoptosis. CD95 knockout improved CAR-T cell survival and sustained antitumor activity under serial antigen challenge. Pharmacologic neutralization of CD95L with APG101 (asunercept), a soluble CD95-Fc fusion protein, protected CAR-T cells from AICD by suppressing caspase-8/-3 activation. APG101 preserved effector memory\u2011phenotype CAR-T subsets during repeated tumor challenge, and enhanced in vivo CAR-T cell persistence and tumor control without detectable direct effects on tumor cell viability. Additionally, CAR-T cells derived from chronic lymphocytic leukemia patients exhibited elevated CD95 expression and heightened apoptosis sensitivity, which was mitigated by APG101. Together, these data identify CD95\u2013CD95L signaling as a key survival checkpoint limiting CAR-T persistence and support transient CD95L blockade as a rational strategy to enhance durable CAR-T efficacy.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.06
+ },
+ "https://www.nature.com/articles/s41598-026-84392-4": {
+  "guid": "https://www.nature.com/articles/s41598-026-84392-4",
+  "title": "A federated attention-enhanced lightweight SqueezeNet framework for brain tumor classification in resource-constrained settings",
+  "link": "https://www.nature.com/articles/s41598-026-84392-4",
+  "abstract": "Accurate brain tumor classification from magnetic resonance imaging (MRI) is essential for timely diagnosis and treatment. However, image noise, variations in image intensity, and the need to protect sensitive patient data present challenges for automated classification. This study presents LASNet-FGN, a lightweight framework integrating SqueezeNet with Squeeze-and-Excitation (SE) attention and federated learning (FL) for decentralized brain tumor classification. The study uses 5600 training images and an original test set of 1600 images covering glioma, meningioma, no tumor, and pituitary classes. The proposed approach combines image preprocessing, attention-based feature refinement, and collaborative model training across distributed clients without sharing raw medical images. Ablation experiments demonstrate progressive improvements in classification accuracy, from 84.56% with baseline SqueezeNet to 91.69% after preprocessing and 94.81% with SE attention. The proposed centralized model achieves a macro F1-score of 0.947, Cohen\u2019s kappa of 0.9308, and Matthews correlation coefficient (MCC) of 0.9324. Furthermore, the expected calibration error (ECE) decreases from 0.082 to 0.028 following preprocessing and SE integration. Following cross-split duplicate auditing, 30 visually confirmed near-duplicate test images were excluded, resulting in a filtered test set of 1570 images. On this filtered set, the centralized and federated models achieved accuracies of 94.01% and 93.06%, respectively. In federated experiments involving three clients and five communication rounds, the global model with Gaussian noise added during aggregation achieved an accuracy of 93.38% on the original evaluation. The framework has approximately 768,508 parameters, a model size of 3.07&nbsp;MB, and a computational complexity of 0.26 GFLOPs. These results demonstrate the classification performance and computational efficiency of the proposed framework for decentralized brain tumor classification.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.72
+ },
+ "https://www.nature.com/articles/s41592-026-03364-8": {
+  "guid": "https://www.nature.com/articles/s41592-026-03364-8",
+  "title": "Massively parallel analysis of coding mutations with CodonPrime",
+  "link": "https://www.nature.com/articles/s41592-026-03364-8",
+  "abstract": "Most coding mutations are of unknown function, limiting their biological and therapeutic interpretation. While prime editing enables precise genomic alterations, mutations often reside in sequence contexts unfavorable to current prime-editing guide RNA (pegRNA) designs. Here we develop CodonPrime, a prime-editing framework that exploits codon degeneracy surrounding a mutation site to substantially expand its targeting set of pegRNAs. We use CodonPrime to screen ~2,500 amino acid mutations spanning 298 cancer-associated genes, increasing per-mutation editing efficiency 11.4-fold and expanding targetable substitutions by &gt;50% over conventional pegRNA designs. Approximately 10% of these mutations enhance cell growth, validating oncogenic hotspots and uncovering 30 previously uncharacterized mutations with oncogenic potential (for example HNF1AR272C). Our analysis uncovers dominant effects in paralogous genes (for example RHOBTB1/2) and organization of mutant phenotypes in functional pathways (for example PI3K\u2013MTOR signaling). We present a transformer-based toolkit for design of codon-optimized pegRNAs, enabling scalable interrogation of human coding variants. CodonPrime is a framework that uses codon optimization for efficient pegRNA design and highly accurate prime editing.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.59
+ },
+ "https://www.nature.com/articles/s41418-026-01960-x": {
+  "guid": "https://www.nature.com/articles/s41418-026-01960-x",
+  "title": "A noncanonical role of nuclear HK2 in the DNA damage response and tumor radioresistance",
+  "link": "https://www.nature.com/articles/s41418-026-01960-x",
+  "abstract": "Beyond its canonical role in glycolysis, hexokinase 2 (HK2) has emerging nonmetabolic functions. Here, we identify a kinase-independent role for nuclear HK2 in regulating the DNA damage response (DDR). HK2 binds RUVBL2 and protects it from TRIP12-mediated ubiquitination and proteasomal degradation. Stabilized RUVBL2 associates with RNA polymerase II (Pol II), promoting transcription of genes encoding phosphatidylinositol 3-kinase-related kinases (PIKKs), key regulators of DDR signaling and DNA repair. The HK2\u2013RUVBL2 axis contributes to genome maintenance and is associated with radiotherapy resistance in colorectal cancer. Disrupting the HK2\u2013RUVBL2 interaction, either through interface mutations or treatment with the small molecule 5\u2033-methoxyhexahydrocurcumin (5\u2033-MHHC), increases tumor cell radiosensitivity. Together, these findings establish a noncanonical mechanism through which nuclear HK2 supports DDR signaling by stabilizing RUVBL2 and sustaining PIKK transcription. This work also identifies the HK2\u2013RUVBL2 interface as a potential therapeutic target for radiosensitization.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.98
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.08.772371v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.08.772371v1?rss=1",
+  "title": "SOX4 remodels epithelial/fibroblast communication through the PRSS3/F2R signaling in gastric cancer",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.772371v1?rss=1",
+  "abstract": "Cancer-associated fibroblasts (CAFs) are major determinants of gastric cancer progression and therapeutic resistance, yet how tumor intrinsic oncogenic programs that actively drive fibroblast remodeling remains poorly understood. Here, we identified SOX4 as a previously unrecognized regulator of epithelial fibroblast communication that extends its oncogenic function beyond tumor cells to shape the stromal microenvironment. Using integrated analyses of patient cohorts, orthotopic mouse models, single cell and spatial transcriptomics, epigenomic profiling, and functional perturbation studies, we demonstrate that SOX4 promotes gastric cancer progression by remodeling epithelial fibroblast communication. SOX4 overexpression accelerated primary tumor growth, ascites formation, peritoneal dissemination, and metastatic progression, whereas SOX4 depletion markedly suppressed these phenotypes. Single cell and spatial transcriptomic analyses revealed that SOX4 high tumors were characterized by increased CAF enrichment, epithelial fibroblast interactions, and inflammatory stromal remodeling. Mechanistically, integrated CUT&RUN, ATAC seq, and transcriptomic analyses uncovered an epigenetically regulated the SOX4 YAP1 TEAD1 transcriptional program that activated PRSS3 expression. We further identified a previously unrecognized PRSS3 F2R proteinase GPCR signaling axis that mediates epithelial fibroblast communication and reprogramed fibroblasts toward a CAF like inflammatory phenotype. Genetic or pharmacologic disruption of this pathway attenuated fibroblast activation and inflammatory cytokine production. Finally, we demonstrated that the clinically approved cardiovascular drug Vorapaxar, a selective PAR1 (F2R) antagonist, disrupted tumor CAF communication, suppressed gastric cancer progression, and diminished CAF associated inflammatory signaling in vivo, supporting drug repurposing as a therapeutic strategy. Together, these findings redefine SOX4 as a coordinator of tumor stromal communication rather than a tumor intrinsic oncogenic factor, identify a therapeutically tractable proteinase GPCR signaling mechanism linking tumor cells to CAF activation, and provide a conceptual framework for targeting tumor CAF crosstalk rather than tumor cells alone in gastric cancer.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "",
+  "score": 1.35
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.11.773250v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.11.773250v1?rss=1",
+  "title": "Paired genome-wide CRISPRi and CRISPRa screens in human keratinocytes expressing HPV16 E6/E7",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.11.773250v1?rss=1",
+  "abstract": "High-risk human papillomavirus infection causes approximately 5% of human cancers, and no mechanism-based therapy exists to treat HPV-associated precancerous lesions or cancers. High-risk HPV E6 and E7 oncoproteins are necessary and sufficient to immortalize human keratinocytes, but the host genes that enable or inhibit the carcinogenic activity of high-risk E6 and E7 have not been surveyed at genome scale in a normal genetic background. Here we report paired genome-wide CRISPR interference and activation screens performed in human foreskin keratinocytes expressing HPV16 E6 and E7, assayed for survival in growth assays of over 40 days and for survival after induction of anoikis. The screens identified several hundred genes influencing survival, most of which are essential in many cell types. Filtering out these essential genes resulted in 239 non-common essential candidates, including genes in lipid and sterol biosynthesis and mitochondrial function, and 26 of these were retested individually in growth assays combined with confirmation of target transcript inhibition or activation. The anoikis-resistance screens identified a small set of genes that restrain survival after detachment, including genes involved in IKK/NF-{kappa}B signaling, the Hippo pathway, adhesion and cytoskeletal regulation, and keratinocyte differentiation. Network integration of both screens separated generic survival machinery, meaning clusters dominated by common-essential genes, from non-common-essential modules for lipid and sterol biosynthesis, mitochondrial function, Hippo and Rho/actin signaling, and NF-{kappa}B signaling, which are candidates for E6/E7-specific dependencies. Defining which of these dependencies are unique to cells that express HPV oncoproteins will help guide host-directed therapeutic strategies against HPV-driven oncogenesis.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-13T00:00:00+00:00",
+  "type": "",
+  "score": 1.63
  }
 }
