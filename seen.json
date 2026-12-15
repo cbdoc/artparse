@@ -2939,16 +2939,6 @@
   "type": "Article",
   "score": 1.21
  },
- "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00389-2?rss=yes": {
-  "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00389-2?rss=yes",
-  "title": "Chemotherapy-free phase 1/2 trial of HRS-4642 plus adebrelimab in previously treated metastatic KRAS G12D-mutant pancreatic cancer",
-  "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00389-2?rss=yes",
-  "abstract": "Shi et al. report the first clinical study of the selective KRAS G12D inhibitor HRS-4642 combined with the anti-PD-L1 antibody adebrelimab in heavily pretreated patients with KRAS G12D-mutant pancreatic cancer. The chemotherapy-free regimen demonstrates a manageable safety profile and preliminary antitumor activity, supporting its feasibility as a targeted strategy in this molecularly defined subset.",
-  "source": "Cancer Cell",
-  "date": "2026-09-16T00:00:00+00:00",
-  "type": "Report",
-  "score": 2.83
- },
  "https://www.nature.com/articles/s43018-026-01269-1": {
   "guid": "https://www.nature.com/articles/s43018-026-01269-1",
   "title": "Author Correction: A first-in-class selective inhibitor of EGFR and PI3K offers a single-molecule approach to targeting adaptive resistance",
@@ -25789,16 +25779,6 @@
   "type": "Preview",
   "score": 0.26
  },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)01011-1?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01011-1?rss=yes",
-  "title": "3D chromatin remodeling during domestication defines novel targets for crop improvement",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01011-1?rss=yes",
-  "abstract": "Population-level 3D genome atlas of 34 semi-wild and 267 cultivated allotetraploid cottons reveals domestication-selected chromatin conformations that enhance cotton fiber quality and unlock cryptic breeding targets.",
-  "source": "Cell",
-  "date": "2026-09-16T00:00:00+00:00",
-  "type": "Article",
-  "score": 0.32
- },
  "https://www.cell.com/cell/fulltext/S0092-8674(26)01341-3?rss=yes": {
   "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01341-3?rss=yes",
   "title": "Genome reprogramming drives life cycle reversal and organismal rejuvenation",
@@ -27308,5 +27288,265 @@
   "date": "2026-12-13T00:00:00+00:00",
   "type": "",
   "score": 1.63
+ },
+ "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00479-4?rss=yes": {
+  "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00479-4?rss=yes",
+  "title": "Antibiotics counteracting tumor-promoting dysbiosis in colorectal cancer",
+  "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00479-4?rss=yes",
+  "abstract": "Antibiotics usually sabotage immune checkpoint blockade. In this issue of Cancer Cell, Jiang et al. report that pulsed, anaerobe-directed metronidazole added to an anti-PD-1 antibody and a VEGF receptor inhibitor achieved encouraging progression-free survival in Fusobacterium nucleatum-positive microsatellite-stable metastatic colorectal cancer, selectively dismantling a pathobiont network without inducing global dysbiosis.",
+  "source": "Cancer Cell",
+  "date": "2026-11-13T00:00:00+00:00",
+  "type": "Preview",
+  "score": 1.17
+ },
+ "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00476-9?rss=yes": {
+  "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00476-9?rss=yes",
+  "title": "The future of early endpoints for neoadjuvant therapy",
+  "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00476-9?rss=yes",
+  "abstract": "Early endpoints as surrogates for long-term outcomes are essential for treatment efficacy evaluation. In this issue of Cancer Cell, Conforti et al. report that CPS + EG and Neo-Bioscore scores predict long-term outcomes at the patient level but not at the trial level, highlighting the need for better early endpoints that reliably capture efficacy across trials.",
+  "source": "Cancer Cell",
+  "date": "2026-11-06T00:00:00+00:00",
+  "type": "Preview",
+  "score": 0.84
+ },
+ "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00509-X?rss=yes": {
+  "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00509-X?rss=yes",
+  "title": "MAPKing lineage plasticity in EGFR-targeted therapy of lung cancer",
+  "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00509-X?rss=yes",
+  "abstract": "Lineage plasticity is a key driver of targeted therapy failure. In this issue of Cancer Cell, two studies identify adaptive persisters in preclinical models and patient cohorts with EGFR-mutant lung adenocarcinoma linked to therapy-induced intra-lineage and inter-lineage transitions and uncover a critical association between MAPK signaling and these state transitions.",
+  "source": "Cancer Cell",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Preview",
+  "score": 1.81
+ },
+ "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00514-3?rss=yes": {
+  "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00514-3?rss=yes",
+  "title": "The myeloid-tumor lipid conversation behind glioblastoma invasion",
+  "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00514-3?rss=yes",
+  "abstract": "Glioblastoma invasion is shaped by tumor-intrinsic programs and interactions with surrounding myeloid cells. In this issue of Cancer Cell, Pallar\u00e9s Moratalla et al. uncover a lipid signaling circuit between glioblastoma cells and tumor-associated microglia/macrophages that promotes invasion and reveals a potential therapeutic target.",
+  "source": "Cancer Cell",
+  "date": "2026-11-25T00:00:00+00:00",
+  "type": "Preview",
+  "score": 1.54
+ },
+ "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00472-1?rss=yes": {
+  "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00472-1?rss=yes",
+  "title": "Macrophage lipid signaling drives glioblastoma invasion and represents a therapeutic vulnerability",
+  "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00472-1?rss=yes",
+  "abstract": "Pallar\u00e9s-Moratalla et al. identify a lipid-mediated paracrine circuit where glioblastoma (GBM) cells reprogram tumor-associated microglia/macrophages (TAMs) via CSF1R-PI3K to induce lysophosphatidylcholine (LPC) secretion and conversion to lysophosphatidic acids (LPAs) that drive GBM invasion. Disruption of the TAM-GBM crosstalk suppresses GBM infiltration, revealing therapeutic strategies to improve surgical outcomes.",
+  "source": "Cancer Cell",
+  "date": "2026-10-27T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.91
+ },
+ "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00437-X?rss=yes": {
+  "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00437-X?rss=yes",
+  "title": "CPS + EG and Neo-Bioscore predict individual outcomes but not trial results after neoadjuvant therapy for early breast cancer",
+  "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00437-X?rss=yes",
+  "abstract": "Using data from 8,359 patients across nine randomized trials, Conforti et al. show that CPS + EG and Neo-Bioscore predict individual outcomes after neoadjuvant chemotherapy for early breast cancer but do not reliably predict long-term treatment effects at the trial level, highlighting their clinical value and limitations.",
+  "source": "Cancer Cell",
+  "date": "2026-10-27T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.62
+ },
+ "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00478-2?rss=yes": {
+  "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00478-2?rss=yes",
+  "title": "Targeting F. nucleatum with metronidazole plus tislelizumab and fruquintinib in MSS colorectal cancer: A multicenter phase 2 study",
+  "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00478-2?rss=yes",
+  "abstract": "In this multicenter phase 2 clinical study, Jiang et al. report that the antimicrobial metronidazole plus tislelizumab and fruquintinib achieved encouraging clinical activity with manageable toxicity in F. nucleatum-positive MSS metastatic CRC. Metronidazole reduced F. nucleatum without widespread dysbiosis, and the regimen enhanced CD8+ T cell responses.",
+  "source": "Cancer Cell",
+  "date": "2026-11-13T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.25
+ },
+ "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00516-7?rss=yes": {
+  "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00516-7?rss=yes",
+  "title": "Coupled MAPK output and lineage identity define modes of osimertinib resistance in EGFR-mutant lung adenocarcinoma",
+  "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00516-7?rss=yes",
+  "abstract": "Zatzman et al. show that MAPK transcriptional output and adenocarcinoma identity are coupled in EGFR-mutant lung adenocarcinoma, declining together through disease progression. This coupling defines archetypal modes of resistance: MAPK reactivation with retained adenocarcinoma identity or MAPK-low lineage plasticity, with poorly differentiated states detectable in residual disease and before treatment.",
+  "source": "Cancer Cell",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Article",
+  "score": 2.18
+ },
+ "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00519-2?rss=yes": {
+  "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00519-2?rss=yes",
+  "title": "Multi-lineage evolution of drug resistance via a keratin 17+ aberrant basaloid drug-tolerant persister population in EGFR-mutant NSCLC",
+  "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00519-2?rss=yes",
+  "abstract": "Morris et al. show that EGFR-mutant drug-tolerant persister cells contain a population that resembles injury-associated aberrant basaloid cells, exhibits phenotypic heterogeneity, and can be identified by KRT17 expression. KRT17+ persisters are significantly enriched in human residual disease. Manipulation of KRT17 is sufficient to alter persister responses to osimertinib, highlighting a functional role for KRT17 in targeted therapy tolerance.",
+  "source": "Cancer Cell",
+  "date": "2026-12-04T00:00:00+00:00",
+  "type": "Article",
+  "score": 2.14
+ },
+ "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00477-0?rss=yes": {
+  "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00477-0?rss=yes",
+  "title": "Genomic mediators of acquired resistance to immunotherapy in metastatic melanoma",
+  "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00477-0?rss=yes",
+  "abstract": "(Cancer Cell 43, 308\u2013316.e1\u2013e6; February 10, 2025)",
+  "source": "Cancer Cell",
+  "date": "2026-11-19T00:00:00+00:00",
+  "type": "Correction",
+  "score": 1.02
+ },
+ "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00522-2?rss=yes": {
+  "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00522-2?rss=yes",
+  "title": "Depletion of an immature cord blood NK subset reverses trogocytosis-driven CAR NK dysfunction",
+  "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00522-2?rss=yes",
+  "abstract": "(Cancer Cell 44, 1799\u20131814.e1\u2013e11; September 14, 2026)",
+  "source": "Cancer Cell",
+  "date": "2026-12-01T00:00:00+00:00",
+  "type": "Correction",
+  "score": 0.91
+ },
+ "https://www.nature.com/articles/s41598-026-83856-x": {
+  "guid": "https://www.nature.com/articles/s41598-026-83856-x",
+  "title": "Synthesis, molecular structure, and anticancer evaluation of 1,3-Diaryl-3-Hydroxy-5 H-imidazo[2,1-b][1,3]thiazinium bromides as potential protein Phosphatase 2 A (PP2A) inducers",
+  "link": "https://www.nature.com/articles/s41598-026-83856-x",
+  "abstract": "Protein phosphatase 2&nbsp;A (PP2A) is a critical tumor suppressor whose dysregulation is frequently implicated in cancer progression. This study reports the synthesis and structural characterization of a new series of cationic quaternary ammonium compounds, specifically 1,3-diaryl-3-hydroxy-2,3,6,7-tetrahydro-5&nbsp;H-imidazo[2,1-b][1,3]thiazin-1-ium bromides, designed as potential PP2A activators. The chemical structures were confirmed using 1H NMR, 13C NMR, IR, LC-MS, and elemental analysis. Spectroscopic data, including 1H NMR, show a characteristic AB-type spin system at 4.33\u20134.53 ppm with coupling constants J\u2009=\u200912.1\u201312.5&nbsp;Hz, and 13C NMR signals at 93.9\u201394.3 ppm for C-OH, revealing that these compounds exist in a stable bicyclic tautomeric form. Preliminary screening identified compounds 9&nbsp;L and 9&nbsp;C, which statistically significantly increased PP2A activity. In vitro pharmacological screening against 60 human cancer cell lines (NCI-60) demonstrated broad-spectrum anticancer activity. Notably, derivative 9&nbsp;L (1-(4-ethylphenyl)-3-(4-cyclohexylphenyl)-3-hydroxy-2,3,6,7-tetrahydro-5&nbsp;H-imidazo[2,1-b][1,3] thiazin-1-ium bromide) exhibited potent growth inhibition across all tested lines, with significant lethality observed in leukemia and small cell lung cancer cells. Molecular docking studies using the Yasara-Vina evolutionary algorithm and chemPLP in DataWarrior against the PP2A core (PDB ID: 2IE4) identified high binding affinities (up to \u2212\u20097.99&nbsp;kcal/mol for 9&nbsp;L in Vina and \u2212\u200965,731 Docking Score for chemPLP). These results suggest that this class of imidazo-thiazines is a promising scaffold for developing new anticancer agents by pharmacologically modulating PP2A.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-15T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.69
+ },
+ "https://www.nature.com/articles/s41467-026-80666-7": {
+  "guid": "https://www.nature.com/articles/s41467-026-80666-7",
+  "title": "Suppressing tyrosine hydroxylase enhances CAR T-cell efficacy in solid tumor mouse models",
+  "link": "https://www.nature.com/articles/s41467-026-80666-7",
+  "abstract": "Chimeric antigen receptor (CAR) T cell therapy has achieved substantial success in hematologic malignancies but remains less effective in solid tumors. Here, we identify the rate-limiting enzyme in catecholamine biosynthesis, tyrosine hydroxylase (TH), as a regulator of CAR T cell function. In human EGFRvIII-directed CAR T cells, TH knockdown (KD) or knockout enhances antigen-induced activation, cytokine secretion and tumor cell killing in vitro. Using bulk RNA-sequencing, we find TH KD in human CAR T cells to be associated with progenitor- and persistence-associated transcriptional features. Mechanistically, TH KD reduces extracellular concentrations of the catecholamine norepinephrine, while exogenous norepinephrine treatment partially attenuates functional and phenotypic differences. In vivo, TH KD in EGFRvIII-directed CAR T cells suppresses tumor growth and enhances recipient survival in glioma mouse models; TH KD similarly increases anti-tumor efficacy of human GD2-directed CAR T cells in an osteosarcoma mouse model. Together, our findings highlight TH as a potential target for enhancing CAR T cell function in solid tumors. Catecholamines have been implicated in restraining T cell activation, with tyrosine hydroxylase (TH) as rate-limiting enzyme in catecholamine biosynthesis. Here, the authors target TH in CAR T cells, finding improved CAR T cell characteristics and anti-tumor efficacy in glioma and osteosarcoma mouse models.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-15T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.52
+ },
+ "https://www.nature.com/articles/s41598-026-75988-x": {
+  "guid": "https://www.nature.com/articles/s41598-026-75988-x",
+  "title": "Novel chalcone/cyanopyridine tethered urea fragment as anti-proliferative agents via tyrosine kinase inhibitors",
+  "link": "https://www.nature.com/articles/s41598-026-75988-x",
+  "abstract": "In this study, we synthesized four new chalcones (4\u20137) and eight new cyanopyridine compounds (9\u201311 and 13\u201315). The compounds were elucidated using 1H NMR, 13C NMR, mass spectrometry, infrared spectroscopy, and elemental analysis. The compounds were assessed by the National Cancer Institute (USA-NCI) for their antiproliferative efficacy in a 60-cell-line panel screen. Compounds 7 and 11 were chosen for five dose evaluations, displaying nearly identical selectivity profiles and showing considerable activity against leukemia cell lines (GI50\u2009=\u20092.11 and 3.01 \u00b5M, respectively). The safety profiles were evaluated for cytotoxicity on the normal cell line (WI-38). The findings demonstrated increased safety ratios of 7 and 11, surpassing 1000 and 613.57, respectively. Safety ratios confirmed substantially wider selectivity margins for compound 7 across all cancer subtypes (e.g., &gt;\u2009473.93 for leukemia, &gt;\u2009185.19 for breast) compared to compound 11 (e.g., 204.52 for leukemia, 80.73 for breast). Compounds 7 and 11 were evaluated for their inhibitory efficacy against key receptor tyrosine kinases (RTKs) involved in cancer proliferation and angiogenesis: VEGFR-2, PDGFR, and EGFR. Both compounds established a robust, multi-target inhibitory profile. Compound 7 confirmed substantial inhibition of EGFR (IC50\u2009=\u20091.801 \u00b5M) and VEGFR-2 (IC50\u2009=\u20092.144 \u00b5M), with a comparatively low affinity for PDGFR (IC50\u2009=\u20092.614 \u00b5M). Compound 11 exhibited a comparable multi-kinase profile with a little preference for PDGFR (IC50\u2009=\u20091.767 \u00b5M), while also showing significant inhibition of EGFR (IC50\u2009=\u20091.945 \u00b5M) and VEGFR-2 (IC50\u2009=\u20092.326 \u00b5M). Cell cycle studies revealed that compound 7 effectively arrests the cell cycle in the S-phase. Furthermore, apoptosis investigations were performed on p53, caspase 3, BAX, and BCL-2. In silico assessment of ADME properties was performed for compounds 7 and 11. Molecular docking investigations of 7 and 11 in the active sites of VEGFR-2, PDGFR, and EGFR kinases were found to be activity-matched in vitro. Molecular dynamics simulations additionally validated the stability of compound 11 in the binding sites of PDGFR, VEGFR-2, and EGFR, reinforcing its promise as a multi-target kinase inhibitor.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-15T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.71
+ },
+ "https://www.nature.com/articles/s41571-026-01244-w": {
+  "guid": "https://www.nature.com/articles/s41571-026-01244-w",
+  "title": "Risvutatug rezetecan effective in recurrent SCLC",
+  "link": "https://www.nature.com/articles/s41571-026-01244-w",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "Research Highlight",
+  "score": 1.03
+ },
+ "https://www.nature.com/articles/s41418-026-01939-8": {
+  "guid": "https://www.nature.com/articles/s41418-026-01939-8",
+  "title": "ZDHHC5-mediated palmitoylation of SLC1A5 promotes glutamine metabolism and activates mTORC1 signaling in colorectal cancer",
+  "link": "https://www.nature.com/articles/s41418-026-01939-8",
+  "abstract": "The transmembrane protein SLC1A5 (ASCT2) serves as the primary transporter for glutamine uptake. Accumulating evidence indicates that SLC1A5 is overexpressed in multiple malignancies, including colorectal cancer (CRC), liver cancer, and glioma, where its high expression correlates with poor prognosis. Here, we report that SLC1A5 undergoes S-palmitoylation at Cys39 and Cys467, a modification essential for maintaining its protein stability. We identified ZDHHC5 as the specific palmitoyltransferase that catalyzes SLC1A5 palmitoylation. Mechanistically, ZDHHC5 uses its catalytic Cys134 residue within the conserved DHHC motif to attach palmitate to Cys39 and Cys467 of SLC1A5, thereby counteracting ubiquitination-mediated degradation. Conversely, the loss of this modification compromises glutamine uptake, diminishes the contribution of glutamine-derived carbon to the tricarboxylic acid (TCA) cycle, and attenuates mTORC1 signaling. Furthermore, the ZDHHC5/SLC1A5 axis is essential for sustaining GPX4 expression and conferring resistance to ferroptotic vulnerability. Functionally, the blockade of SLC1A5 palmitoylation significantly restricts CRC cell proliferation, organoid expansion, and xenograft tumor progression. Collectively, these findings highlight ZDHHC5-dependent SLC1A5 palmitoylation as a pivotal regulator of glutamine metabolism, mTORC1 activation, ferroptosis evasion, and CRC tumorigenesis.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.62
+ },
+ "https://www.nature.com/articles/s41408-026-01693-7": {
+  "guid": "https://www.nature.com/articles/s41408-026-01693-7",
+  "title": "Duffy-null genotype, African genetic similarity, and autologous transplant outcomes in multiple myeloma",
+  "link": "https://www.nature.com/articles/s41408-026-01693-7",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "Correspondence",
+  "score": 0.58
+ },
+ "https://www.nature.com/articles/s41598-026-82340-w": {
+  "guid": "https://www.nature.com/articles/s41598-026-82340-w",
+  "title": "A highly expandable \u201cM\u201d class head and neck cancer patient-derived culture PDC-25 with somatic and germline characterizations",
+  "link": "https://www.nature.com/articles/s41598-026-82340-w",
+  "abstract": "Head and neck cancer (HNC) is an aggressive cancer with high genetic heterogeneity. Patient-derived culture (PDC) models representing major HNC patient subclasses are particularly useful for both cancer biology and future drug studies. A novel genomic subclass of HNC, named \u201cM\u201d Class tumor (i.e. mutation-driven; first revealed by TCGA-HNC genomic study in 2015), bears a unique three-gene signature of \u201cactivating HRAS mutation\u201d, \u201cinactivating CASP8 mutation\u201d and TP53-wildtype status with relatively low copy number alterations. Currently, there is no such \u201cM\u201d class HNC patient-derived cultures with complete somatic and germline mutational profiles available for cancer biology or drug research. We aimed to develop one such model to aid research on \u201cM\u201d class HNC. We performed patient tumor culture conditions, followed by whole exome sequencing of DNA from patient\u2019s blood, primary tumor, recurrent tumor and the successful patient-derived tumor culture (PDC). Here, we reported the development of an \"M\"-class HNC-PDC, PDC-25, from a recurrent HNC patient (poorly differentiated SCC, HPV-negative), using a mixed M199/MCDB105 medium. PDC-25 is expandable in vitro, maintains high genetic heterogeneity over high passages in this medium, and is xenograftable. Both germline and somatic mutational profiles are available for future studies on this \u201cM\u201d class HNC culture. Lastly, paired cancer-associated fibroblast-like cells (CAF-25) can be co-cultured with PDC-25 as 3D spheroids to aid drug development for \u201cM\u201d class HNC. Thus, this single-patient model PDC-25 may represent the first \u201cM\u201d class HNCPDC with complete somatic and germline mutational profiles, highly expandable for cell and drug research.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.37
+ },
+ "https://www.nature.com/articles/s41598-026-83256-1": {
+  "guid": "https://www.nature.com/articles/s41598-026-83256-1",
+  "title": "Variation of the T-cell infiltration pattern in young versus average-age screening participants with high-risk colorectal cancer precursors",
+  "link": "https://www.nature.com/articles/s41598-026-83256-1",
+  "abstract": "Rising trends in incidence of young-onset colorectal cancer are a global phenomenon, and young individuals more frequently present with advanced or aggressive disease. The antitumor immune response by infiltrating T-lymphocytes is a key prognostic factor but data on T-cell densities in high-risk precursor lesions in young individuals is lacking. We aimed to characterize the immune profile of high-risk polyps as a potential driver of young-onset CRC tumorigenesis. From a national screening colonoscopy registry, we identified individuals between 28\u201360 years with polypectomy harbouring high-risk polyps, which were stained by immunohistochemistry for representatives of the adaptive antitumor immune response (CD3, CD8) and immune tolerance (FOXP3). Average-age screening participants had a higher density of CD3\u2009+\u2009T-lymphocytes than young individuals (increase in cell density for one year increase in age 13.67, 95% CI 5.04;22.31, p\u2009=\u20090.002). Although younger individuals tended to have a lower density of FOXP3 positive immune regulatory cells, statistical significance could not be demonstrated due to a lack of power (-2.21, 95% CI -4.76;0.35, p\u2009=\u20090.10). The density of CD8 showed no strong association with age (1.63, 95% CI -3.01;6.26, p\u2009=\u20090.5). High-risk polyp recurrence was more likely in those with a low overall T-cell density (OR 9.45, 95% CI 3.00; 41.54, p\u2009&lt;\u20090.001), and in men compared to women (OR 2.49, 95% CI, 1.04, 6.23, p\u2009=\u20090.044). Young CRC screening participants display a distinct T-cell infiltration pattern, which was associated with high-risk recurrence. Further, larger and adequately powered studies are needed to characterize the T-cell subtypes in high-risk lesion of young and average-age screening participants.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.95
+ },
+ "https://www.nature.com/articles/s41467-026-81053-y": {
+  "guid": "https://www.nature.com/articles/s41467-026-81053-y",
+  "title": "ANT2 serotonylation acts as a modulator of mitochondrial permeability to enhance macrophage antitumor immunity",
+  "link": "https://www.nature.com/articles/s41467-026-81053-y",
+  "abstract": "Protein serotonylation, the covalent attachment of serotonin to glutamine residues, is increasingly recognized as dysregulated in cancer. Targeting the enzymatic machinery is emerging as a promising translational strategy in preclinical development. However, the role of serotonylation in driving tumor associated macrophage reprogramming and dictating immunotherapy efficacy remains largely unexplored. Here we show mitochondrial inner membrane protein ANT2 as a substrate, linking serotonin metabolism and inflammatory signaling. Reactive oxygen species within the tumor microenvironment activate transglutaminase 2, promoting ANT2 serotonylation, which maintains the high sensitivity of mitochondrial channels. In breast cancers responsive to immunotherapy, infiltrating macrophages exhibit elevated serotonin metabolism. Mechanistically, ANT2 serotonylation facilitates the opening of the mitochondrial permeability transition pore under oxidative stress, triggering mitochondrial DNA leakage and innate immune activation. Our findings uncover a serotonin-driven immune axis and propose a strategy that boosts macrophage serotonin synthesis to enhance immunotherapy efficacy in solid tumors. Serotonylation is a post-translational modification in which serotonin is covalently attached to proteins, potentially altering their function. Here, the authors identify mitochondrial inner membrane protein ANT2 serotonylation as a regulator of innate immune activation and antitumour macrophage activity.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.47
+ },
+ "https://www.nature.com/articles/s41598-026-83874-9": {
+  "guid": "https://www.nature.com/articles/s41598-026-83874-9",
+  "title": "Safety and surgical counseling performance of conversational artificial intelligence in papillary thyroid microcarcinoma: a blinded expert evaluation",
+  "link": "https://www.nature.com/articles/s41598-026-83874-9",
+  "abstract": "Active surveillance has become an established management option for selected patients with papillary thyroid microcarcinoma (PTMC), making patient counseling central to preference-sensitive decision-making. As patients increasingly seek information from conversational artificial intelligence (AI), clinicians may benefit from understanding the characteristic patterns of AI-generated counseling. We evaluated the quality, safety, and clinical behavior of contemporary conversational AI systems across the spectrum of PTMC management. Twenty-four standardized PTMC scenarios representing active surveillance candidates, borderline cases, and surgery-oriented presentations were evaluated using two prompting strategies across ChatGPT, Gemini, and Claude. Each scenario was queried three independent times, generating 432 responses. Three blinded endocrine surgeons independently evaluated all responses using a structured multidimensional assessment instrument. Clinical Management Appropriateness was the primary outcome; counseling quality and safety concerns were secondary outcomes. Inter-rater reliability was excellent (average ICC 0.970 for Clinical Management Appropriateness and 0.991 for Total Counseling Quality Score). Overall counseling quality was consistently high across AI systems. Safety concerns were uncommon (27/432, 6.3%) but differed significantly by scenario category (p\u2009&lt;\u20090.001), occurring predominantly in borderline scenarios (15.3%) compared with active surveillance candidates (0.7%) and surgery-oriented scenarios (2.8%). Most safety concerns reflected recommendations favoring potentially unnecessary surgery (22/27, 81.5%), most commonly hemithyroidectomy (68.2%). Conversational AI generally provided high-quality PTMC counseling with infrequent safety concerns. However, reviewer-identified safety concerns were concentrated in borderline scenarios and predominantly involved recommendations potentially favoring unnecessary surgery. Recognizing these characteristic counseling patterns may help endocrine surgeons anticipate patients' expectations and strengthen shared decision-making in preference-sensitive PTMC management.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.6
+ },
+ "https://www.nature.com/articles/s41598-026-82089-2": {
+  "guid": "https://www.nature.com/articles/s41598-026-82089-2",
+  "title": "Influence of plant parts and extraction solvents on phytochemical composition, antimicrobial effects, and antiproliferative activity of Withania somnifera against lung cancer cell lines",
+  "link": "https://www.nature.com/articles/s41598-026-82089-2",
+  "abstract": "This study investigates the selection of plant parts and extraction solvents in connection to the recovery of bioactive compounds from Withania somnifera (W. somnifera) and their subsequent antiproliferative efficacy against lung cancer cell lines. Solvent polarity, which includes methanol, ethanol, and water, and extraction procedure are the primary upstream factors that affect phytochemical profiles and downstream anticancer activity. Carbohydrates reached 77.98% in stems, protein and fat peaked in seeds (17.65% and 8.21%, respectively), ash reached 9.96% in leaves. Aqueous extracts generally reported the highest total phenolic content (TPC) (5.54&nbsp;mg GAE/g in fruit) and total flavonoid content (TFC) )5.61&nbsp;mg QE/g), while leaf and root showed the highest ascorbic acid contents (AAC) (19.25 and 1.99&nbsp;mg/g, respectively). The methanolic leaf extract demonstrated the strongest antibacterial activity (MICs: 62.31&nbsp;\u00b5g/mL against S. aureus and 63.54&nbsp;\u00b5g/mL against B. subtilis), while the aqueous leaf, root, and whole-plant extracts demonstrated the highest antioxidant activities (ABTS: 90.02&nbsp;mg/g, ORAC: 5.86 \u00b5mol TE/g, FRAP: 84.27 \u00b5mol Fe\u00b2\u207a/g, and DPPH: 222.72&nbsp;mg TE/100&nbsp;g, respectively). The methanolic root extract established the highest cytotoxicity, reducing cell viability to 60.34\u201371.69% across A549, H1299, H1975, and H460 lung cancer cell lines, compared to 75.69\u201385.60% for the EtOH extract and 84.32\u201395.36% for the aqueous extract. However, doxorubicin (1 \u00b5M) showed the strongest cytotoxic activity. W. somnifera\u2019s possible as a valuable foundation of bioactive components was supported by its overall strong antioxidant, antibacterial, and anticancer potential. Aqueous extracts demonstrated superior antioxidant activity, while methanolic extracts showed the strongest antibacterial and cytotoxic effects. The results showed that W. somnifera has important nutritional, phytochemical, antioxidant, antimicrobial, and anticancer potential, underscoring its potential as a valuable source of natural bioactive components for pharmaceutical applications.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.07
+ },
+ "https://www.nature.com/articles/s41598-026-83777-9": {
+  "guid": "https://www.nature.com/articles/s41598-026-83777-9",
+  "title": "Off-target sphingosine 1-phosphate receptor antagonism by sphingosine kinase 1 inhibitors and its impact on endothelial barrier function",
+  "link": "https://www.nature.com/articles/s41598-026-83777-9",
+  "abstract": "Sphingosine 1-phosphate (S1P) is a potent inducer of endothelial cell barrier formation via the S1P receptor type 1 (S1PR1). Secreted S1P is mainly produced by sphingosine kinase 1 (SphK1). Here, we investigated the effects of two commonly used SphK1 inhibitors, SKI-II and PF543, on endothelial barrier function and the underlying mechanisms regulating endothelial integrity. Human endothelial EA.hy926 cells and primary human umbilical vein endothelial cells (HUVECs) were used to assess barrier properties, sphingolipid metabolism, and receptor signaling. Following treatment with synthetic C17-sphingosine, intracellular phosphorylation to C17-sphingosine-1-phosphate confirmed SphK1 activity, which was inhibited by SKI-II and PF543. Barrier function was evaluated by electric cell-substrate impedance sensing, revealing that S1P, the S1PR1 agonist SEW2871, and antagonists of S1PR2 (JTE013) and S1PR3 (TY52156) enhanced endothelial resistance. Unexpectedly, SphK1 inhibitors improved barrier integrity despite reducing S1P synthesis, inducing a moderate but sustained increase in resistance compared to the transient effect of S1P and SEW2871. The barrier-stabilizing effect of both S1P and SphK1 inhibitors were abolished by the S1PR modulator FTY720 and partially attenuated by the S1PR1 antagonist W146, indicating receptor involvement. Calcium flux analysis in single S1PR-expressing rat hepatoma HTC4 cells demonstrated that SKI-II and PF543 did not activate S1P receptors but instead inhibited S1P-induced calcium mobilization across S1PR1\u20133, with the strongest and dose-dependent inhibition observed for S1PR3. These findings identify SKI-II and PF543 as off-target functional inhibitors of S1PR1\u20133 and suggest that their barrier-protective effects are potentially mediated through inhibition of S1PR3 signaling, presumably independent of their canonical SphK1 inhibitory activity.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.83
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.11.773422v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.11.773422v1?rss=1",
+  "title": "TP53 Mutation Class Predicts AKT Inhibitor Response in PTEN-Altered Prostate Cancer",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.11.773422v1?rss=1",
+  "abstract": "AKT inhibitors were approved for PTEN-deficient prostate cancer in June 2026 despite no significant overall survival benefit in the pivotal trial, highlighting the need to identify responders. We developed a strategy for evolution-informed therapy interrogation, harnessing heterogeneous tumor evolution to overcome the scarcity of relevant models. Across 18 novel and heterogeneous androgen receptor-positive Pten-deleted lines, we identified increased AKT signaling and inhibitor sensitivity in lines harboring stabilized missense-mutant p53 proteins. Wild-type and Trp53-null states were resistant. This distinction extended to patients in the phase III AKT inhibitor ipatasertib trial: TP53 missense tumors similarly exhibited increased AKT signaling and those patients derived significantly greater benefit from ipatasertib, with median radiographic progression-free survival increasing from 12.7 to 19.2 months, whereas patients harboring TP53 truncation/deletion derived no meaningful benefit. Thus, TP53 mutation class predicts AKT inhibitor response and may refine patient selection for newly approved AKT-directed therapy.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "",
+  "score": 1.06
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.10.772376v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.10.772376v1?rss=1",
+  "title": "Modeling Oncogenic RIT1 Mutations In Vivo Reveals Lung Adenocarcinoma Progression and Distinct Multi-Kinase Inhibitor Vulnerabilities",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.10.772376v1?rss=1",
+  "abstract": "RIT1, a small GTPase in the MAPK family, is mutated in roughly 2% of patients with lung adenocarcinoma. These mutations are predominantly found within or adjacent to the highly conserved switch II pocket (SWII) in the G-domain. Amongst them, somatic RIT1 single-nucleotide variant (SNV) resulting in M90V substitution in the switch II domain represent the most frequently mutated allele. Historically, the role of RIT1 in cancer, particularly lung cancer, remained poorly characterized owing to a scarcity of relevant experimental models. Recent studies established a novel murine model of NSCLC harboring RIT1M90I, validating its oncogenic ability and profiling potential therapeutic vulnerabilities, including SHP2 and RAS tricomplex inhibitors. These results challenge the traditional classification of RIT1-altered tumors as \"oncogene-negative,\" opening new avenues for targeted therapeutic strategies in clinical settings. While M90I is a critical finding, it is only one of several clinical variants observed in patients, alongside mutations such as M90V, F82C, and A77S. Similar to M90I, the M90V and F82C variants cluster within the SWII domain, whereas A77S is positioned a single amino acid upstream of the SWII boundary beginning at residue 78. However, the precise in vivo oncogenic capacity of these specific clinical RIT1 variants, along with their targeted therapeutic susceptibilities, has yet to be fully elucidated. To evaluate the biological impact of patient-derived RIT1 mutations in vivo, we utilized a Somatically Engineered Mouse Model (SEMM) strategy. Intratracheal lentiviral delivery targeted Trp53 inactivation and expression of human RIT1 variants (RIT1A77S, RIT1F82C, RIT1M90I, RIT1M90V) or RIT1WT in Rosa26-Cas9 mice. Tumor burden (micro-CT) and survival were monitored, and primary tumor lines were screened against MAPK, PI3K, and cholesterol biosynthesis inhibitors. All mutant variants induced multi-focal LUAD with 100% penetrance with varying latencies, whereas RITWT caused indolent or no disease (80% survival past 65 weeks). Tumor lines derived from RIT1Mut infected animals showed uniform nanomolar sensitivity to pan-RAS inhibitor RMC-6236, allele-specific sensitivity to belvarafenib and statins. Altogether, the SEMM platform facilitates the rapid generation of in vivo models, further enabling the comprehensive interrogation of diverse, infrequent, and clinically relevant genetic alterations, such as RIT1 variants in lung adenocarcinoma.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "",
+  "score": 2.63
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.11.772579v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.11.772579v1?rss=1",
+  "title": "The human neutrophil peptide 1 (HNP-1) supports an immune checkpoint therapy-responsive melanoma microenvironment through monocyte activation and tertiary lymphoid structure-associated signalling",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.11.772579v1?rss=1",
+  "abstract": "Introduction Human neutrophil peptides (HNPs), belonging to the -defensin family have recently emerged as potential biomarkers of response to immune checkpoint inhibitors (ICIs) in non-small cell lung cancer. Whether HNPs contribute to anti-tumour immunity and predict immunotherapy response in melanoma remains unclear.Methods Public datasets from patients with metastatic melanoma treated with ICIs were analysed for HNP expression. Functional effects of HNP-1 were investigated using melanoma (SK-MEL-28) and peripheral blood mononuclear cell (PBMC) co-cultures, cytokine profiling, cell sorting, RNA sequencing, and complementary analyses of purified monocytes and NK cells.Results Across independent melanoma datasets, DEFA1/HNP-1 expression showed a consistent trend towards higher levels in responders to ICI therapy. In melanoma-PBMC co-cultures, HNP-1 induced sustained secretion of CXCL8, IL-1{beta}, IL-17 and IFN-{gamma}, indicating enhanced inflammatory and anti tumour signalling. Transcriptomic profiling revealed broad immune activation characterized by upregulation of chemokines involved in recruitment of anti-tumoral leukocytes, increased expression of cytokines and cytotoxic effector genes, and induction of tertiary lymphoid structure-associated mediators (CXCL13, CCL19, LTA). Concurrently, melanoma cells downregulated tumour-promoting genes (EGF, ADAMTS16, BCL11A) and increased expression of apoptosis-associated caspases. Mechanistic studies identified CD14 monocytes as primary targets of HNP-1, which directly induced inflammatory, chemotactic and immune-organizing transcriptional programs. In contrast, HNP-1 did not directly activate NK cells.Conclusion HNP-1 promotes a pro-inflammatory, immune-permissive melanoma microenvironment and links innate immune activation to anti-tumour effector pathways. These findings provide mechanistic support for HNPs as candidate predictive biomarkers of ICI response in melanoma and warrant further validation in prospective clinical cohorts.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-14T00:00:00+00:00",
+  "type": "",
+  "score": 1.2
  }
 }
