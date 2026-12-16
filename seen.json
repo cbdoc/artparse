@@ -28108,5 +28108,285 @@
   "date": "2026-12-15T00:00:00+00:00",
   "type": "",
   "score": 0.99
+ },
+ "https://www.nature.com/articles/s43018-026-01294-0": {
+  "guid": "https://www.nature.com/articles/s43018-026-01294-0",
+  "title": "TGF\u03b2 blockade overcomes BRAF/MEK inhibitor resistance in BRAF-mutant anaplastic thyroid cancer with clonal hematopoiesis",
+  "link": "https://www.nature.com/articles/s43018-026-01294-0",
+  "abstract": "BRAFV600E-mutant anaplastic thyroid cancers (ATCs) are aggressive malignancies in which combined BRAF/MEK inhibitors (BRAF/MEKi) can offer a therapeutic benefit. However, overall survival remains poor. ATCs are characterized by extensive macrophage infiltration and predominantly affect older individuals, who have a higher prevalence of TET2-mutant clonal hematopoiesis (CH). Yet, the contribution of CH-mutant clones to solid tumor biology, prognosis and therapeutic response remains unclear. Here we show that TET2-mutant CH is enriched in the tumor microenvironment of individuals with solid tumors and associated with adverse prognosis in specific cancer types, including ATC. Using genetically engineered mouse models of concurrent CH and ATC, we find that Tet2-mutant macrophages are enriched in BrafV600E-mutant ATCs, where their TGF\u03b2-family ligand overexpression mediates BRAF/MEKi resistance. Inhibiting TGF\u03b2 signaling restores sensitivity to BRAF/MEK inhibitors, potentially supporting a synergistic therapeutic strategy for persons with cancers such as ATC in which concurrent TET2-mutant CH is associated with poor outcomes. Tiedje, S\u00e1nchez Vela and colleagues show that TET2-mutant macrophages accumulate in BRAF-mutant anaplastic thyroid cancer and promote BRAF/MEK inhibitor resistance through TGF\u03b2-family ligand overexpression, whose inhibition restored therapy sensitivity.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.43
+ },
+ "https://www.nature.com/articles/s41467-026-80387-x": {
+  "guid": "https://www.nature.com/articles/s41467-026-80387-x",
+  "title": "Stroma-targeted nanomedicine rewires cancer-associated fibroblasts subtypes through CHIP activation in pancreatic ductal adenocarcinoma",
+  "link": "https://www.nature.com/articles/s41467-026-80387-x",
+  "abstract": "Cancer-associated fibroblast (CAF) heterogeneity is a major barrier to effective therapy in desmoplastic tumours such as pancreatic ductal adenocarcinoma. Selectively targeting of CAF subtypes, myofibroblastic CAFs and inflammatory CAFs, remains challenging. Here we show that our peptide-directed nanoparticles targeting the mechanoresponsive ITGA5 receptor can selectively deliver therapeutic cargo to both CAF populations in pancreatic tumours. Through drug screening we identify an activator of CHIP E3 ubiquitin ligase&nbsp;via the aryl hydrocarbon receptor that is capable of reprogramming both CAF states. Treatment with the CHIP activator incorporated into AV3-targeted nanoparticles leads to reduction in the dense stromal tissue and tumour-promoting signals, while improving immune cell access to tumours. Furthermore, combination of these nanoparticles with gemcitabine, alone or with anti-PD-L1, enhances therapeutic efficacy in subcutaneous and orthotopic pancreatic tumour models. These findings establish a strategy for simultaneously targeting distinct CAF populations and overcoming stromal barriers to improve efficacies of chemo- and immuno-therapy. Heterogeneity of cancer-associated fibroblasts (CAFs) has emerged as a critical clinical challenge that undermines the efficacy of cancer therapy. Here this group develops a peptide-directed nanosystem targeting a mechanoresponsive integrin overexpressed in both myofibroblastic- and inflammatory-CAFs, thereby achieving CAFs reprogramming further synergizing with aPD-L1 for pancreatic ductal adenocarcinoma treatment.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.78
+ },
+ "https://www.nature.com/articles/s41419-026-09464-9": {
+  "guid": "https://www.nature.com/articles/s41419-026-09464-9",
+  "title": "A metabolically driven mode of CXCL5/CXCR2 activation orchestrates colorectal cancer metastatic progression",
+  "link": "https://www.nature.com/articles/s41419-026-09464-9",
+  "abstract": "Metastasis is the principal cause of mortality in colorectal cancer (CRC), yet how metabolic alterations promote metastatic progression remains poorly understood. Targeted metabolomics, transcriptomic and protein\u2013protein interaction analyses identified candiate metabolites and chemokine signaling associated with CRC metastasis. Biophysical binding assays and molecular and functional studies, including tumor cell\u2013neutrophil co-culture, defined the mechanism, while clinical and public dataset analyses assessed its clinical relevance. We identified a metabolically driven mode of CXCL5/CXCR2 activation that links tumor microenvironmental signaling to tumor-intrinsic metastatic programming. Vernolic acid (VA), enriched in metastatic CRC, directly engages CXCL5 and sustains tumor-autonomous CXCL5/CXCR2 signaling. VA also activated CXCL5/CXCR2 signaling in tumor-associated neutrophils, which promoted CRC cell migration and invasion without activating the FOXD3\u2013PI4K2B program within neutrophils themselves. Consistent with this compartment-specific response, FOXD3 and its downstream pathway showed low expression in human immune cells. Together, these findings support a model in which tumor-autonomous and neutrophil-derived CXCL5/CXCR2 signals converge on an epigenetic\u2013transcriptional module in tumor cells, in which FOXD3 hypermethylation suppresses FOXD3, relieving repression of ZNF460 and thereby activating PI4K2B. This cascade promotes epithelial\u2013mesenchymal transition, invasion, and liver metastatic colonization. Genetic or pharmacologic inhibition of CXCL5, CXCR2, ZNF460, or PI4K2B markedly suppresses metastatic progression. Analyses of clinical samples and public CRC datasets further supported the clinical relevance of components of this metabolite\u2013chemokine\u2013epigenetic axis. This study supports a model in which a common metabolic cue activates CXCL5/CXCR2 signaling in both tumor cells and tumor-associated neutrophils whereby tumor-autonomous and neutrophil-derived CXCL5/CXCR2 signals converge on the tumor-intrinsic FOXD3\u2013ZNF460\u2013PI4K2B program to drive CRC liver metastasis, linking metabolic cues with tumor-autonomous and microenvironmental chemokine signaling in metastatic progression and highlighting a potentially targetable signaling pathway in CRC metastatic progression.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.32
+ },
+ "https://www.nature.com/articles/s41746-026-03663-6": {
+  "guid": "https://www.nature.com/articles/s41746-026-03663-6",
+  "title": "Mechanism-informed multimodal framework for biomarker-guided colorectal cancer regimen prioritization",
+  "link": "https://www.nature.com/articles/s41746-026-03663-6",
+  "abstract": "Cancer regimen selection must jointly consider molecular context, imaging, pharmacologic constraints, toxicity burden and biomarker-defined treatment hypotheses, but existing approaches often evaluate them separately, limiting regimen-level decision-making. We developed the Anticancer Drug Decision Support System (ADDS)\u2014a mechanism-informed multimodal analytical system for biomarker-guided regimen prioritization and model-based virtual-trial projection in colorectal cancer. ADDS integrates cell-imaging, transcriptomic, computed tomography, pharmacokinetic/pharmacodynamic, biomarker and regimen-level features to generate model-derived progression-free survival estimates, examine efficacy\u2013toxicity balance and evaluate regimen-ranking stability. Applied to Pritamab-containing combinations, ADDS identified oxaliplatin- and fluoropyrimidine-based regimens as leading partners. In KRAS-mutant metastatic colorectal cancer, model-based virtual-cohort projection favored Pritamab plus chemotherapy over chemotherapy alone, with the strongest projected signal in the cellular prion protein-high/KRAS-mutant subgroup. All virtual-cohort survival and response endpoints are model-based projections, not observed clinical outcomes. These findings position ADDS as a development-stage approach for regimen prioritization and biomarker-enriched study design, pending prospective validation before clinical application.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.25
+ },
+ "https://www.nature.com/articles/s41408-026-01679-5": {
+  "guid": "https://www.nature.com/articles/s41408-026-01679-5",
+  "title": "Prognostic significance of circulating tumor DNA in chimeric antigen receptor-T cell therapies: a comprehensive meta-analysis",
+  "link": "https://www.nature.com/articles/s41408-026-01679-5",
+  "abstract": "Chimeric antigen receptor (CAR) T-cell therapy is a landmark treatment modality for hematological malignancies; however, reliable biomarkers for risk stratification and response monitoring remain limited. Circulating tumor DNA (ctDNA) has emerged as a promising, minimally invasive prognostic biomarker. In this meta-analysis, 27 studies comprising 891 patients assessed ctDNA clearance as a marker of early response to CAR-T therapy. The pooled sensitivity and specificity were 0.76 (95% confidence interval [CI], 0.69-0.82; I2\u2009=\u200959.31%) and 0.82 (0.71-0.89; 69.56%), respectively. In addition, 23 studies including 1,237 patients evaluated the relationship between ctDNA and survival outcomes following CAR-T treatment. Patients with low baseline ctDNA levels demonstrated significantly improved overall survival (OS: HR, 0.37 [0.29-0.47]; 37.80%) and progression-free survival (PFS: HR, 0.26 [0.18-0.38]; 67.67%). Likewise, ctDNA clearance was associated with substantial benefits in both OS (HR, 0.18 [0.12-0.27]; 0.00%) and PFS (HR, 0.25 [0.19-0.32]; 0.00%). Overall, ctDNA baseline levels and post-treatment clearance serve as strong prognostic indicators for patient risk stratification and longitudinal monitoring in CAR-T therapy (PROSPERO: CRD420261395571).",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.9
+ },
+ "https://www.nature.com/articles/s41598-026-83440-3": {
+  "guid": "https://www.nature.com/articles/s41598-026-83440-3",
+  "title": "RNAibility: a modality-aware framework for RNA therapeutic target prioritization in cancer",
+  "link": "https://www.nature.com/articles/s41598-026-83440-3",
+  "abstract": "RNA interference (RNAi)-based therapeutics can expand the cancer target space by silencing disease-relevant transcripts that are difficult to inhibit with conventional small molecules or antibodies. However, current target prioritization strategies are largely based on expression, dependency, or protein druggability and rarely account for transcript-level constraints that determine whether a gene is suitable for RNA-based intervention. Here, we developed RNAibility, a modality-aware framework for RNA therapeutic target prioritization in cancer. RNAibility integrates cancer dependency, lineage selectivity, transcript architecture, siRNA designability, seed specificity, and prioritization robustness to identify cancer vulnerabilities that are both biologically relevant and technically compatible with siRNA-based targeting. Applied to melanoma and pancreatic ductal adenocarcinoma (PDAC), RNAibility identified lineage-selective, cancer-expressed dependencies lacking established clinical targeting strategies and showed that dependency strength alone does not predict RNA therapeutic tractability. Integrative ranking identified five melanoma and six PDAC Tier A candidates, including ITGAV and ELOA in melanoma and EFR3A in PDAC. Experimental validation confirmed efficient siRNA-mediated silencing of ITGAV and EFR3A and demonstrated significant impairment of cancer cell growth in complementary two- and three-dimensional models. These findings establish RNAibility as a scalable strategy for integrating functional vulnerability with transcript-level feasibility and support its use for prioritizing RNA therapeutic targets in cancer.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.92
+ },
+ "https://www.nature.com/articles/s41589-026-02429-1": {
+  "guid": "https://www.nature.com/articles/s41589-026-02429-1",
+  "title": "Publisher Correction: Autopalmitoylation of IDH1-R132H regulates its neomorphic activity in cancer cells",
+  "link": "https://www.nature.com/articles/s41589-026-02429-1",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "Publisher Correction",
+  "score": 1.22
+ },
+ "https://www.nature.com/articles/s42003-026-11461-9": {
+  "guid": "https://www.nature.com/articles/s42003-026-11461-9",
+  "title": "Re-expression of the NF1 GAP-related domain induces apoptosis in neurofibroma",
+  "link": "https://www.nature.com/articles/s42003-026-11461-9",
+  "abstract": "Neurofibromatosis type 1 (NF1) is caused by genetic alterations in the gene neurofibromin (NF1), which encodes a tumor suppressor with Ras-GTPase activating (RAS-GAP) activity. Loss of NF1 results in development of hallmark tumors called neurofibromas. There are limited treatment options for these tumors. One possible approach would be to restore NF1 activity using gene therapy. Here, we first use a doxycycline-inducible NF1 shRNA system to show that inducible knockdown of neurofibromin promotes the development of neurofibromas, while subsequent re-expression of neurofibromin ameliorates neurofibromas. This suggests that a gene therapy approach could be effective in treating NF1-associated neurofibromas. We further show that an adeno-associated virus (AAV) carrying a membrane-targeted &nbsp;NF1&nbsp;GAP-related domain (GRD) fused with an extended C-terminal motif (C24) can transduce Nf1-null mouse and human neurofibroma cells and tissue resulting in MAPK signaling inhibition and increase in apoptosis. These proof-of-principle studies support further exploration of AAV-NF1-GRD-C24 gene therapy for neurofibroma treatment.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.72
+ },
+ "https://www.nature.com/articles/s41586-026-11430-6": {
+  "guid": "https://www.nature.com/articles/s41586-026-11430-6",
+  "title": "Ecological determinants of disease and immunity in myelodysplastic syndromes",
+  "link": "https://www.nature.com/articles/s41586-026-11430-6",
+  "abstract": "Myelodysplastic syndromes (MDS) are clonal haematopoietic malignancies characterized by ineffective haematopoiesis, dysplastic morphology and risk of progression to acute myeloid leukaemia1. Genomic alterations intrinsic to malignant MDS disease-initiating cells have been well characterized2. However, molecular assessments of the bone marrow in situ have been limited3\u20135. Here we present single-cell spatial assessment of gene expression and T cell receptors, as well as MDS-defining mutations and RNA isoforms, within fixed, decalcified human bone marrow core biopsies (41 from patients with MDS, 15 from control individuals) paired with single-cell immunogenomic analysis of bone marrow aspirates (35 MDS, 6 control). Bone marrow spatial analyses of more than 7.47\u2009\u00d7\u2009106 cells revealed haematopoietic and non-haematopoietic populations not readily captured in dissociated tissue. We developed computational methods to compare ecological niche structures and identified enriched haematopoietic niches and reorganization of T\u2009cell immunity in the bone marrow of patients with MDS. In situ genotyping of mutant cells revealed increased TGF\u03b2 expression in malignant megakaryocytes suppressing local T\u2009cell cytotoxicity. By contrast, TGF\u03b2 signalling was disrupted in mutant cells owing to aberrant splicing of multiple TGF\u03b2 signalling components. This study provides a spatially resolved landscape of human MDS bone marrow and uncovers mechanisms by which malignant cells simultaneously promote intrinsic clonal persistence while rewiring the microenvironment for immune escape. Newly developed computational methods enable high-resolution spatial and single-cell molecular analyses of the bone marrow microenvironment and adaptive immune landscape in human myelodysplastic syndromes.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.01
+ },
+ "https://www.nature.com/articles/s41586-026-11413-7": {
+  "guid": "https://www.nature.com/articles/s41586-026-11413-7",
+  "title": "CAR-DC1s drive polyclonal neoantigen-specific immunity",
+  "link": "https://www.nature.com/articles/s41586-026-11413-7",
+  "abstract": "Chimeric antigen receptor (CAR) cell therapies typically target single antigens, limiting recognition and favouring tumour escape1\u20133. Conversely, type 1 conventional dendritic cells (DC1s) are specialized to cross-prime diverse T cell responses4\u20137, but lack the pathogen-derived signals required for strong activation8 in \u2018self\u2019-derived tumours. Efforts to hard-wire such signals using CARs in DC1s have been hindered in part by a lineage-specific limitation in achieving stable, high-level CAR surface expression. Here we show that replacing conventional antibody fragments with single-domain nanobodies overcomes this DC1-specific constraint and enables construction of tumour-targeted receptors with high surface density. By systematically optimizing TLR4-derived elements within this scaffold, we developed a receptor that couples tumour engagement to Toll-like receptor signalling, markedly enhancing activation, capture and cross-presentation of endogenous antigens. In a heterogeneous syngeneic sarcoma model, CAR-DC1s induce complete tumour rejection and durable memory. Integrating mass spectrometry of the cross-presented tumour immunopeptidome with tetramer staining, single-cell RNA sequencing paired with T cell receptor sequencing and adoptive transfer, we show that CAR-DC1s imprint a stem-like transcriptional programme on newly primed T cells and expand a polyclonal, recall-competent tumour-specific repertoire, thereby reprogramming the quality and breadth of antitumour immunity against endogenous neoantigen in vivo. Nanobody-based chimeric antigen receptors overcome DC1-specific expression constraints, enabling tumour-triggered Toll-like receptor signalling that enhances cross-presentation, induces durable tumour rejection, and expands stem-like, polyclonal neoantigen-specific T cell immunity and memory.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.32
+ },
+ "https://www.nature.com/articles/s41467-026-79597-0": {
+  "guid": "https://www.nature.com/articles/s41467-026-79597-0",
+  "title": "Leveraging phylogenetic uncertainty using SPICE for robust reconstruction of copy-number tumor evolution",
+  "link": "https://www.nature.com/articles/s41467-026-79597-0",
+  "abstract": "Phylogenetic reconstruction of copy-number alterations (CNAs) can reveal mechanisms of cancer progression, however the single phylogeny inferred by existing methods is inherently uncertain, given problem complexity and limited sampling power. Here, we introduce Subclone Probability Inference of Copy-number Evolution (SPICE), an algorithm that reconstructs thousands of equally plausible CNA phylogenies to quantify uncertainty for each event. In synthetic cancer genomes assembled from real CNAs, we demonstrate that this uncertainty is pervasive and SPICE outperforms previous methods. Across 50 metastatic prostate cancer samples and 15,877 breast and ovarian cancer cells, SPICE identifies patterns missed by previous methods, including late enrichment of progression-associated events in cancer genes and parallel-event signatures of different DNA repair defects. SPICE also excludes anatomically implausible metastatic migrations, resolving likely dissemination patterns. Overall, SPICE demonstrates that CNA phylogenetic uncertainty can be quantified and leveraged, rather than ignored, to reveal insights into CNA timing and evolution throughout cancer progression. Phylogenetic reconstruction of copy number alteration (CNA) events in tumours can be very informative but remains inherently uncertain and complex. Here, the authors develop SPICE, an algorithm that reconstructs thousands of equally plausible CNA phylogenies for each tumour and quantifies their uncertainty, improving the accuracy of CNA phylogenetic reconstruction.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.98
+ },
+ "https://www.nature.com/articles/s41698-026-01829-9": {
+  "guid": "https://www.nature.com/articles/s41698-026-01829-9",
+  "title": "Spatially resolved epithelial\u2013immune heterogeneity identifies an endometriosis subtype with molecular features of endometriosis-associated ovarian cancer",
+  "link": "https://www.nature.com/articles/s41698-026-01829-9",
+  "abstract": "Evidence suggests that clear cell and endometrioid ovarian carcinoma may arise from endometriosis. We previously identified that some endometriosis lesions exhibit a \u201ccancer-like\u201d PD-1/PD-L1 positive staining similar to endometriosis-associated ovarian cancers. If this condition is associated with oncogenic signaling and immune tolerance is currently unknown. Using spatial transcriptomics, we mapped epithelial cells, T lymphocytes, and macrophages in 14 patients, including simple endometriosis (n\u2009=\u20092), atypical endometriosis (n\u2009=\u20092), endometriosis with cancer-like PD-L1 expression (n\u2009=\u20094), endometriosis-associated clear cell (n\u2009=\u20093) and endometrioid ovarian carcinoma (n\u2009=\u20093). We found that epithelial cells in endometriosis with cancer-like PD-L1 expression, despite a conventional histological appearance, display significant enrichment in oncogenic signaling, extracellular matrix remodeling, and wound-healing programs. This phenotype is further defined by epithelial NNMT and MUC5B expression, subepithelial neutrophil infiltration, and a shift toward a LYVE-1 macrophage-dominant, T-CD8+ cell depleted microenvironment. Proliferative signaling was enriched in endometrioid carcinoma and adjacent endometriotic epithelium, while secretory signaling predominated in endometriosis with cancer-like PD-L1 expression, clear cell carcinoma, and adjacent endometriotic areas. Our findings support a model of endometriosis-associated tumorigenesis through two different mechanisms: a damage-repair/inflammatory loop mimicking a \u201cwindow-of-implantation-like\u201d secretory niche or a hormone-driven proliferative signaling.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.05
+ },
+ "https://www.nature.com/articles/s42255-026-01676-9": {
+  "guid": "https://www.nature.com/articles/s42255-026-01676-9",
+  "title": "Feeding dendritic cell anti-cancer defences",
+  "link": "https://www.nature.com/articles/s42255-026-01676-9",
+  "abstract": "Dietary fat composition can tune anti-tumour immunity. Awasthi et al. show that n-3, but not n-6, polyunsaturated fatty acids protect dendritic cells from ferroptosis, thereby improving immunotherapeutic approaches.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "News & Views",
+  "score": 1.0
+ },
+ "https://www.nature.com/articles/s41746-026-03645-8": {
+  "guid": "https://www.nature.com/articles/s41746-026-03645-8",
+  "title": "External validation of imaging AI for lymph node metastasis detection: systematic review and quantitative synthesis",
+  "link": "https://www.nature.com/articles/s41746-026-03645-8",
+  "abstract": "Accurate preoperative detection of lymph node metastasis (LNM) is critical for cancer staging and treatment. Artificial intelligence (AI) models applied to medical imaging have shown promise, but most studies report only internal validation, potentially overestimating generalizability. This systematic review and meta-analysis focuses on externally validated imaging-based AI models for preoperative LNM assessment. Eight databases were searched through June 15, 2026. Two reviewers independently extracted data and assessed bias using QUADAS-2, QUADAS-C, and PROBAST+AI. Bivariate random-effects models pooled sensitivity and specificity; the bivariate model was used to derive the SROC curve and summary AUC. Certainty was assessed via GRADE. We included 131 studies (89,247 patients, 21 cancer types). Pooled external AUC was 0.846 (95% CI: 0.835\u20130.858), sensitivity 0.769 (95% CI: 0.737\u20130.799), specificity 0.837 (95% CI: 0.817\u20130.856). The SROC AUC was 0.857 (95% CI: 0.839\u20130.875). Generalization decay was 0.013 (95% CI: 0.004\u20130.021). In the 43 included head-to-head studies, AI models showed higher pooled discrimination than radiologists (\u0394AUC\u2009=\u20090.14, 95% CI: 0.11\u20130.17; P\u2009&lt;\u20090.001), although the certainty of this evidence was low; this finding should be interpreted as a summary of performance within the included comparative settings rather than as evidence that AI is generally superior to radiologists. AI assistance improved reader performance (\u0394AUC\u2009=\u20090.14, 95% CI: 0.10\u20130.18; P\u2009&lt;\u20090.001). GRADE certainty: Moderate for primary outcome, Low to Very Low for others. Externally validated AI models show good diagnostic accuracy, but true generalization decay is likely underestimated. Prospective, multi-center, multinational validation with standardized protocols is urgently needed.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.51
+ },
+ "https://www.nature.com/articles/s41409-026-03094-7": {
+  "guid": "https://www.nature.com/articles/s41409-026-03094-7",
+  "title": "Diagnostic significance, kinetics and prognostic implications of fecal calprotectin in evaluation and management of suspected acute gut graft-versus-host-disease post allogeneic stem cell transplant",
+  "link": "https://www.nature.com/articles/s41409-026-03094-7",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "Correspondence",
+  "score": 0.5
+ },
+ "https://www.nature.com/articles/s41698-026-01785-4": {
+  "guid": "https://www.nature.com/articles/s41698-026-01785-4",
+  "title": "Mutant KRAS dosage contributes to heterogeneity in lung cancer therapeutic response",
+  "link": "https://www.nature.com/articles/s41698-026-01785-4",
+  "abstract": "Oncogenic KRAS mutations promote tumorigenesis by constitutive activation of multiple, well-characterised signalling pathways. However, there is significant heterogeneity across mutant KRAS tumours in terms of mutation present, mutant allele abundance and downstream signalling strength. It is unclear whether these variations can impact responses to specific therapies. Here, we demonstrate that ~20% of KRAS mutant&nbsp;lung adenocarcinomas (LUAD) show an increase in mutant KRAS dosage (KRASmutant allele fraction &gt; KRASwild-type). Furthermore, we show that KRAS mutant dosage can directly influence clinical outcome and therapeutic susceptibilities in lung cancer. Our findings show that mutant KRAS copy gains specifically affect platinum lung cancer response, promoting resistance to this standard-of-care therapy. Importantly, increases in KRAS mutant dosage are also associated with an increased vulnerability to pS6K inhibition, due to the unique metabolic rewiring of these cells. Together, we show that mutant KRAS dosage contributes to the phenotypic heterogeneity of mutant KRAS NSCLC and that assessment of mutant KRAS content or signalling strength can help optimise treatments strategies for these patients.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "Article",
+  "score": 2.24
+ },
+ "https://www.nature.com/articles/s41408-026-01682-w": {
+  "guid": "https://www.nature.com/articles/s41408-026-01682-w",
+  "title": "Extramedullary myeloma is characterized by proliferative expansion, plasticity, and distinct transcriptional programs",
+  "link": "https://www.nature.com/articles/s41408-026-01682-w",
+  "abstract": "Extramedullary multiple myeloma non-contiguous to bone (EMD) represents an aggressive, often late-stage, treatment-resistant manifestation of plasma cell neoplasia characterized by dissemination beyond the bone marrow. Despite prior reports implicating proliferative and adhesion-related alterations in plasma cells in the EMD, the cellular architecture and transcriptional organization underlying this transition remain incompletely defined. To define the cellular and transcriptional programs underlying this transition, we performed single-cell RNA sequencing on clonal plasma cells from EMD lesions (n\u2009=\u20098), solitary plasmacytomas (SP; n\u2009=\u20094), and bone marrow aspirates (BMA; n\u2009=\u20094), analyzing 128,908 clonal plasma cells (CPCs). We identified eight conserved PC states across the three disease entities spanning quiescent, proliferative, extracellular matrix-interacting, and migratory phenotypes. We demonstrate that CPCs in EMD were characterized by coordinated proliferative programming, transcriptional plasticity, and metabolic adaptation, with transcriptional evidence suggesting altered IL-6/STAT3/VEGF-associated signaling that may contribute to niche-independent survival. Comparative analysis with solitary plasmacytomas suggests that these features are unique to EMD and not just reflective of the extramedullary localization. A parsimonious 11-gene EMD-like signature consistently distinguished EMD from SP and BMA, was externally validated and demonstrated independent prognostic utility in a dataset with newly diagnosed MM. These findings establish EMD cells to harbor a MYC-driven, highly proliferative stress-adapted plasma cell state with features of niche-independent growth and potentially distinct therapeutic vulnerabilities.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.83
+ },
+ "https://www.nature.com/articles/s41598-026-83360-2": {
+  "guid": "https://www.nature.com/articles/s41598-026-83360-2",
+  "title": "Risk of second primary lung cancer after radiation therapy for breast cancer",
+  "link": "https://www.nature.com/articles/s41598-026-83360-2",
+  "abstract": "Although radiation therapy is known to increase in the risk of secondary malignancies, its specific association with secondary primary lung cancer (SPLC) in breast cancer survivors remains unclear. We constructed a cohort of breast cancer patients using customized health information data from the National Health Insurance Service of South Korea. Kaplan\u2013Meier analysis and Cox proportional hazards model analysis were performed to determine the risk of SPLC associated with radiation therapy in patients with breast cancer. Among patients who received RT, we also compared SPLC risk between those with &lt;\u200930 and \u2265\u200930 recorded RT fractions. Among the 230,258 eligible patients with breast cancer, radiation therapy was associated with an increased risk of lung cancer. After adjusting for age, sex, pack-years of smoking, body mass index, household income, region of residence, exercise behaviors, family history of malignancy, systemic therapy, and Charlson Comorbidity Index, radiation therapy was found to be significantly associated with an increased risk of SPLC (aHR 1.145, 95% CI 1.012 to 1.290). Furthermore, the cumulative incidence of lung cancer increased with the 30 or more fractions of radiation therapy in patients with breast cancer. Patients with breast cancer who received radiation therapy have an increased risk of lung cancer, which is affected by the 30 or more fractions of radiation therapy.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.76
+ },
+ "https://www.nature.com/articles/s41598-026-72376-3": {
+  "guid": "https://www.nature.com/articles/s41598-026-72376-3",
+  "title": "Enhancing colorectal polyp classification with vision transformer embeddings",
+  "link": "https://www.nature.com/articles/s41598-026-72376-3",
+  "abstract": "This study addresses the critical challenge of accurately classifying colorectal polyps, particularly distinguishing between hyperplastic polyps (HPs) and sessile serrated adenomas (SSAs), which have significant clinical implications for colorectal cancer prevention. Traditional histopathological methods are labor-intensive, time-consuming, and prone to inter-pathologist variability. We propose a deep learning (DL) framework to automate and enhance the accuracy of polyp classification, aiming to reduce diagnostic errors and improve early detection of precancerous lesions. To improve diagnostic accuracy, we propose a multi-model embedding fusion framework that utilizes the complementary strengths of three state-of-the-art vision transformers: Virchow2, Nomic, and RAD-DINO-MARIA-2. These models were selected based on their diverse architectural designs, pre-training strategies, and domain specializations. Virchow2, trained on over one billion pathology patches from multiple institutions, excels in generalization across staining and scanner variations. Nomic utilizes a large-scale biomedical corpus to capture semantic-level tissue patterns, while RAD-DINO-MARIA-2 employs self-supervised learning to detect fine-grained morphological features critical for polyp classification. By concatenating and normalizing their embeddings, our approach captures a richer, more robust feature space than any single model alone. The fused representation is classified using a Multi-Layer Perceptron optimized with RobustScaler preprocessing, achieving a weighted accuracy of 95.02%, outperforming individual models and existing methods.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.6
+ },
+ "https://www.nature.com/articles/s41698-026-01802-6": {
+  "guid": "https://www.nature.com/articles/s41698-026-01802-6",
+  "title": "Explainability analysis of QSP-derived virtual populations identifies robust pre-treatment biomarkers of immunotherapy",
+  "link": "https://www.nature.com/articles/s41698-026-01802-6",
+  "abstract": "Identifying which pre-treatment mechanisms drive immunotherapy benefit in non-small-cell lung cancer remains elusive. We built a mechanistic quantitative systems pharmacology (QSP) model of tumor-immune dynamics, validated it, and generated a virtual population of +8000 diverse patients that matches clinical responses to treatment with atezolizumab, carboplatin + nab-paclitaxel, and their combination. A feed-forward neural network surrogate trained on these simulations predicts individual RECIST outcomes with a mean R2 of 0.7 on held-out data. SHapley Additive exPlanations (SHAP) shows that combination efficacy arises from nonlinear cooperation among antigen load, PD-L1 signaling, cytotoxic T lymphocyte potency, and chemotherapy pharmacokinetics, distinct from the chief drivers of each monotherapy. No single parameter is predictive; accurate forecasting requires a panel of at least a dozen biomarkers. Our results demonstrate that a sufficiently rich QSP and virtual population framework can uncover actionable, multi-factor biomarker signatures that remain hidden in real-world datasets, guiding better patient-specific treatment selection.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.77
+ },
+ "https://www.nature.com/articles/s41598-026-84099-6": {
+  "guid": "https://www.nature.com/articles/s41598-026-84099-6",
+  "title": "The dual antibacterial and anticancer functions of a novel indole-indene derivative compound-encapsulated PEG400-OA nanoparticles: in vitro and in silico analysis",
+  "link": "https://www.nature.com/articles/s41598-026-84099-6",
+  "abstract": "Indole and Indene are heterocyclic natural compounds with a broad range of pharmacological properties. In this study, a novel indole-indene derivative encapsulated in PEG400-OA was investigated for its potential antibacterial and anticancer activities. The 2iN-mid compound was synthesized and encapsulated in PEG400-OA, followed by physicochemical characterization. The synergistic, antibiofilm, quorum-sensing inhibitory, and efflux pump inhibitory effects of 2iN-mid nanoparticles (2iN-mid NPs), alone and in combination with ciprofloxacin, were evaluated against Pseudomonads aeruginosa. The anticancer activities of 2iN-mid NPs were assessed in MDA-MB-231 breast cancer cells. 2iN-mid NPs exhibited spherical and uniform morphology, with mean particle sizes of 33.98&nbsp;nm by FE-SEM and 27.01&nbsp;nm by TEM, and demonstrated thermal stability up to approximately 242.5&nbsp;\u00b0C. A synergistic effect was observed between 2iN-mid NPs and ciprofloxacin. Mechanistically, the combination therapy suppressed key quorum-sensing genes (lasI, lasR, rhlI, and rhlR), reduced biofilm formation by 52.74% \u2013 78.67%, decreased pyocyanin production, and inhibited efflux pump activity. Molecular docking analysis further supported these findings by revealing strong binding affinities between the ligand and several bacterial target proteins. In MDA-MB-231 cells, the nano-formulation reduced cell viability, inhibited cell migration and invasion, and induced apoptosis. These effects were accompanied by deregulation of miR-100, miR-181a, miR-200a, miR-222 and miR-34a, along with modulation of several of their potential targets, including TP53, CASP8, CASP9, CDH1, TGFB, EGFR, and CTNNB1. The 2iN-mid compound, a novel indole\u2013indene derivative encapsulated in PEG400-OA nanoparticles, represents a promising therapeutic strategy targeting efflux pump activity, quorum-sensing, and biofilm-associated resistance mechanisms, while also exhibiting notable in vitro anticancer activity. Further in vivo studies are warranted to validate these findings.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.06
+ },
+ "https://www.nature.com/articles/s41523-026-01082-0": {
+  "guid": "https://www.nature.com/articles/s41523-026-01082-0",
+  "title": "Contribution of a polygenic risk score to mammogram-derived risk factors for breast cancer risk",
+  "link": "https://www.nature.com/articles/s41523-026-01082-0",
+  "abstract": "Artificial intelligence (AI)-derived risk scores and breast density measures from digital mammograms predict future breast cancer (BC) risk. We evaluated whether a BC polygenic risk score (BC-PRS) improves 5-year BC risk prediction performance when combined with AI-risk scores and density measures. A cohort of 12,099 women in the Mayo Clinic Biobank who underwent routine screening mammography developed 245 cases of incident BC over 5 years of follow-up. Adjusted for age and body mass index (BMI), breast density measures (BI-RADS and Volpara volumetric density) and AI-5-year risk scores (MIRAI and Transpara&nbsp;Risk models) were individually associated with increased BC risk (all P\u2009&lt;\u20090.05). High BC-PRS increased BC risk [HR\u2009=\u20091.56 (95% CI\u2009=\u20091.38\u20131.77) per one standard deviation (SD)] adjusted for age and BMI, with little attenuation [HRs ranging 1.45\u20131.48] when also combined with density [HR ranging 1.2\u20131.3 per SD volumetric density] and AI-risk measures [HR ranging 1.56\u20132.09 per SD log risk score]. Inclusion of BC-PRS in models with density, AI-scores, age and BMI improved model fit (all PLRT\u2009&lt;\u20090.001) and increased discrimination [AUC increased 0.018\u20130.021 (P\u2009&lt;\u20090.05)] of 5-year BC risk. Women with AI-risk scores above 3% and above-median BC-PRS had an over 10-fold increased risk relative to women with an AI-risk score below 1.67% and below-median BC-PRS. AI-risk scores, breast density measures, and BC-PRS provide independent information on BC risk and, together, may improve risk estimation.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.52
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.15.773906v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.15.773906v1?rss=1",
+  "title": "Lack of Tumor Growth Inhibition by Ivermectin in Preclinical Human Cancer Models",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.15.773906v1?rss=1",
+  "abstract": "Purpose: Based on reports of the antiparasitic drug ivermectin being repurposed to treat patients with cancer, we assessed the drug's ability to inhibit the growth of human and mouse tumor cell lines in appropriate in vitro and in vivo models at clinically achievable concentrations and in combination with the antiparasitic drugs fenbendazole and mebendazole. Methods: Ivermectin concentrations spanning the safe and clinically effective, FDA-approved dose were evaluated in the NCI-60 high-throughput panel of 60 cell lines derived from 9 cancer types and a panel of 32 patient-derived colorectal organoids, the former also evaluating combinations of ivermectin with fenbendazole and mebendazole. For in vivo studies, ivermectin was administered at the maximum tolerated dose of 7.5 mg/kg once daily for 5 days (by oral and intraperitoneal routes) over two or more cycles to mouse syngeneic (4T1 breast, B16-F10 melanoma, Lewis Lung-DCTD lung carcinoma) and human xenograft (MOLT4 T-cell acute lymphoblastic leukemia, MDA-MB-231 breast) tumor models; this dose achieves plasma exposures above the level needed for clinical antiparasitic activity. Results: Ivermectin did not inhibit tumor growth at clinically achievable concentrations in any model tested, either as a single agent or in combination with other parasitic drugs. Conclusions: Doses of ivermectin administered at low micromolar plasma concentrations sufficient to treat parasitic infections had no effect on tumor growth in any of the cancer models tested.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "",
+  "score": 1.13
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.14.774082v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.14.774082v1?rss=1",
+  "title": "Clinical and Functional Significance of N-acetyltransferase 9 in Hepatocellular Carcinoma",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.14.774082v1?rss=1",
+  "abstract": "Background: Globally, liver cancer, particularly hepatocellular carcinoma (HCC), continues to account for a substantial proportion of cancer-associated deaths. Although protein acetylation and N-acetyltransferase family enzymes have been increasingly linked to malignant tumor behavior, the prognostic value and functional role of N-acetyltransferase 9 (NAT9) in HCC have not yet been fully defined. Methods: NAT9 expression was evaluated using TCGA-LIHC and GEO datasets and further examined in clinical HCC specimens by Western blotting and immunohistochemistry and in cultured liver cancer cells by RT-qPCR and Western blotting. Overall survival was assessed using Kaplan-Meier and Cox regression analyses. Loss- and gain-of-function assays and a xenograft model were used to investigate the biological effects of NAT9. Pathway enrichment, GSEA, TIMER-based immune-infiltration analysis and Western blotting were used to explore NAT9-associated signaling features. Results: NAT9 was upregulated in HCC tissues and liver cancer cell lines. Higher NAT9 expression was associated with poorer overall survival in both the TCGA-LIHC and institutional cohorts, although the institutional multivariable estimate was imprecise because of the limited sample size. NAT9 knockdown suppressed HCC cell proliferation, migration and invasion, whereas NAT9 overexpression enhanced cell migration. Xenografts derived from shNAT9-Hep3B cells showed slower growth than control xenografts. NAT9-associated genes were enriched in mTOR, PI3K-AKT-mTOR and focal adhesion pathways, and NAT9 knockdown was accompanied by reduced phosphorylation of mTOR and p70S6K. Higher NAT9 expression was also associated with lower TIMER-estimated infiltration of several immune-cell populations and with complement/coagulation-related pathway signatures. Conclusions: NAT9 is upregulated in HCC and is associated with unfavorable clinical outcomes. Functional perturbation supports a role for NAT9 in malignant HCC cell phenotypes, whereas the mTOR- and immune-related findings remain associative and require further mechanistic validation. Keywords: hepatocellular carcinoma; NAT9; mTOR; PI3K-AKT-mTOR; tumor immune microenvironment; survival outcome",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "",
+  "score": 0.94
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.14.773927v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.14.773927v1?rss=1",
+  "title": "A Decade in Anti-Cancer Drug Sensitivity Prediction: An in-depth Analysis of Published Deep Learning Models",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.14.773927v1?rss=1",
+  "abstract": "Identifying optimal anti-cancer drugs for tumor treatment continues to be a major challenge. To address this challenge, a vast number of machine learning (ML) approaches has been developed. These models predict drug sensitivity to anti-cancer compounds, typically based on multi-omics cancer cell line data, often combined with molecular drug representations. This task is commonly referred to as anti-cancer drug sensitivity prediction (DSP), and deep learning (DL) approaches have become the most popular ML option. However, differences in employed datasets, preprocessing pipelines, and evaluation strategies often preclude direct comparisons between studies. Here, we re-implemented seven DL approaches from the past decade and trained and evaluated them on a unified dataset in several distinct experimental settings: cell-blind (cell lines in test set unseen during training), drug-blind (drugs unseen), and random (both seen), for both regression and classification. We show that none of the tested DL models consistently and significantly outperforms simpler baselines across the tested settings. Especially in the cell-blind and drug-blind settings, overall performance was poor, with at best only marginal improvements compared to a simple mean predictor baseline. Furthermore, our analyses suggest that model predictions are strongly influenced by two dataset properties, i.e., cell line sensitivity tendencies and drug concentration ranges, instead of drug- and cell line-specific sensitivity patterns. To advance the field, we recommend reporting multiple complementary error and ranking metrics evaluated at both the cell line and drug level, alongside further investigation into alternative drug sensitivity metrics.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "",
+  "score": 1.04
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.14.773974v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.14.773974v1?rss=1",
+  "title": "Lineage-specific retinoic acid responses link epithelial plasticity at the gastroesophageal junction to Barrett's esophagus",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.14.773974v1?rss=1",
+  "abstract": "Barrett's esophagus, a precursor of esophageal adenocarcinoma, arises at the gastroesophageal junction, where squamous and glandular epithelia meet. How these lineages respond to shared signals and how those responses relate to metaplasia remain unclear. Spatial transcriptomics of human gastroesophageal tissue spanning healthy, cardia- and intestinal-metaplasia, integrated with single-cell profiles, revealed lineage-partitioned retinoid-associated programs. Gastric glands were enriched for synthesis and handling genes, whereas squamous epithelium expressed receptor, ligand-delivery, and response/feedback components. This distribution changed across metaplastic states. Dietary vitamin A deficiency remodeled the murine squamous-columnar boundary. In lineage-defined organoids, retinoic acid receptor (RAR) activation induced a reversible, low-proliferative, quiescent state in esophageal cells, and retention of lineage. Conversely, RAR inhibition weakened gastric identity and enriched a cell state with intestinal and enteroendocrine features. Reciprocal mapping and genome-wide comparisons linked this gastric state to human intestinalized epithelium. Together, these findings identify distinct roles for retinoid signaling in squamous proliferation and gastric epithelial identity at the gastroesophageal junction and suggest that increased retinoic acid activity drives squamous cells toward quiescence, whereas reduced activity favors a Barrett-associated intestinal program in gastric epithelium.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "",
+  "score": 1.12
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.14.773788v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.14.773788v1?rss=1",
+  "title": "A Monte Carlo Framework for Cellular S-value Calculations in 2D In Vitro Radiopharmaceutical Dosimetry Across Therapeutic Radionuclides.",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.14.773788v1?rss=1",
+  "abstract": "Background: Accurate cellular dosimetry is essential for establishing reliable dose effect relationships in preclinical targeted radionuclide therapy (TRT) studies. However, absorbed dose calculations depend strongly on the geometry of in vitro cell cultures, particularly for short-range particles whose ranges are comparable to cellular dimensions. This study systematically investigated the impact of cellular geometry, morphology, and radionuclide localization on S-values. Methods: Cellular S-values were computed with Geant4 (v11.3.1) and MCNP6.2 for a representative 96-well plate geometry. A simplified monolayer model was compared with detailed three-dimensional cell population consisting of one thousand spherical cells and two adherent cell morphologies (ellipsoidal and truncated cone). Cellular and nuclear volumes were preserved across all geometries to isolate the effects of cell morphology. Simulations were performed for uniform medium irradiation and tumor cell targeted radionuclide distributions representing membrane-bound and cytoplasmic localization. Population-averaged S-values were calculated for whole-cell, cell nucleus, and membrane targets for radioisotopes 177Lu, 161Tb, 90Y, 166Ho, 212Pb and 225Ac. Results: In the monolayer model, Geant4 and MCNP6.2 differeces ranged from -6.9% (90Y) to 10.7% (225Ac), with differences of 1.9%-5.0% for the remaining radionuclides. Under uniform medium irradiation, the monolayer model underestimated nucleus S-values relative to the individual cell model by 18% (MCNP6.2) and 22% (Geant4) for 177Lu. In targeted irradiation scenarios, cell morphology influenced absorbed-dose estimates; ellipsoidal and truncated-cone geometries yielded lower S-values than spheres for cytoplasmic sources (up to 32%), with more pronounced differences for membrane-bound decays. Conclusions: Cellular geometry is a major source of systematic uncertainty in in vitro TRT dosimetry, while inter-code differences between Geant4 and MCNP6.2 are almost negligible. Source localization directly affects the absorbed dose in the nucleus in relation with the cell geometry that is adopted. The results provide guidance for geometry choice and underscore the need for standardization of in vitro dosimetry in TRT.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "",
+  "score": 0.86
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.14.773867v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.14.773867v1?rss=1",
+  "title": "Small-molecule translation initiation inhibitors as chemical probes to study the eIF4E-regulated translatome in BRAFV600E melanoma cells",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.14.773867v1?rss=1",
+  "abstract": "Translation dysregulation enables dynamic changes in the proteome that drive hallmarks of cancer. Translation initiation is governed by the mRNA cap-binding protein, eukaryotic translation initiation factor 4E (eIF4E), which is overexpressed in cancers and drives oncogenic transformation. eIF4E is established as an attractive but challenging therapeutic target, and multiple strategies have been employed to inhibit eIF4E through direct and indirect mechanisms. Using ribosome sequencing, we investigated how directly and indirectly modulating eIF4E activity effected translation regulation using newly developed m7GpppX cap-competitive inhibitors and the MNK1/2 inhibitor eFT-508. We uncovered a diverse array of genes in BRAFV600E melanoma cells whose translation is hindered by inhibition of eIF4E, including those that impact cell migration, differentiation, development, and key oncogenic signaling pathways. Through our analyses, we demonstrate how these inhibitors serve as useful chemical probes for interrogating the effects of eIF4E on translation of oncogenic pathways and providing insights for future therapeutic applications.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "",
+  "score": 1.73
  }
 }
