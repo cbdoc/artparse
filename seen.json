@@ -29,16 +29,6 @@
   "type": "Preview",
   "score": 0.27
  },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)00930-X?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)00930-X?rss=yes",
-  "title": "Oligodendrocytes in central nervous system health and disease",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)00930-X?rss=yes",
-  "abstract": "Oligodendrocytes, predominantly known for their role in myelination, play a broader role in regulating the central nervous system, including feeding axons and reshaping neural circuits, with their malfunction in diseases ranging from multiple sclerosis to Alzheimer\u2019s. This review covers oligodendrocyte biology and their therapeutic relevance.",
-  "source": "Cell",
-  "date": "2026-09-18T00:00:00+00:00",
-  "type": "Review",
-  "score": 0.72
- },
  "https://www.cell.com/cell/fulltext/S0092-8674(26)01076-7?rss=yes": {
   "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01076-7?rss=yes",
   "title": "Decoding mitochondrial proteomes of diverse eukaryotes",
@@ -2829,16 +2819,6 @@
   "type": "Commentary",
   "score": 0.92
  },
- "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00393-4?rss=yes": {
-  "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00393-4?rss=yes",
-  "title": "\u03b3\u03b4 T cells BiTE back at small cell lung cancer",
-  "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00393-4?rss=yes",
-  "abstract": "In this issue of Cancer Cell, Ng et al. characterize and leverage cytotoxic \u03b3\u03b4 T cells in small cell lung cancer to overcome unsuccessful checkpoint blockade immunotherapy. Engaging V\u03b42+ cells with a bispecific T cell engager (BiTE) bypasses the challenge of low MHC-I expression and ineffective CD8+ T cells.",
-  "source": "Cancer Cell",
-  "date": "2026-09-18T00:00:00+00:00",
-  "type": "Preview",
-  "score": 1.27
- },
  "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00397-1?rss=yes": {
   "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00397-1?rss=yes",
   "title": "Microbial cues for a stem-like lymphoid niche",
@@ -2888,16 +2868,6 @@
   "date": "2026-10-12T00:00:00+00:00",
   "type": "Review",
   "score": 0.82
- },
- "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00392-2?rss=yes": {
-  "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00392-2?rss=yes",
-  "title": "\u03b3\u03b4 T cells modulate anti-tumor immunity in small cell lung cancer",
-  "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00392-2?rss=yes",
-  "abstract": "Ng et al. show that \u03b3\u03b4 T cells infiltrate SCLC and have cancer-fighting abilities. These cells can be harnessed through multiple therapeutics to kill SCLC, including through MHC-independent recognition mechanisms via BTN2A1. Notably, \u03b3\u03b4 T cell infiltration is clinically relevant in SCLC, with high levels predictive of improved outcomes with \u03b1PD-L1.",
-  "source": "Cancer Cell",
-  "date": "2026-09-18T00:00:00+00:00",
-  "type": "Article",
-  "score": 1.33
  },
  "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00399-5?rss=yes": {
   "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00399-5?rss=yes",
@@ -19789,16 +19759,6 @@
   "type": "Article",
   "score": 0.06
  },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)01014-7?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01014-7?rss=yes",
-  "title": "Chloroplasts balance energy production and stress resilience via a cold-induced signaling pathway",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01014-7?rss=yes",
-  "abstract": "Cold-stress signals are transmitted to chloroplasts and subsequently trigger cold responses through an RAF-like bi-kinase module where cytoplasmic RAF3 and plasma membrane RAF6 translocate to chloroplasts, where they inhibit photosynthetic activity but activate nuclear cold-responsive gene expression.",
-  "source": "Cell",
-  "date": "2026-09-18T00:00:00+00:00",
-  "type": "Article",
-  "score": 0.24
- },
  "https://www.cell.com/cell/fulltext/S0092-8674(26)01062-7?rss=yes": {
   "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01062-7?rss=yes",
   "title": "Shifts in embryonic oxygen levels cue heterochrony in limb initiation",
@@ -25789,16 +25749,6 @@
   "type": "Article",
   "score": 0.51
  },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)01012-3?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01012-3?rss=yes",
-  "title": "mRNA-encoding CD19-targeting T cell engager for refractory immune thrombocytopenia",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01012-3?rss=yes",
-  "abstract": "An mRNA-lipid nanoparticle-encoded CD19\u00d7CD3 T cell engager depletes B cells with attenuated cytokine release in preclinical models. In three patients with treatment-refractory immune thrombocytopenia, treatment with this T cell engager achieved sustained platelet recovery over 6 months, suggesting that mRNA-encoded T cell engagers represent a promising therapeutic approach for resetting autoreactive immunity in B cell-driven autoimmune disease.",
-  "source": "Cell",
-  "date": "2026-09-18T00:00:00+00:00",
-  "type": "Article",
-  "score": 0.75
- },
  "https://www.cell.com/cell/fulltext/S0092-8674(26)01081-0?rss=yes": {
   "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01081-0?rss=yes",
   "title": "Spatial evolution of a cachexia-promoting microenvironment in pancreatic cancer",
@@ -28388,5 +28338,75 @@
   "date": "2026-12-16T00:00:00+00:00",
   "type": "",
   "score": 1.73
+ },
+ "https://www.nature.com/articles/s41467-026-80475-y": {
+  "guid": "https://www.nature.com/articles/s41467-026-80475-y",
+  "title": "Multidimensional single-cell transcriptomic profiling of uterine leiomyosarcomas reveals distinct tumor states with inferred therapeutic vulnerabilities",
+  "link": "https://www.nature.com/articles/s41467-026-80475-y",
+  "abstract": "Uterine leiomyosarcoma (ULMS) is an orphan disease that frequently recurs and metastasizes, with patients undergoing multiple lines of chemotherapy due to lack of effective therapeutic targets. To address this gap, we use single-cell RNA sequencing and spatial transcriptomic analysis to comprehensively profile ULMS. We uncover multiple states of tumor cells, including tumor cells with mesenchyme-like features, ischemic tumor cells defined by a MYC program, inflammatory tumor cells with active interferon signaling, and stem cell-like hormone receptor-positive cells. The inferred spatial correlates of these tumor cell states demonstrate distinctive localization patterns. By correlating these signatures to bulk RNA sequencing data, we demonstrate the relevance of these findings to clinical outcomes. Finally, using the single-cell integration and drug response prediction algorithm (scIDUC), we propose drug predictions that may target specific tumor states. Our findings suggest avenues for further exploration of individualized and multifaceted therapeutic strategies to treat ULMS. Uterine leiomyosarcoma often recurs and metastasizes, and in absence of effective therapeutic targets, is typically treated with multiple lines of chemotherapy. Here, the authors perform single-cell and spatial transcriptomics on uterine leiomyosarcoma patient samples to report multiple malignant cell states, their localization patterns and their associations to clinical outcomes, and develop a drug response prediction model.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.11
+ },
+ "https://www.nature.com/articles/s41420-026-03522-z": {
+  "guid": "https://www.nature.com/articles/s41420-026-03522-z",
+  "title": "Potent and durable antitumor activity of site-specifically labeled 177Lu-CD73 antibody in triple-negative breast cancer",
+  "link": "https://www.nature.com/articles/s41420-026-03522-z",
+  "abstract": "Triple-negative breast cancer (TNBC) lacks the expression of estrogen receptors, progesterone receptors, and HER2, resulting in limited options for targeted therapy. However, TNBC frequently exhibits elevated CD73 expression, which promotes adenosine-mediated immunosuppression and therapeutic resistance. Although anti-CD73 antibodies (Abs) can enhance antitumor immunity, their efficacy is often limited in TNBC with weak adaptive immune responses. Radioimmunotherapy (RIT) may overcome this limitation by combining targeted radiation delivery with immune modulation. Here, we report the first application of 177Lu-labeled anti-CD73 Ab for RIT in a human TNBC mouse model. Anti-CD73 Ab was site-specifically conjugated with DOTA through cysteine residues and radiolabeled with 177Lu. Binding affinity, immunoreactivity, and cytotoxicity were evaluated in TNBC cell lines. Biodistribution and therapeutic efficacy were assessed in MDA-MB-231 xenograft-bearing nude mice, while tumor apoptosis was analyzed by Western blotting. Macrophage polarization was examined using flow cytometry and immunohistochemistry, and hematologic, hepatic, and renal toxicities were evaluated to assess safety. 177Lu-CD73 Ab demonstrated high radiochemical purity, excellent stability, and selective binding to CD73-positive TNBC cells. In vivo, 177Lu-CD73 Ab achieved high tumor uptake (22.5%ID/g), with specificity confirmed by blocking studies. High-dose 177Lu-CD73 Ab induced marked tumor apoptosis, resulting in substantial tumor regression and complete tumor eradication in all treated mice, accompanied by significantly prolonged survival compared with both untreated and 177Lu-isotype Ab-administered controls. Notably, RIT selectively reduced the CD206+CD86- macrophage population in tumors without affecting CD206-CD86+ macrophage levels. Treatment-related hematologic toxicity was transient and reversible, while kidney function remained preserved. Furthermore, tumor-associated hepatic injury was attenuated in the RIT group. Collectively, these findings demonstrate that 177Lu-CD73 Ab is a promising therapeutic strategy for CD73-expressing TNBC, providing potent antitumor efficacy through targeted radiotherapy. Further studies are warranted to elucidate how 177Lu-CD73 Ab RIT might also influence the tumor immune microenvironment.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.1
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.16.774557v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.16.774557v1?rss=1",
+  "title": "Metabolic Reprogramming via Plasma Membrane Depolarization Complements Paclitaxel-induced Cytotoxicity in Triple-Negative Breast Cancer Cells",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.16.774557v1?rss=1",
+  "abstract": "Bioelectric dysregulation is a relatively unexplored characteristic of cancer cells that may be leveraged to develop novel treatments. We have shown that changes in Vmem, the cellular membrane potential which is regulated by ion channels, can impact triple-negative breast cancer (TNBC) cell invasion and metastasis, and that membrane-depolarizing electroceuticals which inhibit potassium channels can reduce metastasis in mouse models. Here, we find that Vmem depolarization augments chemotherapy-induced cytotoxicity in TNBC cells, leading to decreased cell viability and invasion. We find that Vmem depolarization of TNBC cells induces mitochondrial membrane depolarization and reduction of ATP production, leading to reduced ribosome biogenesis, cell cycle arrest, and apoptosis. Overall, our results suggest that targeting Vmem may provide a novel strategy to target metabolically vulnerable chemo-resistant cells to reduce metastasis and recurrence in TNBC.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "",
+  "score": 0.97
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.15.774310v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.15.774310v1?rss=1",
+  "title": "DCAF7 Negatively Regulates DYRK1A Activity to Promote Cell-Cycle Progression",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.15.774310v1?rss=1",
+  "abstract": "Dual-specificity tyrosine-regulated kinase 1A (DYRK1A) promotes quiescence and negatively regulates cell-cycle entry through its phosphorylation of downstream effectors such as Cyclin D1, p27, p21, p53, and LIN52. DYRK1A is mutated in many cancers, and artificially increasing its expression slows cancer growth in some cases. DCAF7 has previously been shown to associate with DYRK1A and mediate DYRK1A's interaction with substrates. In this study, we identify DCAF7 as a direct modulator of DYRK1A kinase activity and function in the cell cycle. In vitro, we demonstrate that recombinantly expressed DCAF7 and DYRK1A bind directly and that DCAF7 inhibits DYRK1A phosphorylation of key cell-cycle regulators. We find that DCAF7 knockdown leads to a reduction in S phase entry, which can be rescued by DYRK1A inhibition. Finally, we establish that the cell-cycle effects of DCAF7 depletion are additive with CDK4/6 inhibition and combination treatment significantly impacts the growth of HR+/Her2- breast cancer cell lines. Our results suggest that inhibiting DYRK1A-DCAF7 association is a potential route to increase DYRK1A activity and may be beneficial for breast cancers with dysregulated CDK4/6 activity.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "",
+  "score": 1.03
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.15.774216v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.15.774216v1?rss=1",
+  "title": "Effects of Proton Dose and Linear Energy Transfer on Human Peripheral Blood Lymphocyte Viability",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.15.774216v1?rss=1",
+  "abstract": "Purpose: Radiation induced lymphopenia (RIL) has been associated with adverse clinical outcomes in patients treated with radiation therapy. Although proton therapy has the potential to reduce RIL risk, the impact of proton linear energy transfer (LET) is not well characterized. This study investigated the impact of proton dose and LET on human peripheral blood lymphocytes. Methods: Human peripheral blood mononuclear cells (PBMCs) were isolated from healthy donors and were irradiated using a specialized irradiation device that allowed for exposure to multiple combinations of proton dose (0.50 - 4.74 Gy) and LET (3.5 - 15.8 keV/um). Lymphocyte viability and apoptosis were assessed using Annexin V and propidium iodide staining and flow cytometry at 24 and 48 hours following irradiation. Orthovoltage photon irradiation was performed with PBMCs from a separate healthy donor group. Paired comparisons and linear mixed effects models were used to evaluate the association between LET and lymphocyte viability. Results: Lymphocyte control-normalized viability decreased with increasing dose, with greater reductions in viability after 48 hours. Comparisons between the lower and higher LET conditions at approximately matched doses showed mean reductions in viability of 2.1 (95% confidence interval (CI): 1.3-2.9) after 24 hours and 7.3 percentage points (95% CI: 6.2-8.5). After accounting for dose, increasing LET was significantly associated with reduced viability after 24 hours (p < 0.001) and 48 hours (p < 0.001). Conclusions: Increasing proton LET was associated with reduced lymphocyte control-normalized viability after accounting for dose. The findings highlight the potential significance of the consideration of LET when evaluating the biological effect of protons on lymphocytes. It also provides a foundation for the incorporation of LET-dependent lymphocyte responses into future RIL risk prediction models and treatment planning approaches.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "",
+  "score": 0.78
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.10.773016v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.10.773016v1?rss=1",
+  "title": "Cholinergic signaling promotes neuroendocrine features and tumorigenesis of small cell lung cancer",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.10.773016v1?rss=1",
+  "abstract": "Small cell lung cancer (SCLC) is an aggressive malignancy whose neuroendocrine plasticity contributes to therapy resistance and disease progression, yet the microenvironmental cues that govern this cellular state remain poorly understood. SCLC is thought to arise from pulmonary neuroendocrine cells, sensory cells that reside in rare, specialized clusters called neuroepithelial bodies (NEBs) in close contact with peripheral nerves. Neural regulation of tumor biology has emerged across several malignancies, but whether specific nerve populations shape tumor cell state remains unknown. We previously demonstrated that unilateral vagotomy of a genetically engineered mouse model dramatically suppressed SCLC development, implicating the vagus nerve in tumor initiation. Here we define the role of cholinergic vagal signaling in maintenance of the neuroendocrine (NE) phenotype and early SCLC malignant transformation, using in vivo models together with in vitro co-culture systems. Co-culture with cholinergic neurons drove a pronounced shift toward an NE cell state in SCLC cells at the transcriptional, protein, electrical, and morphological levels, while disrupting this axis in vivo shifted tumors away from this state. Histological analysis demonstrated that cholinergic fibers were enriched in larger NEBs and in those that transformed into early SCLC lesions. Pharmacological blockade of nicotinic signaling disrupted NEB architecture and suppressed tumor progression, whereas inhaled nicotine, a non-mutagenic nicotinic agonist, was sufficient to accelerate the transition of genetically primed PNECs into SCLC. Together, these findings identify nicotinic cholinergic signaling as a regulator of neuroendocrine cell state, linking neural input to both tumorigenesis and the neuroendocrine programs that define this disease.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "",
+  "score": 1.28
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.15.774156v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.15.774156v1?rss=1",
+  "title": "MGAT5-mediated N-glycan branching promotes prostate cancer progression",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.15.774156v1?rss=1",
+  "abstract": "Alterations in the tumour glycome, including the upregulation of complex tri- and tetra-antennary N-glycans, are closely linked to prostate cancer progression. However, the precise role of the key glycosyltransferase alpha-1,6-mannosylglycoprotein 6-beta-N-acetylglucosaminyltransferase (MGAT5) in driving lethal castration-resistant prostate cancer (CRPC) remains incompletely understood. Here, we investigate the clinical significance and functional role of MGAT5-mediated N-glycan branching in advanced prostate cancer. Using immunohistochemistry analysis of clinical samples, we show that MGAT5 is expressed in 95% of lethal CRPC tissues. Complementing these data, we demonstrate that core {beta}1,6 N-glycan branching is enriched in prostate cancer cell lines with acquired resistance to enzalutamide or chemotherapy. Knockdown of MGAT5 in prostate cancer cells reduces core {beta}1,6-branching and terminal sialylation, whereas overexpression of MGAT5 upregulates these modifications. When evaluated in an in vivo model, knockdown of MGAT5 significantly suppressed prostate tumour growth and metastasis, resulting in significantly prolonged survival times and a reduction in CD14 myeloid cell infiltration. Using proteomics, we show MGAT5-mediated N-glycan branching induces global proteomic remodelling to alter DNA replication pathways and the pro-inflammatory cell secretome. Finally, we show that pharmacological targeting of this axis with the small-molecule inhibitor PST3.1a reduces {beta}1,6-branched N-glycans in prostate cancer cells and suppresses prostate cancer growth in vitro, providing proof-of-principle data that targeting this glycan axis represents a promising therapeutic strategy for advanced prostate cancer.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "",
+  "score": 0.98
  }
 }
