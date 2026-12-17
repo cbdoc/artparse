@@ -28408,5 +28408,115 @@
   "date": "2026-12-16T00:00:00+00:00",
   "type": "",
   "score": 0.98
+ },
+ "https://www.nature.com/articles/s41419-026-09541-z": {
+  "guid": "https://www.nature.com/articles/s41419-026-09541-z",
+  "title": "Cisplatin-induced mitophagy via the PINK1-Parkin-OPTN axis enhances tumor cell immunogenicity and potentiates TIL-based immunotherapy in cervical cancer",
+  "link": "https://www.nature.com/articles/s41419-026-09541-z",
+  "abstract": "Advanced cervical cancer (CC) remains highly challenging to treat due to limited therapeutic options. Tumor-infiltrating lymphocyte (TIL)-based therapies have shown clinical benefits in many tumors; however, their efficacy in CC and strategies to enhance their clinical application remain unclear. This preclinical study investigated the therapeutic potential of TIL therapy in advanced CC, identified key factors affecting the efficacy of TIL treatment, and explored synergistic therapeutic strategies. Here, we demonstrate that TILs can be successfully expanded from most CC patients, showing effector memory phenotypes and potent cytotoxicity. TIL expansion efficiency correlated positively with CD8\u207a T cells, \u03b3\u03b4 T cells, and distinct populations including CD141\u207a and CD86\u207a M1-polarized macrophages. However, PDX and PDXO models revealed that TIL monotherapy produced highly heterogeneous antitumor effects, largely attributable to inter-patient variability in tumor cell immunogenicity. Notably, low-dose cisplatin pretreatment significantly enhanced tumor susceptibility to TIL therapy by upregulating chemokine expression, MHC molecules, and antigen presentation machinery, irrespective of intrinsic cisplatin sensitivity. Mechanistically, cisplatin augmented tumor immunogenicity by inducing autophagy and mitophagy through the PINK1-Parkin-OPTN axis, rather than by triggering classical immunogenic cell death, thereby promoting TIL recruitment and functional activation. In summary, low-dose cisplatin pretreatment enhances CC cell immunogenicity via mitophagy induction, thereby markedly potentiating TIL-based immunotherapy. These findings provide a strong preclinical rationale for combining cisplatin with TIL therapy as a promising treatment strategy for advanced cervical cancer.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-17T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.15
+ },
+ "https://www.nature.com/articles/s41598-026-84094-x": {
+  "guid": "https://www.nature.com/articles/s41598-026-84094-x",
+  "title": "Absolute PSA nadir and PSA90 in metastatic prostate cancer survival: a multicentre study across successive treatment lines",
+  "link": "https://www.nature.com/articles/s41598-026-84094-x",
+  "abstract": "Androgen deprivation therapy is the backbone of first-line systemic treatment for metastatic prostate cancer, and prostate-specific antigen (PSA) response is used routinely to judge treatment efficacy. Whether an absolute PSA nadir and an early relative decline carry the same information across successive treatment lines in metastatic prostate cancer is unresolved. We therefore studied 216 men contributing 676 treatment lines in a multicentre cohort at two clinical sites in Hong Kong. This multicentre retrospective study analysed a primary treatment-sequence database of Chinese patients with metastatic prostate cancer. Absolute first-line PSA nadir (\u2264\u20090.2 ng/mL) and early relative decline (PSA90 at 3 and 6 months) were evaluated for their associations with overall survival using time-varying Cox models as the primary analysis, supported by matched 3-, 6-, 9- and 12-month landmark analyses. Median follow-up was 83.9 months and 122 men died. The PSA90 association differed by disease state (interaction 0.41, 0.25\u20130.66; p\u2009&lt;\u20090.001): 0.44 (0.30\u20130.64) in castration-resistant and 1.08 (0.79\u20131.48) in hormone-sensitive lines. A first-line nadir of 0.2 ng/mL or less was associated with longer survival in both states (0.44, 0.27\u20130.69 in hormone-sensitive and 0.28, 0.15\u20130.53 in castration-resistant lines), whereas PSA90 at first line was not (1.33, 0.88\u20132.01). A low absolute nadir was associated with longer survival in both disease states, whereas the association with an early 90% relative decline differed by disease state. These findings suggest that the prognostic associations of these metrics vary across disease states and treatment lines.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-17T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.63
+ },
+ "https://www.nature.com/articles/s41392-026-03116-2": {
+  "guid": "https://www.nature.com/articles/s41392-026-03116-2",
+  "title": "Unlocking retinal degeneration protein 3 prognostic significance and translational impact across solid malignancies",
+  "link": "https://www.nature.com/articles/s41392-026-03116-2",
+  "abstract": "Retinal Degeneration Protein 3 (RD3) has a canonical role in photoreceptor homeostasis, yet its relevance to human cancer has remained undefined. Here, we present a pan\u2011cancer analysis across nine solid tumors, neuroblastoma, glioblastoma, head and neck squamous cell carcinoma, papillary thyroid cancer, colorectal cancer, pancreatic ductal adenocarcinoma, bladder cancer, endometrial cancer, and ovarian cancer, spanning 1655 patients profiled by quantitative immunohistochemistry and harmonized digital pathology. RD3 loss emerges as a conserved hallmark of aggressive disease, consistently associating with shorter overall, progression\u2011free, and recurrence\u2011free survival, and with unfavorable clinical features including advanced stage, metastasis, therapy resistance, progressive disease, and mortality. Multivariable Cox proportional hazards modeling identifies RD3 as an independent prognostic factor beyond established covariates, while subgroup analyses demonstrate robust signal in high\u2011risk contexts (e.g., MYCN\u2011amplified neuroblastoma, obese or elderly colorectal cancer, diabetes\u2011linked pancreatic cancer). Mechanistically, therapy pressure (chemotherapy/radiotherapy and targeted agents) is linked to de novo RD3 depletion, and our prior work implicates RD3 loss in immune evasion, aligning clinical trajectories with tumor\u2011intrinsic adaptation and tumor\u2011immune microenvironment remodeling. Collectively, these findings position RD3 as a cross\u2011tumor molecular sentinel with translational utility for risk stratification, adaptive therapy guidance, and disease monitoring. Prospective validation and mechanistic dissection of RD3\u2011dependent signaling and immune crosstalk may enable biomarker\u2011guided interventions and combination strategies that improve patient outcomes.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-17T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.96
+ },
+ "https://www.nature.com/articles/s41467-026-80715-1": {
+  "guid": "https://www.nature.com/articles/s41467-026-80715-1",
+  "title": "A lysosome\u2013NLRP3 axis restrains cGAS\u2013STING signaling under chemotherapy",
+  "link": "https://www.nature.com/articles/s41467-026-80715-1",
+  "abstract": "Chemotherapy can promote antitumor immunity in part through activation of the cGAS\u2013STING pathway, yet robust tumor-intrinsic interferon responses are often not achieved. The mechanisms that limit productive STING signaling under chemotherapy remain incompletely understood. Here we identify a previously unrecognized lysosome\u2013NLRP3 axis that constrains DNA damage-induced innate immune signaling. Chemotherapeutic agents trigger lysosomal membrane permeabilization and cathepsin B release, promoting a noncanonical function of NLRP3. NLRP3 engages TBK1 and impairs its productive interaction with STING, thereby attenuating IRF3 activation and type I interferon production. Genetic or pharmacological inhibition of NLRP3 restores STING signaling and enhances interferon responses under chemotherapeutic agents. These effects are supported in multiple in vivo models and patient-derived organoids. Together, these findings establish a tumor-intrinsic, damage-coupled immune checkpoint, with NLRP3 as a druggable target for restoring the immunogenicity of chemotherapy. Chemotherapy can promote antitumor immunity through cGAS\u2013STING signaling, but tumor-intrinsic interferon responses are often constrained. This study identifies lysosome associated NLRP3 activity as a regulator of STING signaling and explores NLRP3 inhibition as a strategy to enhance chemotherapy responses.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-17T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.74
+ },
+ "https://www.nature.com/articles/s41598-026-84753-z": {
+  "guid": "https://www.nature.com/articles/s41598-026-84753-z",
+  "title": "A combined computational and machine learning study of functionalized fullerenes for docking-score-based prioritization of cancer-related protein targets",
+  "link": "https://www.nature.com/articles/s41598-026-84753-z",
+  "abstract": "The identification of functional nanostructures with selective anticancer activity remains a major challenge due to the complexity of protein\u2013ligand interactions and the high cost of experimental screening. Fullerene derivatives (FDs) represent a unique class of nanomaterials capable of modulating multiple biological pathways; however, the systematic structure\u2013activity relationships governing their interactions with cancer-related proteins remain poorly understood. In this study, we integrate quantum chemical calculations, molecular docking, and machine learning to examine the binding behavior of a large set of functionalized fullerenes across 24 cancer-associated protein targets. Counter-propagation artificial neural network (CPANN) models were developed to predict docking-derived interaction scores and identify key molecular descriptors governing activity. Across individual targets, external-test Q\u00b2 values ranged from 0.30 to 0.90 for Model 1 (median 0.79) and from 0.32 to 0.93 for Model 2 (median 0.83). Polarizability, topological diameter, and optimal SMILES-based descriptors were consistently associated with the modelled docking-score profiles. Distinct functional-group classes exhibited different computational interaction patterns across the target panel, providing a basis for experimental prioritization. These findings provide an in silico framework for prioritizing fullerene derivatives for subsequent target-specific experimental evaluation.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-17T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.34
+ },
+ "https://www.nature.com/articles/s44355-026-00090-y": {
+  "guid": "https://www.nature.com/articles/s44355-026-00090-y",
+  "title": "Oral budesonide for the treatment of immune checkpoint inhibitor-mediated hepatobiliary toxicities: a case series",
+  "link": "https://www.nature.com/articles/s44355-026-00090-y",
+  "abstract": "Immune-mediated hepatobiliary toxicity (IMH) is an adverse event associated with immune checkpoint inhibitors (ICIs). Current guidelines recommend systemic corticosteroids&nbsp;for clinically significant cases of IMH. Budesonide is an oral glucocorticoid with minimal systemic bioavailability and could serve as an alternative treatment for IMH. This case series was compiled through retrolective review of a patient cohort with various cancers who developed IMH. Patients received budesonide 9\u2009mg/day as either initial therapy or after conversion from systemic corticosteroids. 21 patients received budesonide as the initial therapy for IMH treatment. 19 patients (91%) achieved biochemical remission, defined as ALT\u2009\u226440\u2009U/L, within 60 days. 14 patients were converted from systemic steroids to budesonide; 13 (93%) achieved biochemical remission within 60 days. No patient experienced adverse effects attributable to budesonide. Oral budesonide&nbsp;is well tolerated&nbsp;and can be offered as an alternative option to treat IMH.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-17T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.15
+ },
+ "https://www.nature.com/articles/s44355-026-00095-7": {
+  "guid": "https://www.nature.com/articles/s44355-026-00095-7",
+  "title": "New tools for risk stratification and early diagnosis of pancreatic cancer in high-risk settings",
+  "link": "https://www.nature.com/articles/s44355-026-00095-7",
+  "abstract": "Pancreatic cancer surveillance is limited by imperfect identification of individuals and precursor lesions at highest risk, causing missed cancers and overtreatment. We review surveillance of high-risk individuals and intraductal papillary mucinous neoplasms and evaluate emerging tools: advanced imaging, AI-assisted endoscopic ultrasound, blood and cyst-fluid biomarkers, multi-omics, and electronic health records. We propose a dynamic, multimodal framework integrating longitudinal data for individualized risk assessment and earlier detection.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-17T00:00:00+00:00",
+  "type": "Review",
+  "score": 0.93
+ },
+ "https://www.nature.com/articles/s41598-026-84787-3": {
+  "guid": "https://www.nature.com/articles/s41598-026-84787-3",
+  "title": "MBEC-Net: multiscale boundary-enhanced and context-aware network for polyp segmentation",
+  "link": "https://www.nature.com/articles/s41598-026-84787-3",
+  "abstract": "Accurate polyp segmentation is crucial for early diagnosis and prevention of colorectal cancer in clinical practice. Nevertheless, existing segmentation methods are limited by insufficient global context modeling, inadequate multiscale feature fusion, and ineffective boundary detail preservation. These issues reduce segmentation accuracy for small lesions, diverse morphologies, and low-contrast polyps. To overcome these challenges, we propose MBEC-Net, a polyp image segmentation network based on multiscale boundary enhancement and contextual awareness. Specifically, the network employs a pyramid vision transformer as the encoder and integrates four key modules in the decoder: progressive edge enhancement module, gated multiscale attention module, Bi-directional Matrix Sequence Enhancement Module, and edge-enhanced upsampling module. These modules counteract boundary blurring owing to downsampling, facilitate adaptive cross-level feature fusion, strengthen long-range dependency modeling, and restore high-resolution detail during decoding. Extensive experiments on five colon polyp datasets demonstrate the effectiveness of the proposed method.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-17T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.56
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.10.772814v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.10.772814v1?rss=1",
+  "title": "Pan-lung cancer analysis using guided multi-omics factor analysis reveals cross-histology and within histology heterogeneity",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.10.772814v1?rss=1",
+  "abstract": "Histological classification guides lung cancer diagnosis and treatment but does not fully capture molecular heterogeneity within and across histologies. We analyzed genomic and transcriptomic tumor profiles alongside real-world clinical, treatment, and survival data from 3,353 patients with lung adenocarcinoma, squamous cell carcinoma, or small cell lung cancer, with independent evaluation in 1,226 additional patients. Gene-set-guided multi-omics factor analysis identified biological programs shared across histologies while resolving heterogeneity within them. A neuroendocrine-high program, marked by high proliferation and an immune-cold microenvironment, encompassed nearly all small cell tumors but extended into subsets of the other histologies, and was associated with shorter survival. Conversely, a tertiary-lymphoid-structure-like immune program was associated with longer survival across all three histologies. Both remained prognostic after adjustment for clinical characteristics, immune composition, and treatment, and both were reproduced in the independent cohort. These findings identify clinically relevant molecular programs that cross histological boundaries and support molecular stratification as a complement to histology.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "",
+  "score": 1.07
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.13.773601v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.13.773601v1?rss=1",
+  "title": "Tissue Niches Adapt Throughout PDAC Carcinogenesis and Undergo Systemic Remodeling following Genetic KRAS Inactivation and Pharmacologic RAS inhibition",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.13.773601v1?rss=1",
+  "abstract": "Oncogenic KRAS drives pancreatic cancer progression by regulating both tumor-intrinsic signaling and the surrounding tumor microenvironment. Although pharmacologic RAS inhibitors have shown therapeutic promise, whether they recapitulate the established microenvironmental effects of genetic KRAS inactivation remains unclear. Here, we generated a single cell RNA sequencing atlas of 303,045 cells from 32 mice spanning all stages of pancreatic carcinogenesis, from healthy pancreas through premalignant pancreatic intraepithelial neoplasia (PanIN), pancreatic cancer, and metastasis, with genetic and pharmacologic RAS pathway perturbations. We identified distinct fibroblast and macrophage transcriptional programs associated with disease progression and examined their responses to epithelial-specific KRAS inactivation or systemic RAS inhibition. Both interventions increased the abundance of interferon-activated Ccr2+ macrophages but induced divergent fibroblast responses. Genetic KRAS inactivation promoted quiescent fibroblast programs, whereas pharmacologic RAS inhibition largely preserved PanIN-associated fibroblast states while expanding a biosynthesis program characterized by increased ribosome biogenesis and translation. Projection of pancreas-derived transcriptional programs onto matched distant tissues revealed this biosynthesis program was similarly enriched in lung fibroblasts following RAS inhibition, suggesting systemic stromal remodeling. Finally, analysis of metastatic lungs treated with the RAS inhibitor followed by withdrawal of treatment revealed increased tumor cell growth-associated transcriptional programs, including MYC and E2F targets, despite no evidence of restored KRAS activity, alongside expansion of inflammatory and myofibroblast programs. Together, these findings indicate that whereas pharmacologic RAS inhibition preserves PanIN-associated fibroblast states and promotes systemic stromal remodeling, genetic KRAS inactivation induces a fibroblast quiescence program. These results suggest that systemic microenvironmental responses to RAS-targeted therapies may contribute to tumor adaptation following therapeutic withdrawal, with potential implications for resistance. This study also provides a resource for investigating microenvironmental signaling following RAS perturbations throughout PDAC carcinogenesis.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "",
+  "score": 2.26
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.10.772671v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.10.772671v1?rss=1",
+  "title": "Longitudinal cell-free DNA sequencing reveals persistent platinum mutational signatures in normal cells after chemotherapy and evidence of APOBEC mutagenesis",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.10.772671v1?rss=1",
+  "abstract": "Background Genotoxic chemotherapies such as 5-fluorouracil (5-FU) and oxaliplatin act through DNA damage, yet their mutational consequences in normal tissues remain little studied, and in vivo evidence remains limited to small, invasively sampled cohorts. Cell-free DNA (cfDNA) in cancer patients comprises both circulating tumor DNA (ctDNA) and cfDNA derived from normal, predominantly hematopoietic, cells, offering a noninvasive route to studying chemotherapy-induced mutagenesis in both compartments over time. Here, we investigated whether such mutational processes can be characterized directly from longitudinal plasma cfDNA. Methods We analyzed mismatches from 1,230 plasma cfDNA whole-genome sequences (28X median coverage) collected before surgery, during adjuvant chemotherapy, and over three years of follow-up from 144 stage III colorectal cancer patients, 88% of whom received adjuvant chemotherapy (5-FU with or without oxaliplatin). Paired-read consensus calling (Pairbase), patient-specific germline subtraction, and strict quality filtering reduced the mismatch rate 71-fold, yielding high-confidence mismatch profiles for mutational signature extraction. Mixed-effects models tested associations between signature activity and chemotherapy exposure, ctDNA fraction, their interaction, age, and sex. Time-series analyses compared therapy-exposed and therapy-naive patients over follow-up, using ctDNA-negative samples from relapse-free patients to isolate the normal-cell compartment. Results In ctDNA, chemotherapy exposure was associated with enrichment of the 5-FU signature SBS17b and the platinum-associated double-base signature DBS5, both scaling with ctDNA fraction in therapy-exposed samples only (interaction q = 1.1 x 10-8). In normal cell-derived cfDNA, chemotherapy exposure was associated with platinum-associated substitutions (SBS35 and DBS5-like CT>AM doublets) that remained elevated 30-36 months after surgery, more than two years after therapy. Unexpectedly, chemotherapy exposure was also associated with APOBEC-related signatures (SBS2 and DBS11-like; q < 3 x 10-6) independently of ctDNA fraction, detectable 12-24 months after surgery in a subset of patients. Conclusions Chemotherapy-associated mutational processes can be captured noninvasively and in vivo from plasma cfDNA, in both tumor and normal cells, using standard whole-genome sequencing data. Platinum-associated signatures persist for years in normal cells after therapy, and chemotherapy may additionally trigger APOBEC activity. These findings broaden our understanding of how chemotherapy shapes normal cell genomes and identify a treatment-dependent background relevant to interpreting mutation-based liquid biopsies.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "",
+  "score": 1.18
  }
 }
