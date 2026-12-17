@@ -28518,5 +28518,155 @@
   "date": "2026-12-16T00:00:00+00:00",
   "type": "",
   "score": 1.18
+ },
+ "https://www.nature.com/articles/s43018-026-01277-1": {
+  "guid": "https://www.nature.com/articles/s43018-026-01277-1",
+  "title": "Pancreatic cancer cachexia is mediated by PTHrP-driven disruption of adipose de novo lipogenesis",
+  "link": "https://www.nature.com/articles/s43018-026-01277-1",
+  "abstract": "Patients with pancreatic cancer have the highest rates and most severe forms of cancer cachexia, but its underlying mechanisms remain poorly understood and therapeutically intractable. Parathyroid hormone-related protein (PTHrP) has been clinically implicated in cachexia, with circulating levels correlating with increased weight loss in patients with pancreatic ductal adenocarcinoma (PDAC). Here, we show that tumor cell PTHrP is elevated in patients with cachectic PDAC and use mouse models to functionally demonstrate that the loss of PTHrP blocks cachectic wasting, dramatically extending overall survival. The re-expression of PTHrP in lowly cachectic models is sufficient to induce wasting and reduce survival, which is reversed by the conditional deletion of the PTHrP receptor, Pth1r, in adipocytes. Mechanistically, tumor-derived PTHrP suppresses de novo lipogenesis (DNL) in adipocytes, rewiring adipose tissue metabolism to promote wasting. Lastly, the pharmacological disruption of the PTHrP\u2013PTH1R\u2013DNL signaling axis by anti-PTHrP therapy or DNL restoration therapy abrogates wasting, highlighting that a targeted disruption of tumor\u2013adipose crosstalk is effective at limiting cachexia. Bhalerao et al. show in preclinical models that PTHrP secreted by pancreatic ductal adenocarcinoma cells activates adipocyte PTH1R, leading to cancer-associated adipose wasting through the suppression of de novo lipogenesis.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.27
+ },
+ "https://www.nature.com/articles/s41420-026-03516-x": {
+  "guid": "https://www.nature.com/articles/s41420-026-03516-x",
+  "title": "Cancer cell-intrinsic MELK promotes chemoimmunotherapy resistance through driving pro-tumorigenic transformation of TAMs in gastric cancer",
+  "link": "https://www.nature.com/articles/s41420-026-03516-x",
+  "abstract": "Gastric cancer (GC) remains a major global health challenge, with a high probability of resistance to both chemotherapy and immunotherapy, necessitating predictive biomarkers and intervention targets. Our previous study has shown that maternal embryonic leucine zipper kinase (MELK) plays a critical role in GC progression, yet its contribution to chemoimmunotherapy resistance remains poorly understood. Analysis of clinical specimens from 78 GC patients receiving chemoimmunotherapy revealed that elevated MELK expression is associated with treatment resistance, high infiltration of tumor-associated macrophages (TAMs), and poor prognosis. Bioinformatic analysis, clinical sample detection and in vitro as well as in vivo functional assays demonstrated that cancer cell-intrinsic MELK promotes chemoimmunotherapy resistance by mediating the interaction between GC cells and TAMs. Mechanistic investigation revealed that MELK promotes CSF1 secretion through promoting the di-methylation of histone H3 at lysine 36 (H3K36me2) by phosphorylating histone methyltransferase NSD2 at T444, thereby activating the downstream transcription of CSF1. Moreover, GC cell-derived CSF1 converts and polarizes macrophages to a tumor-promoting phenotype by activating the JAK2/STAT3 signaling pathway. Notably, the inhibitor OTS167 (targeting MELK) potentiates the efficacy of chemoimmunotherapy and results in a significantly greater reduction in tumor burden through inhibiting tumor-promoting polarization of macrophages and restoring the function of CD8+ T cells. Our study supports MELK as a critical driver of chemoimmunotherapy resistance and proposes a potential biomarker and therapeutic target for GC treatment.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-17T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.7
+ },
+ "https://www.nature.com/articles/s41698-026-01801-7": {
+  "guid": "https://www.nature.com/articles/s41698-026-01801-7",
+  "title": "Spatial multi-omics reveals tumor\u2013immune ecosystems driving immunotherapy resistance in PDAC",
+  "link": "https://www.nature.com/articles/s41698-026-01801-7",
+  "abstract": "Pancreatic ductal adenocarcinoma (PDAC) remains largely refractory to immunotherapy due to a highly organized immunosuppressive tumor microenvironment. Advanced single-cell and spatial multi-omics reveal how malignant, stromal and immune cells establish spatial niches that drive immune exclusion and therapeutic resistance. Mapping these ecosystems uncovers actionable vulnerabilities and provides a framework for disrupting immunosuppressive barriers, restoring anti-tumor immunity, and developing biomarker-driven, precision immunotherapeutic strategies for patients with PDAC.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-17T00:00:00+00:00",
+  "type": "Review",
+  "score": 1.92
+ },
+ "https://www.nature.com/articles/s41375-026-03198-5": {
+  "guid": "https://www.nature.com/articles/s41375-026-03198-5",
+  "title": "Decitabine-induced CD38 upregulation augments daratumumab activity in xenograft T-cell acute lymphoblastic leukemia",
+  "link": "https://www.nature.com/articles/s41375-026-03198-5",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-17T00:00:00+00:00",
+  "type": "Letter",
+  "score": 0.8
+ },
+ "https://www.nature.com/articles/s41375-026-03208-6": {
+  "guid": "https://www.nature.com/articles/s41375-026-03208-6",
+  "title": "A novel CREBBP/p300 activator, YF2, enhances cytotoxic and immune-mediated responses in B-cell lymphoma",
+  "link": "https://www.nature.com/articles/s41375-026-03208-6",
+  "abstract": "Germinal center B-cell lymphomas frequently exhibit monoallelic loss-of-function mutations in the histone acetyltransferases CREBBP and p300, which disrupt normal germinal center biology, promote immune evasion, and contribute to lymphoma development. This study evaluates YF2, a histone acetyltransferase activator that enhances CREBBP/p300 activity, as a potential therapeutic approach for B-cell lymphoma. YF2 interacts with the CREBBP/p300 bromodomain and is associated with increased auto-acetylation and enzymatic activity. It also reduces the viability of B-cell lymphoma cell lines, with enhanced activity observed in CREBBP/EP300-altered models. Additionally, YF2 increases the acetylation of key CREBBP/p300 substrates, including H3K27, p53, and BCL6, and is associated with increased apoptotic features and altered B-cell differentiation programs. YF2 is well tolerated in vivo and extends survival in both cell line- and patient-derived xenograft mouse models. Moreover, YF2 exposure upregulates antigen presentation markers and reshapes the immune microenvironment and is associated with enhanced responses to immune checkpoint blockade in preclinical models. Taken together, these findings support pharmacologic activation of CREBBP/p300 with YF2 as a potential therapeutic approach for B-cell lymphoma.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-17T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.08
+ },
+ "https://www.nature.com/articles/s41467-026-79956-x": {
+  "guid": "https://www.nature.com/articles/s41467-026-79956-x",
+  "title": "Pembrolizumab and lenvatinib in aggressive variant or neuroendocrine prostate cancer: a phase II trial",
+  "link": "https://www.nature.com/articles/s41467-026-79956-x",
+  "abstract": "A multicenter single arm phase II trial of lenvatinib and pembrolizumab was conducted in aggressive variant or neuroendocrine prostate cancer (AVPC/NEPC) [NCT04848337] Eligibility included males with AVPC/NEPC. Normal marrow, renal and liver function were required. Primary endpoint was 6-month progression free survival (PFS), secondary endpoints included safety, overall survival (OS), objective response rate and duration of response. Treatment was a combination of lenvatinib orally daily at a starting dose of 20\u2009mg daily and intravenous pembrolizumab 200\u2009mg every 21 days. 45 pretreated patients were enrolled. 30 (67%) had small cell/NEPC. 18 (40%) patients had liver metastases. 39 (87%) received prior chemotherapy. 28 (62%) received prior platinum-based therapy. 5 patients had grade 3 or 4 immune related adverse events. Of 40 response evaluable patients 10 (25%) had a partial response; 16 patients (40%) were progression free at 6 months, and the prespecified primary endpoint was met. The median PFS and overall survival (OS) were 4.0 (95% confidence interval 3.1-6.7 months) and 8.0 (95% confidence interval 5.9-12.3 months) months respectively. Lenvatinib and pembrolizumab demonstrated safety and efficacy in a previously treated patient population with no approved therapeutic options. Immune checkpoint therapy has demonstrated limited activity in patients with neuroendocrine prostate cancer (NEPC) and aggressive variant castration-resistant prostate cancer. Here the authors report the results of a phase II trial of anti-PD1 pembrolizumab and the multitargeted tyrosine kinase inhibitor lenvatinib in patients with aggressive variant or NEPC.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-17T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.18
+ },
+ "https://www.nature.com/articles/s41423-026-01502-y": {
+  "guid": "https://www.nature.com/articles/s41423-026-01502-y",
+  "title": "Toward dynamic precision immunotherapy: from immune vulnerability to adaptive cancer Treatment",
+  "link": "https://www.nature.com/articles/s41423-026-01502-y",
+  "abstract": "Immune checkpoint inhibitors (ICIs) have been used to treat cancer; however, their durable benefit remains limited to a subset of patients. This heterogeneity reflects the evolving interplay among tumor evolution, immune remodeling, spatial tissue organization, therapeutic pressure, and host-specific factors. Current precision immunotherapy strategies rely predominantly on baseline biomarkers and fixed treatment regimens, which incompletely capture changes in antigenicity, antigen presentation, immune cell states, stromal and myeloid barriers, and adaptive immune escape during treatment. Dynamic precision immunotherapy is proposed as a framework for aligning treatment with the mechanisms that limit immune-mediated tumor control at a particular biological stage. Therapeutic strategies beyond conventional checkpoint blockade can repair distinct disruptions in the cancer-immunity cycle. Their effectiveness, however, depends not only on the mechanistic rationale but also on whether the targeted pathway represents the dominant resistance mechanism in the relevant cellular, spatial, and temporal context. Similarly, biological complementarity does not guarantee clinical synergy because drug selection, dose, sequence, timing, pharmacodynamic overlap, and toxicity collectively determine the net clinical benefit. Longitudinal immune profiling may integrate genomic and transcriptomic features, cellular states, spatial immune architecture, circulating tumor DNA (ctDNA), peripheral immune trajectories, and host ecological factors. When coupled with interpretable multimodal models, these measurements may support patient selection, early pharmacodynamic assessment, resistance detection, treatment adaptation, and longitudinal benefit\u2013risk management. Clinical translation will nevertheless require standardized assays, prospectively defined intervention thresholds, externally validated models, and trials demonstrating that biomarker-guided adaptation improves patient outcomes. Dynamic precision immunotherapy therefore extends precision medicine beyond delivering the right treatment to the right patient by seeking to deliver the right intervention at the right biological time.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-17T00:00:00+00:00",
+  "type": "Review Article",
+  "score": 1.42
+ },
+ "https://www.nature.com/articles/s41598-026-84336-y": {
+  "guid": "https://www.nature.com/articles/s41598-026-84336-y",
+  "title": "Chimeric antigen receptor T-cell therapy for acute myeloid leukemia: A systematic review and meta-analysis",
+  "link": "https://www.nature.com/articles/s41598-026-84336-y",
+  "abstract": "Chimeric antigen receptor (CAR) T-cell therapy has shown promising activity in B-cell malignancies, but its role in acute myeloid leukemia (AML) remains uncertain. This systematic review and meta-analysis evaluated the efficacy and safety of CAR T-cell therapy in relapsed or refractory (R/R) AML. PubMed, Cochrane CENTRAL, EMBASE, ClinicalTrials.gov, and Scopus were searched. Random-effects meta-analyses were performed. Twenty-three studies involving 174 patients were included. The pooled complete response rate was 68% (95% CI: 0.52, 0.84), and the overall response rate was 73% (95% CI: 0.57, 0.86). Partial response was close to zero (95% CI: 0.00, 0.08). Relapse occurred in 41% of patients (95% CI: 0.25, 0.58), and overall survival was 59% (95% CI: 0.41, 0.77). CAR T-cell persistence was reported in 97% of patients, while 40% subsequently underwent hematopoietic stem cell transplantation. Toxicities were common, with myelosuppression and cytokine release syndrome occurring in 95% and 91% of patients, respectively; immune effector cell-associated neurotoxicity syndrome occurred in 5%. CAR T-cell therapy exhibits modest early-phase activity in AML, though outcomes remain limited by high relapse rates and substantial toxicity.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-17T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.81
+ },
+ "https://www.nature.com/articles/s41592-026-03373-7": {
+  "guid": "https://www.nature.com/articles/s41592-026-03373-7",
+  "title": "Diploid donor-specific assembly enhances somatic structural variant detection in cancer genomes",
+  "link": "https://www.nature.com/articles/s41592-026-03373-7",
+  "abstract": "Somatic structural variants (SVs) play a crucial role in tumor development and evolution, yet their identification remains challenging, partly due to limitations in current reference genomes. Here we present a systematic evaluation of diploid donor-specific assemblies (DSAs)\u2014generated based on hybrid long-read sequencing data\u2014as the reference genome for detecting somatic SVs. We analyzed six tumor-normal cell line pairs, using the EchoSV tool we developed to consolidate haplotype-based SVs into a single DSA-based set and to compare SVs across reference genomes. Across Illumina, PacBio HiFi and Oxford Nanopore Technologies data, DSA-based analysis improved read-mapping quality, identified at least 20% more SVs compared to GRCh38 and CHM13 and reduced germline artifacts. Most DSA-specific SVs were isolated deletions or insertions in repetitive elements, especially in satellite regions, where GRCh38/CHM13 often provided poor mapping context. These results highlight the value of integrating diploid DSAs into somatic SV analysis. Compared to conventional human reference genomes such as GRCh38 and CHM13, analysis of cancer genomes based on diploid donor-specific assemblies and using the EchoSV tool improves the detection of somatic structural variants.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-17T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.0
+ },
+ "https://www.nature.com/articles/s44341-026-00062-6": {
+  "guid": "https://www.nature.com/articles/s44341-026-00062-6",
+  "title": "Integrating Brillouin imaging and micro-cosmpression testing for multiscale analysis of tumor model mechanics",
+  "link": "https://www.nature.com/articles/s44341-026-00062-6",
+  "abstract": "Cancer progression and therapeutic resistance are influenced by tumour biomechanics. Despite advances in molecular profiling, tumour\u2019s mechanical characterization remains underutilized. Here we evaluate non-contact Brillouin imaging and micro-compression testing as complementary tools for characterization of 3D tumour models. By bringing together existing studies and clarifying key methodology of both methods, this review advances the field toward reliable tumour model profiling and precision oncology for rapid prediction of therapeutic responses.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-17T00:00:00+00:00",
+  "type": "Review",
+  "score": 0.85
+ },
+ "https://www.nature.com/articles/s43246-026-01438-w": {
+  "guid": "https://www.nature.com/articles/s43246-026-01438-w",
+  "title": "A gel-top model for characterizing mesenchymal features of glioblastoma cells",
+  "link": "https://www.nature.com/articles/s43246-026-01438-w",
+  "abstract": "Glioblastoma (GBM) remains one of the most aggressive adult cancers, with limited treatment options due to an incomplete understanding of its biology. GBM exhibits different transcriptional subtypes, among which the mesenchymal variant (mGBM) is especially invasive and associated with poor outcomes. To better model this behavior, we present a gel-top culture system in which GBM cells display mesenchymal characteristics, including distinct transcriptomic signatures, invasive behavior, altered morphology, and cytoskeletal organization. Co-culturing GBM cells with microglia in this system showed enhanced microglial recruitment and interaction, effectively recapitulating features of the mGBM tumor microenvironment that traditional 2D culture does not capture. Using this model, we identified casein kinase 2 (CK2) as a targetable regulator of mGBM phenotypes. Inhibiting CK2 reduced mesenchymal signatures in GBM cells, indicating its potential as a therapeutic target. Overall, the gel-top model reproduces key aspects of mGBM and offers a valuable platform for studying its biology and uncovering new treatment strategies.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-17T00:00:00+00:00",
+  "type": "Article",
+  "score": 2.09
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.15.774210v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.15.774210v1?rss=1",
+  "title": "Spatial multi-omics reveals a spatial-temporal maturation model of cancer nests and stratifies clinical outcomes in triple-negative breast cancer",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.15.774210v1?rss=1",
+  "abstract": "Background: Triple-negative breast cancer (TNBC) shows spatial and molecular heterogeneity. Conventional clinical staging fails to capture micro-architectural heterogeneity, and the mechanisms underlying the frequent divergence between pathological complete response (pCR) and disease-free survival (DFS) remain unclear. We built a spatial-temporal maturation model to explain this heterogeneity. Methods: We combined bulk transcriptomics, single-cell RNA sequencing, spatial transcriptomics, and immunohistochemistry. We built a cancer nest maturation model to define distinct tumor functional states and derived a four-group classification from this model. ILF2 marked structural maturity and MIF marked immune maturity. These two axes stratified patients into four groups. We used this four-group classification to validate our model, examined whether the classification was independent of TNM staging, and evaluated its predictive value for recurrence dynamics. Results: We identified a spatial-temporal maturation trajectory for cancer nests, which was supported by the ILF2/MIF four-group classification and CAF-associated features. The central region of nascent cancer nests represents an ILF2-high proliferative core with an immune-desert phenotype. Mature peripheral regions become ILF2-low and acquire stromal MIF alongside immune exhaustion features. The ILF2/MIF classifier stratified patients according to pCR status and DFS, independently of T and N staging. Notably, the HH group had the most favorable overall prognosis, whereas the LH group exhibited the poorest prognosis and a delayed, late-recurrence pattern. This model also explains the \"seed and soil\" paradox: LL group had high metastatic potential but lacked the MIF shield, making them more vulnerable to immune clearance. Finally, the six TNBC subtypes may represent distinct functional niches along this maturation continuum. Conclusions: We propose a cancer nest maturation model where ILF2 and MIF define structural and immune maturation states. Collectively, our findings establish a spatial-temporal maturation framework that reinterprets pCR-DFS decoupling through an ecological lens, with the ILF2/MIF axis serving as a clinically tractable readout for this ecological program in TNBC.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-17T00:00:00+00:00",
+  "type": "",
+  "score": 0.83
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.15.774148v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.15.774148v1?rss=1",
+  "title": "P2X7R promotes solid tumor growth and immune evasion through PS externalization and macrophage polarization",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.15.774148v1?rss=1",
+  "abstract": "Phosphatidylserine (PS), an anionic phospholipid typically restricted to the inner leaflet of the plasma membrane, becomes externalized on cancer cells in the tumor microenvironment (TME), promoting immune evasion and tumor progression. Previous studies investigating scramblases TMEM16F and Xkr8 on tumor cells implicated both Ca2+- and caspase-mediated mechanisms in tumor PS externalization and immunosuppression. Purinergic receptor P2X7 (P2X7R), a non-selective ion channel activated by extracellular ATP, can externalize PS via scramblase Xk. Here, we show that E0771 breast cancer cells externalize PS in the presence of high-concentration extracellular ATP. Knockout (KO) of P2X7R in E0771 cells diminished ATP-mediated PS externalization, while TMEM16F KO did not, suggesting the ATP/P2X7R/Xk mechanism is Ca2+-mediated PS externalization-independent. P2X7R KO EO771 and MC38 tumors exhibited reduced growth and metastasis in C57BL/6J mice. This was also seen when EO771 tumors were treated with the P2X7R antagonist AZD9056. Immunodeficient NOD/SCID and Rag1 KO mice showed reduced tumor growth with EO771 P2X7R KO. Strikingly, the tumor-suppressive effect of P2X7R KO was reversed in GM-CSF KO mice, whereby P2X7R KO tumors grew larger than EO771 WT, suggesting that the contribution of tumor cell P2X7R to tumor progression is dependent on host immune context. Single-cell RNA sequencing and flow cytometry on EO771 tumors revealed an M1-like macrophage polarization in P2X7R KO tumors. Moreover, GM-CSF KO mice showed enhanced M2-like macrophage polarization in EO771 P2X7R KO tumors. Together, these results reveal a novel tumor-promoting mechanism where the ATP/P2X7R/Xk pathway externalizes PS on tumor cells and polarizes macrophages towards an immunosuppressive M2-like phenotype.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-17T00:00:00+00:00",
+  "type": "",
+  "score": 1.36
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.11.772805v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.11.772805v1?rss=1",
+  "title": "A lysosome-to-mitochondria calcium signaling axis controls mitochondrial transport and cancer cell invasion",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.11.772805v1?rss=1",
+  "abstract": "The phosphatidylinositol 3-kinase (PI3K) pathway is frequently hyperactivated in cancer and represents a major therapeutic target. However, PI3K inhibition can paradoxically enhance tumor cell invasion, partly through redistribution of mitochondria toward the cell periphery. The mechanisms linking oncogenic signaling to mitochondrial positioning remain poorly understood. Here, we show that PI3K inhibition induces mitochondrial dispersal and enhances invasion across multiple cancer cell types, whereas restoration of perinuclear mitochondrial clustering suppresses this phenotype. Mechanistically, we identify a lysosome-to-mitochondria signaling axis that controls mitochondrial transport through calcium-dependent regulation of the Miro-kinesin machinery. PI3K-hyperactive cancer cells accumulate calcium within perinuclear lysosomes and release it locally, controlling the localization of mitochondria. We demonstrate that disrupting lysosomal calcium release, abolishing the calcium sensitivity of mitochondrial Miro proteins, or preventing Miro-mediated inhibition of mitochondria-bound kinesin each independently relieves transport inhibition and restores anterograde mitochondrial trafficking. Together, these findings identify the lysosome-to-mitochondria signaling axis as a key regulator of mitochondrial positioning downstream of PI3K signaling and reveal intracellular transport regulation as a potential therapeutic vulnerability in cancer. Finally, we demonstrate transforming this vulnerability into a therapeutic opportunity through extrinsic control of mitochondrial localization, providing a potential route to mitigating the unintended side-effect of PI3K-inhibiting antineoplastic drugs.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-17T00:00:00+00:00",
+  "type": "",
+  "score": 1.55
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.10.773155v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.10.773155v1?rss=1",
+  "title": "A single episode of F. nucleatum bacteremia generates colorectal tumor colonization and increases tumor growth.",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.10.773155v1?rss=1",
+  "abstract": "The second leading cause of cancer-related death in the United States and worldwide is colorectal cancer (CRC). While the overall incidence of CRC is declining, the incidence in populations younger than 50 years of age is rising. Younger individuals are currently also being diagnosed with more advanced stages of disease. These observations indicate a potential shift in environmental factors that promote tumorigenesis or tumor progression. Of note, the opportunistic pathogen F. nucleatum is associated with tumor recurrence and worse overall outcomes in CRC patients. In murine models of CRC, intratumoral injection of F. nucleatum promotes tumor progression. Interestingly, in addition to CRC and other gastrointestinal proximal cancers, F. nucleatum has been detected in tumors from breast, cervical, prostate, and ovarian cancer patients, indicating a potential hematogenous route of F. nucleatum inoculation. In support of this possibility, intravenous injection of F. nucleatum into tumor-bearing mice results in acute tumor colonization. In the current study, we show that a single delivery of F. nucleatum into the blood of multiple mouse models leads to extended tumor colonization. This colonization is associated with increased tumor growth rates in a CRC mouse model but not in a glioblastoma model, indicating potential differences in F. nucleatum regulation of tumor-intrinsic signaling pathways. This work highlights a potential role for tumor microbiome-modulating factors in the current rise in early-onset CRC and supports development of F. nucleatum-targeted therapies for augmentation of current cancer treatment approaches.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-16T00:00:00+00:00",
+  "type": "",
+  "score": 1.01
  }
 }
