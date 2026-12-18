@@ -29088,5 +29088,145 @@
   "date": "2026-12-18T00:00:00+00:00",
   "type": "Article",
   "score": 0.83
+ },
+ "https://www.nature.com/articles/s41571-026-01248-6": {
+  "guid": "https://www.nature.com/articles/s41571-026-01248-6",
+  "title": "SYNSTAR01 \u2014 EGFR-targeted ADC SYS6010 shines bright in TKI-pretreated EGFR-mutant NSCLC",
+  "link": "https://www.nature.com/articles/s41571-026-01248-6",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-18T00:00:00+00:00",
+  "type": "Research Highlight",
+  "score": 1.98
+ },
+ "https://www.nature.com/articles/s43856-026-02038-y": {
+  "guid": "https://www.nature.com/articles/s43856-026-02038-y",
+  "title": "Combining circulating IL-8\u207a na\u00efve T cells and CT imaging improves thymoma diagnosis",
+  "link": "https://www.nature.com/articles/s43856-026-02038-y",
+  "abstract": "Thymomas can resemble other anterior mediastinal lesions on computed tomography, which can lead to unnecessary invasive procedures. We assess whether circulating interleukin-8&nbsp;(IL-8)-positive na\u00efve T cells improve thymoma classification when used alone or with computed tomography. In this prospective multicenter diagnostic study, 310 consecutive adults with anterior mediastinal masses were recruited at four hospitals in China between May 2023 and October 2024, and 296 were included in the final analysis (median age, 53 years; 56.4% female). Circulating IL-8-positive CD4-positive and CD8-positive na\u00efve T cells were quantified by flow cytometry. Diagnostic performance was assessed against histopathology using receiver operating characteristic analysis, logistic regression, and bootstrap internal validation. Here we show that 152 of 296 participants have thymoma. IL-8-positive na\u00efve T-cell proportions are significantly higher in participants with thymoma than in those with non-thymoma lesions for both CD8-positive and CD4-positive populations (p\u2009&lt;\u20090.001). IL-8-positive CD8-positive na\u00efve T cells distinguish thymoma from non-thymoma lesions with 77.6% sensitivity and 66.7% specificity and outperform the corresponding CD4-positive population. Combining the CD8-positive biomarker with computed tomography increases specificity from 57.6% to 79.9% and accuracy from 69.9% to 76.3%. In concordance-based analyses, false-positive classifications decrease from 54.5% to 9.1% for lymphoma and from 38.8% to 7.5% for thymic cyst. Circulating IL-8-positive na\u00efve T cells complement computed tomography for thymoma classification and may help reduce false-positive diagnoses and avoid unnecessary invasive procedures. External validation in broader clinical populations is required before routine implementation. A mass in the front part of the chest may be a thymoma (a tumor of the thymus gland), but several other conditions can look similar on CT scans. This can lead to biopsies or surgery that may not be needed. We studied blood samples from 296 people with these masses at four hospitals. We measured certain immature immune cells in the blood and compared the results with CT scans and the final diagnosis from tissue samples. The blood test, particularly one type of immune cell, helped distinguish thymomas from other conditions. When combined with CT scans, it improved doctors\u2019 ability to identify masses that were not thymomas and reduced incorrect diagnoses. Larger studies involving a wider range of patients are needed before this test can be used routinely. Ao, Jiang, Deng, Ren et al. evaluate whether circulating IL-8-positive na\u00efve T cells improve thymoma classification alone or in combination with computed tomography in a prospective multicentre cohort of patients with anterior mediastinal masses. IL-8-positive CD8-positive na\u00efve T cells are more abundant in thymoma than non-thymoma lesions, and their combination with computed tomography improves classification specificity and accuracy while reducing false-positive classifications of lymphoma and thymic cysts.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-18T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.69
+ },
+ "https://www.nature.com/articles/s41575-026-01305-6": {
+  "guid": "https://www.nature.com/articles/s41575-026-01305-6",
+  "title": "ESMO AI & Digital Oncology 2026",
+  "link": "https://www.nature.com/articles/s41575-026-01305-6",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-18T00:00:00+00:00",
+  "type": "Research Highlight",
+  "score": 0.51
+ },
+ "https://www.nature.com/articles/s41523-026-01100-1": {
+  "guid": "https://www.nature.com/articles/s41523-026-01100-1",
+  "title": "Targeted therapy resistance in dormancy and advance breast cancer, variations of metastatic phenotypes",
+  "link": "https://www.nature.com/articles/s41523-026-01100-1",
+  "abstract": "Despite crucial advances in breast cancer (BCa) treatment, resistance and relapse remain unsettled, particularly in metastatic settings. Key resistance mechanisms allow disseminated cancer cells to enter a dormant state and persist through treatment as drug-tolerant persister cells, driving late relapse. Tumor heterogeneity and cooperative interactions among cancer cells further compound resistance by enabling adaptive diversification. Targeting phenotypic plasticity, dormancy, and tumor microenvironment interactions will be essential to improve patients\u2019 outcomes.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-18T00:00:00+00:00",
+  "type": "Review",
+  "score": 1.02
+ },
+ "https://www.nature.com/articles/s41698-026-01808-0": {
+  "guid": "https://www.nature.com/articles/s41698-026-01808-0",
+  "title": "EF-FACS circulating tumor cell detection complements ctDNA-based prognosis in stratification of non-small cell lung cancer patients",
+  "link": "https://www.nature.com/articles/s41698-026-01808-0",
+  "abstract": "Liquid biopsy provides a real-time evolution of Non-Small Cell Lung Cancer (NSCLC). Circulating Tumor Cells (CTCs) capture tumor heterogeneity enabling single-cell approaches, but their detection requires an enrichment process associated with cell loss. We present an enrichment-free fluorescence-activated cell sorting method (EF-FACS), which improves CTC detection, and explored the complementary information of EF-FACS CTCs and ctDNA. EF-FACS is based on fixation, permeabilization and immunostaining (CD45, CD66b, CK, EpCAM, Hoechst) of whole blood, to detect and isolate CTCs. Tumor origin is evaluated with Low-Pass Whole-Genome Sequencing. Accuracy was assessed with healthy blood samples spiked-in experiments. Ninety-five NSCLC patients were enrolled. 86 paired samples underwent CellSearch and EF-FACS. 85 patients were included for combined CTC-ctDNA clinical utility. EF-FACS was accurate (r\u2009=\u20090.937, p\u2009=\u20091.689e-11). CTC counts were significantly higher by EF-FACS than CellSearch (median: 6 vs. 0, p\u2009&lt;\u20090.0001). CTCs and ctDNA showed a time-based complementary role in prognosis stratification. The addition of CTCs improved the short-term prediction of death over clinical prognostic factors alone (p\u2009=\u20090.0212), whereas ctDNA did not (p\u2009=\u20090.537). The combination of CTCs and ctDNA was complementary for enhanced stratification of 1-year risk of death. EF-FACS is efficient in NSCLC-CTC detection, potentially implementable in treating centers using a cytometer.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-18T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.19
+ },
+ "https://www.nature.com/articles/s41598-026-83824-5": {
+  "guid": "https://www.nature.com/articles/s41598-026-83824-5",
+  "title": "Online adaptive dynamic programming based reinforcement learning for optimal tracking control of cancer-tumor-immune systems",
+  "link": "https://www.nature.com/articles/s41598-026-83824-5",
+  "abstract": "This study investigates neural-network-based reinforcement learning (RL) for discounted optimal tracking control of the Stepanova tumor\u2013immune system. Four RL approaches, namely policy iteration (PI), value iteration (VI), hybrid iteration (HI), and Q-learning, are developed using an augmented tracking model, a nonquadratic treatment cost, and non-negative bounded drug dosages. Conditional convergence and stability results are established under appropriate assumptions. A Takagi\u2013Sugeno (T\u2013S) fuzzy representation is constructed to reconstruct the nonlinear dynamics within specified premise bounds. In 12-seed nonlinear simulations, the mean discounted costs are 0.077 (VI), 0.191 (PI), 0.219 (HI), and 0.584 (Q-learning). VI, PI, and HI achieve lower mean costs than an adapted critic-only RL benchmark, with VI showing the best performance among the four proposed approaches. Robustness is further examined under parameter variations, different initial conditions, disturbances, and measurement noise. Model-informed actor training improves PI and HI performance, while the learned policies operate independently during evaluation. Independent T\u2013S fuzzy training was completed for all four algorithms over the same 12 seeds. Statistical comparisons are exploratory, and the theoretical results for exact iterations do not guarantee convergence of finite-step neural training. The findings demonstrate numerical potential without establishing clinical efficacy.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-18T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.96
+ },
+ "https://www.nature.com/articles/s41598-026-83855-y": {
+  "guid": "https://www.nature.com/articles/s41598-026-83855-y",
+  "title": "19F magnetic resonance imaging to monitor macrophage response to antibody-drug-conjugate combined with radiation therapy",
+  "link": "https://www.nature.com/articles/s41598-026-83855-y",
+  "abstract": "Tumor resistance to radiotherapy limits its clinical efficacy. Chemotherapies are co-delivered to radiosensitize tumors, but the lack of tumor specificity causes systemic toxicity. Antibody-drug conjugates (ADCs) address this by linking a cytotoxic payload to a tumor-antigen-specific antibody. Tissue factor (TF), highly expressed in certain cancers and implicated in tumor progression, is a promising ADC target. Changes in intratumoral macrophage accumulation correlate with treatment response, yet current quantification relies on invasive biopsies. Fluorine (\u00b9\u2079F) MRI offers a noninvasive alternative, using perfluorocarbon nanoemulsions as contrast agents for systemic macrophage labeling and real-time tracking. Oral cancer cells (CAL27, high TF expression) were implanted subcutaneously in athymic Nu/Nu mice (n\u2009=\u200915). After 21 days (~\u2009100&nbsp;mm\u00b3), all mice received retro-orbital injections of perfluoro-crown-ether nanoemulsion (200 \u00b5L, 202.9&nbsp;mg/mL). Mice were randomized to control (n\u2009=\u20095), Ionizing Radiation (IR) only (n\u2009=\u20095), or IR\u2009+\u2009ADC (n\u2009=\u20095) groups. The IR\u2009+\u2009ADC group received Tisotumab-Vedotin (0.5 nmol, retro-orbital) 24&nbsp;h prior to 5&nbsp;Gy irradiation. Tumor volume and \u00b9\u2079F signal were monitored longitudinally at days 0, 3, 7, and 11 on a 7T Bruker scanner with a dual-tune \u00b9H/\u00b9\u2079F coil. Control and IR-only groups showed progressive loss and peripheral redistribution of \u00b9\u2079F signal over time, while IR\u2009+\u2009ADC tumors maintained sustained signal distributed throughout the entire tumor volume. Significant tumor growth reduction was observed in the IR\u2009+\u2009ADC group at day 11 (p\u2009=\u20090.03). Normalized \u00b9\u2079F signal differed significantly across groups at days 3 (p\u2009=\u20090.003), 7 (p\u2009=\u20090.02), and 11 (p\u2009=\u20090.03). MRI detected treatment response 7 days earlier than volumetric assessment. \u00b9\u2079F MRI enables early, noninvasive detection of tumor response to IR\u2009+\u2009ADC therapy through real-time macrophage tracking, demonstrating potential as an early predictive imaging biomarker.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-18T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.37
+ },
+ "https://www.nature.com/articles/s41598-026-84520-0": {
+  "guid": "https://www.nature.com/articles/s41598-026-84520-0",
+  "title": "A population-based study of second primary lung cancer examines incidence trends, relative risk and survival",
+  "link": "https://www.nature.com/articles/s41598-026-84520-0",
+  "abstract": "Second primary lung cancer (SPLC) is an increasing challenge among cancer survivors. Using data from eight Surveillance, Epidemiology, and End Results (SEER) registries, we identified adults with a first primary cancer (FPC) diagnosed in 1975\u20132019 and subsequent SPLC. Joinpoint regression assessed overall crude SPLC incidence and its proportion among newly diagnosed lung cancers; Kaplan\u2013Meier methods estimated overall survival (OS), and SEER*Stat calculated standardized incidence ratios (SIRs). Among 2,828,312 adults with an FPC, 57,532 (2.03%) developed SPLC. From 1980 to 2019, crude incidence increased from 1.93 to 8.19 per 100,000 SEER population (average annual percent change [AAPC], 3.71%; 95% confidence interval [CI] 3.55\u20133.93%), and the SPLC proportion increased from 3.83 to 15.13% (AAPC, 3.50%; 95% CI 3.34\u20133.70%). In survival analyses (n\u2009=\u200950,879), median OS was 1.08 years and 5-year OS was 17.9%. Among 50,247 deceased patients in the full cohort, 58.6% of deaths were classified as SPLC-related using paired SEER death classifications. Overall SIR was 1.13 (95% CI 1.12\u20131.14), peaking around five years after FPC (SIR, 1.27; 95% CI 1.23\u20131.31) and varying by FPC site. Further studies should assess whether these risk patterns can guide surveillance.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-18T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.73
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.18.775088v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.18.775088v1?rss=1",
+  "title": "Targeted Immunomodulation of Glioblastoma using Interleukin-2-Functionalized Heparin-Coated Iron Oxide Nanoparticles",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.18.775088v1?rss=1",
+  "abstract": "Glioblastoma (GBM) remains resistant to immunotherapy owing to limited T cell infiltration and an immunosuppressive, myeloid-dominated tumor microenvironment. Interleukin-2 (IL-2) stimulates T cell proliferation and effector function, but its therapeutic application is limited by systemic toxicity, poor tumor accumulation, and potential expansion of regulatory T cells. Here, we engineered heparin-coated superparamagnetic iron oxide nanoparticles (HP-SPIONs) for IL-2 delivery in GBM. IL-2 was conjugated to HP-SPIONs via thiol-maleimide chemistry to yield stable HP-SPIONs-IL2. Transmission electron microscopy revealed spherical to quasi-spherical nanoparticles with a core diameter of ~10 nm, while dynamic light scattering indicated hydrodynamic diameters of 110-120 nm, with colloidal stability maintained over six months. Bioconjugation did not compromise IL-2 bioactivity, as both free IL-2 and HP-SPIONs-IL2 induced comparable, concentration-dependent proliferation of primary human T lymphocytes and the murine T cell line CTLL-2. Furthermore, both HP-SPIONs and HP-SPIONs-IL2 elevated reactive oxygen species (hydrogen peroxide and hydroxyl radicals) and enhanced TNF-a secretion in macrophages, whereas only HP-SPIONs-IL2 increased granzyme B production in human T cells. Following cervical subcutaneous administration in C57BL/6 mice bearing orthotopic SB-28 GBM tumors, both formulations increased CD3+ and CD4+ T cell infiltration, with a more pronounced effect observed following HP-SPIONs-IL2 treatment. Notably, HP-SPIONs-IL2 significantly reduced GFP-positive tumor area. These findings highlight the intrinsic immunomodulatory activity of HP-SPIONs and the potential therapeutic benefit of IL-2 conjugation in driving T cell infiltration and antitumor efficacy in GBM.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-18T00:00:00+00:00",
+  "type": "",
+  "score": 2.06
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.18.774787v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.18.774787v1?rss=1",
+  "title": "Clonal evolution at single-cell resolution uncovers adaptive responses and off-target treatment resistance in ALK-positive lung cancer",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.18.774787v1?rss=1",
+  "abstract": "Although lung cancer remains the leading causes of cancer related mortality overall, subgroups have been identified that show long-term benefit from molecularly targeted therapy. Particularly, recent studies in patients with lung cancer driven by EML4 ALK fusion oncogenes showcase this precision oncology paradigm with more than 50% of patients without progression at 7 years. Nevertheless, emerging on-target and off-target resistance mechanisms ultimately limit treatment efficacy. Here, we used patient derived EML4 ALK positive lung cancer models in vitro and in vivo and high-complexity single-cell barcoding to recapitulate clonal evolution and selection processes under ALK inhibitor brigatinib treatment. Drug-tolerant persisters and drug-tolerant expanding persisters in vitro exhibited genomic heterogeneity and clonal selection. By contrast, tumor-initiating capacity rather than drug-induced selection drove the clonal composition of transplanted tumor cells in vivo in immunocompromised mice. Importantly, we identified treatment-enriched clones characterized by copy number variations that included gains the CEACAM6 locus concomitant with enhanced CEACAM6 expression. CEACAM6-high clones displayed increased resistance to ALK inhibition. Additionally, CEACAM6 levels associated with resistance of ALK-positive lung cancer cells to T cell-mediated killing in vitro. These findings suggest a novel role of CEACAM6 in resistance beyond cell-intrinsic mechanisms. In conclusion, ALK inhibitor therapy selects clonal evolution of resistance with CEACAM6 being a novel mediator of off-target resistance in ALK-positive lung cancer.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-18T00:00:00+00:00",
+  "type": "",
+  "score": 2.02
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.14.773102v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.14.773102v1?rss=1",
+  "title": "Partitioning of ATR activation platforms governs ATR inhibitor response",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.14.773102v1?rss=1",
+  "abstract": "ATR safeguards genome integrity during replication, a vulnerability exploited by cancer yet inconsistently targeted by ATR inhibitors (ATRi). Two allosteric activators, ETAA1 and TOPBP1, engage ATR on distinct DNA platforms. Through genome scale CRISPR loss of unction screening and orthogonal validation in cell, patient-derived organoid and xenograft models, we identify ETAA1 as a determinant of ATRi response. ETAA1 deficiency rewires ATR signaling toward the TOPBP1/911 pathway, sustaining ATR/CHK1 activity despite ATRi exposure, independently of ATM and DNAPK but requiring RAD9 dependent TOPBP1 recruitment. AlphaFold3 modeling predicts an ETAA1 specific interface in the ATR HEAT-repeat domain, enabling a mutant that selectively uncouples ETAA1 dependent activation. Electron microscopy shows that ETAA1 loss promotes fork reversal while limiting ATRi-induced PRIMPOL mediated ssDNA gaps. ATRi suppresses signaling from chromatin-bound ETAA1/ATR complexes and reduces ETAA1 expression, converging on TOPBP1 dependent activation. These findings establish that TOPBP1 dependent signaling is relatively preserved upon ATRi treatment or ETAA1 loss, fundamentally changing therapeutic strategy.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-18T00:00:00+00:00",
+  "type": "",
+  "score": 2.64
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.17.774888v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.17.774888v1?rss=1",
+  "title": "Opaganib engages N-Myc in neuroblastoma and enhances immunogenic anti-tumor responses.",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.17.774888v1?rss=1",
+  "abstract": "MYCN amplification is observed in approximately 25% of all pediatric neuroblastomas (NB) and is associated with a poor prognosis. Despite efforts to directly target this oncogenic protein, N-Myc remains essentially undruggable due to its inherently disordered nature. Early studies of the sphingolipid metabolic modulator, opaganib (OPA), revealed that it decreased C-Myc and N-Myc and demonstrated therapeutic potential as a single agent in Myc-driven cancers including high-risk neuroblastoma (HRNB). To better understand these results, we examined the effects of OPA directly on N-Myc protein. Using a direct target engagement assay (Cellular Thermal Shift Assay, CETSA) we demonstrate that OPA rapidly and directly binds to and destabilizes N-Myc protein in whole cells. This loss of N-Myc leads to a collapse of the MYCN-driven oncogenic program in HRNB cell lines and may increase sensitivity to chemotherapy. We have previously shown that OPA induces immunogenic cell death (ICD) through modulation of sphingolipid metabolites. We therefore tested the efficacy of a combination of OPA with two other ICD inducers, oxaliplatin and doxorubicin, which have been used as salvage therapies for relapsed NB. The combination of agents significantly reduced tumor volumes in immunocompetent mouse models relative to either therapy alone. The combination of agents also enhanced overall survival and immune cell infiltration into the tumor-microenvironment consistent with induction of ICD. Together, these findings provide a strong mechanistic rationale for clinical evaluation of OPA in combination with oxaliplatin and doxorubicin in relapsed/refractory NB patients.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-18T00:00:00+00:00",
+  "type": "",
+  "score": 1.28
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.17.774277v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.17.774277v1?rss=1",
+  "title": "Ramp-up dynamic BH3 profiling expands rapid functional drug testing to solid tumor core biopsies",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.17.774277v1?rss=1",
+  "abstract": "Functional precision medicine (FPM), in which patient-derived tumor cells are tested against drugs ex vivo, is an emerging approach to guide therapy selection in cancer. Dynamic BH3 profiling (DBP) is one such assay that measures drug-induced apoptotic signaling after 24-hour ex vivo drug exposure. However, DBP and many other functional assays often require more cancer cells than are typically obtained from diagnostic solid tumor biopsies. This requirement can necessitate ex vivo expansion that may alter drug sensitivity or exclude limited samples from functional testing altogether. Here, we developed ramp-up dynamic BH3 profiling (RUDBP), a low-input adaptation of DBP that uses live single-cell imaging and stepwise addition of pro-apoptotic peptides to measure drug-induced apoptotic priming after 24 hours of ex vivo drug exposure. RUDBP detected drug-induced apoptotic priming in cancer cell lines using as few as 1000 plated cancer cells per drug condition and retrospectively predicted in vivo drug response in genetically engineered mouse and patient-derived xenograft models. RUDBP also identified candidate drug vulnerabilities directly from ex vivo human tumor core biopsies. These findings suggest that RUDBP can identify candidate active drugs for cancer patients from core needle biopsy material, supporting its prospective evaluation as a functional biomarker of therapy response.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-18T00:00:00+00:00",
+  "type": "",
+  "score": 1.62
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.17.774909v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.17.774909v1?rss=1",
+  "title": "PRAME-Targeting TCR mimic CAR T cells Demonstrate Anti-Leukemia Efficacy in Preclinical Patient-Derived Models of Acute Myeloid Leukemia",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.17.774909v1?rss=1",
+  "abstract": "PRAME, Preferentially Expressed Antigen in Melanoma, is a cancer-testes antigen aberrantly expressed in acute myeloid leukemia (AML) without expression in normal hematopoietic cells, making it an ideal immunotherapeutic target. PRAME is an intracellular antigen traditionally inaccessible to targeting by CAR T cells; however, utilizing a novel PRAME-targeting TCR mimic CAR T cell which incorporates a TCR mimic antibody that recognizes the PRAME/HLA-A2*01 peptide:MHC complex on the cell surface, PRAME can be effectively targeted on the cell surface. To evaluate efficacy in clinically relevant patient-derived xenograft (PDX) models of high-risk AML, we established in vivo models derived from patients with KMT2A-rearranged AML and CBFA2T3::GLIS2 AML, both highly refractory subtypes of AML. Treatment with PRAME TCR mimic CAR T cells led to eradication of leukemia in these highly aggressive PDX models. This study demonstrates preclinical efficacy of PRAME TCR mimic CAR T cells without risk of target-dependent hematopoietic toxicity providing support for translation to clinical trial.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-18T00:00:00+00:00",
+  "type": "",
+  "score": 0.91
  }
 }
