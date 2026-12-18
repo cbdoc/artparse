@@ -28788,5 +28788,95 @@
   "date": "2026-12-17T00:00:00+00:00",
   "type": "",
   "score": 1.51
+ },
+ "https://www.nature.com/articles/s41598-026-84287-4": {
+  "guid": "https://www.nature.com/articles/s41598-026-84287-4",
+  "title": "Quantitative color image analysis using the red-to-blue ratio in photodynamic diagnosis of bladder cancer",
+  "link": "https://www.nature.com/articles/s41598-026-84287-4",
+  "abstract": "Non-muscle-invasive bladder cancer is associated with frequent recurrence, and flat lesions may be difficult to detect under conventional white-light (WL) imaging. Photodynamic diagnosis-assisted transurethral resection of bladder tumor (PDD-TURBT) improves tumor detection, but visual fluorescence assessment remains subjective. We retrospectively evaluated whether quantitative color image analysis using the red-to-blue (R/B) ratio could objectively distinguish urothelial carcinoma (UC) from non-malignant tissue. Thirty-three patients undergoing PDD-TURBT with oral 5-aminolevulinic acid were included, comprising 261 specimens. The R/B ratio was calculated from PDD images within a standardized region of interest. The median R/B ratio was higher in UC than in non-malignant tissue (1.49 vs. 0.80); generalized estimating equation analysis accounting for patient-level clustering confirmed this difference (estimated difference, 0.519; 95% confidence interval [CI], 0.394\u20130.645; p\u2009&lt;\u20090.001). Patient-level cluster bootstrap analysis yielded an area under the receiver operating characteristic curve of 0.909 (95% CI, 0.838\u20130.956). At the exploratory R/B cutoff of 1.2, sensitivity and specificity were 90.2% and 84.5%, respectively. These findings provide preliminary proof-of-principle evidence for quantitative R/B analysis in retrospectively selected PDD-TURBT images. However, the small single-center cohort, limited number of UC specimens, and uncertainty in the AUC estimate limit the precision and generalizability of these findings. Prospective studies with standardized image acquisition and independent external validation are required.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-18T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.63
+ },
+ "https://www.nature.com/articles/s41598-026-75997-w": {
+  "guid": "https://www.nature.com/articles/s41598-026-75997-w",
+  "title": "Lactucin inhibits esophageal squamous cell carcinoma progression via targeting EGFR/AKT/mTOR signaling",
+  "link": "https://www.nature.com/articles/s41598-026-75997-w",
+  "abstract": "Esophageal squamous cell carcinoma (ESCC) presents a significant clinical challenge due to the limited therapeutic options available. Lactucin, a bitter compound derived from chicory, has shown anticancer potential; however, its effects on ESCC have yet to be explored. KYSE30 ESCC cells and non-cancerous HEKa cells were treated with lactucin (Lc) or its hydrogenated derivative 11\u03b2,13-dihydrolactucin (DHLc). Lc significantly reduced the viability and colony formation of ESCC cells without affecting HEKa cells, whereas DHLc did not show noticeable cytotoxicity. In vitro kinase assays showed that Lc inhibits the activity of EGFR, AKT1, or AKT2 kinases, and molecular simulation suggested the binding of Lc in ATP binding pockets. Additionally, Lc induced apoptosis, ROS generation, G2/M cell-cycle arrest, mitochondrial depolarization, and caspase activation. The cytotoxic effects of Lc were partially reversed by N-acetyl cysteine (NAC) or Z-VAD-FMK. In conclusion, Lc selectively inhibits the growth of ESCC cells by suppressing EGFR/AKT/mTOR signaling and promoting ROS-mediated apoptosis, underscoring its potential as a therapeutic agent. The loss of cytotoxicity upon hydrogenation of Lc supports the importance of \u03b1, \u03b2-unsaturated carbonyl moiety of Lc in EGFR inhibition.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-18T00:00:00+00:00",
+  "type": "Article",
+  "score": 2.17
+ },
+ "https://www.nature.com/articles/s41598-026-83758-y": {
+  "guid": "https://www.nature.com/articles/s41598-026-83758-y",
+  "title": "Lysosomal acid lipase expression inversely correlates with tumor and stroma cell infiltrating lymphocytes in triple-negative breast cancer tissue",
+  "link": "https://www.nature.com/articles/s41598-026-83758-y",
+  "abstract": "The establishment of a highly immunosuppressive tumor microenvironment represents a key pathophysiological feature of triple-negative breast cancer (TNBC). In fact, despite its relatively high mutational burden, TNBC frequently evades immune recognition. However, the molecular determinants underlying the tumor\u2019s low immunogenicity remain incompletely understood. Recent studies have indicated highly dysregulated neutral lipid metabolism, including triglycerides and cholesteryl esters, as a central component of TNBC immune evasion. Lysosomal acid lipase (LIPA) is a key enzyme for cellular utilization of neutral lipids derived from endocytosed lipoproteins. In these studies, we immunohistochemically analyzed the percentage of LIPA-positive tumor cells in TNBC tissue samples. We examined its correlation with selected clinicopathological and histopathological parameters. No significant correlations were observed with Ki-67, tumor staging, or tumor grading. In contrast, significant inverse correlations were detected between the percentage of LIPA-positive tumor cells and the percentage estimates of both intratumoral and stromal tumor-infiltrating lymphocytes (iTILs and sTILs). LIPA fluorescence also showed a positive spatial correlation with LAMP1-positive compartments. Furthermore, Lalistat-sensitive acidic lipase activity was detected in cell-culture supernatants of the examined TNBC cell lines. These findings identify LIPA positivity as a tissue-level feature associated with lower lymphocytic infiltration in TNBC. The convergent tissue and cell-culture observations position LIPA as a relevant candidate at the interface of neutral lipid metabolism and the TNBC immune microenvironment. This work provides a basis for independent validation and mechanistic studies, including immunological investigations of LIPA in TNBC.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-18T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.98
+ },
+ "https://www.nature.com/articles/s41698-026-01884-2": {
+  "guid": "https://www.nature.com/articles/s41698-026-01884-2",
+  "title": "Tumor-selective spliceosome inhibition via aptamer-mediated SNRPE silencing enhances anti-PD1 therapy",
+  "link": "https://www.nature.com/articles/s41698-026-01884-2",
+  "abstract": "Aberrant RNA processing is common in cancer, where altered spliceosome activity supports malignant growth and immune evasion. However, systemic spliceosome-inhibiting therapies have shown limited clinical efficacy, likely because of off-target toxicity and insufficient tumor selectivity. We hypothesized that targeted silencing of SNRPE, a gene upregulated in many breast cancers, could overcome these limitations by enabling tumor-selective modulation of spliceosome function. We developed PS04, a bifunctional RNA therapeutic that inhibits spliceosome activity by combining an SNRPE-specific shRNA with the aptamer Apt63, which binds cell-surface ATP-synthase-F1\u03b2 and enables selective delivery to tumor cells. In vitro, PS04 addition reduced SNRPE expression by 90% in mouse and human breast cancer cell lines. In 4T1-bearing mice, systemic PS04 decreased tumor SNRPE expression without detectable effects in other tissues. PS04 inhibited tumor progression in an immune-dependent manner, increased tumor-infiltrating CD8+ T cells, and enhanced anti-PD1 antitumor and anti-metastatic activity. These effects were independent of increased intron retention or canonical innate immune activation but involved reduced tumor cell-intrinsic Indoleamine 2,3-dioxygenase-1 expression, as its genetic restoration abolished the benefit of combined PS04 and anti-PD1 therapy. These findings support tumor-selective spliceosome modulation as a strategy to overcome immune evasion and sensitize breast tumors to immune checkpoint blockade.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-18T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.63
+ },
+ "https://www.nature.com/articles/s41523-026-01102-z": {
+  "guid": "https://www.nature.com/articles/s41523-026-01102-z",
+  "title": "Performance of AI digital pathology models in breast cancer patients from the NSABP B-20 Study",
+  "link": "https://www.nature.com/articles/s41523-026-01102-z",
+  "abstract": "PreciseBreast (PDxBR) is a digital pathology test that integrates both clinical and morphologic imaging features to predict recurrence risk. The PDxBR model and AI-Grade submodel (morphologic features only) were evaluated for prognostic performance and ability to predict adjuvant chemotherapy benefit in patients with breast cancer from the NSABP B-20 trial (n\u2009=\u20091607, median follow-up 14.2 years, primary endpoint was distant recurrence-free interval [DRFI]). Though neither PDxBR (p\u2009=\u20090.66) nor AI-Grade (p\u2009=\u20090.23) predicted chemotherapy benefit, a 12% [95% CI: 3.7\u201320.3] absolute benefit from chemotherapy was observed among AI-Grade high-risk (HR 0.60 [95% CI: 0.41-0.87]; p\u2009=\u20090.007) but not for low-risk patients (HR 0.81 [95% CI: 0.58\u20131.12]; p\u2009=\u20090.199). Both models predicted 10-year freedom from DR with adjuvant tamoxifen-only (AI-Grade: HR 2.33, 95% CI: 1.58\u20133.43; p\u2009&lt;\u20090.0001; PDxBR: HR per 10-unit increase 1.43 [95% CI: 1.20\u20131.71]; p\u2009&lt;\u20090.0001). AI-Grade provided independent prognostic information and improved DRFI risk stratification of grade 2 and 3 tumors (p\u2009&lt;\u20090.03 for both), suggesting AI-Grade captures biologic information beyond conventional clinicopathologic factors.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-17T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.57
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.16.774529v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.16.774529v1?rss=1",
+  "title": "Fragment-based design and synthesis guided by X-ray screening to identify new lead chemotypes inhibiting ERK2 protein kinase",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.16.774529v1?rss=1",
+  "abstract": "Fragment-based drug discovery (FBDD) is a method for the identification of efficient starting points for drug discovery programs. X-ray fragment screening has emerged with the gain in data collection and treatment for x-ray crystallography at the different synchrotron worldwide. Herein, we describe the screening of fragment library against extracellular signal-regulated kinase 2 (ERK2) using protein x-ray crystallography. Fragments hits were optimized in potent adenosine triphosphate (ATP) binding pocket with IC50 in the nanomolar range.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-17T00:00:00+00:00",
+  "type": "",
+  "score": 2.25
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.16.773118v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.16.773118v1?rss=1",
+  "title": "A pan-cancer harmonized multi-omic drug response dataset for cell lines, organoids, and xenografts",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.16.773118v1?rss=1",
+  "abstract": "Computational algorithms have the potential to improve outcome for cancer drug therapy by learning patient-specific patterns in molecular data measurements to predict which drugs are likely to reduce tumor growth. However, development of these algorithms is limited by the scattered state of the current available data for training and validation, and their accuracy is limited by the general focus on only one type of cancer model system. Toward this end, we introduce the Cancer Omics and Drug Experimental Response Dataset (CODERData) that includes a fully provenanced set of 18 harmonized datasets comprised of multi-omics and drug response across three types of cancer model systems: cell lines, patient-derived xenografts (PDX), and ex vivo organoid systems. Data is updated through our federated build process that retrieves and curates data from its original sources and is accessible through the coderdata Python package that enables data download, formatting, splitting, and basic machine learning integration. The datasets can be accessed via our package or by direct download at https://pnnl-compbio.github.io/coderdata/.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-17T00:00:00+00:00",
+  "type": "",
+  "score": 1.37
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.15.774236v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.15.774236v1?rss=1",
+  "title": "OIP5-AS1 Promotes Malignant Progression and Cisplatin Resistance in Oral Squamous Cell Carcinoma Through miR-128-3p-Dependent Ferroptosis Suppression",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.15.774236v1?rss=1",
+  "abstract": "Oral squamous cell carcinoma (OSCC) is a highly aggressive malignancy characterized by poor prognosis and frequent resistance to cisplatin-based chemotherapy. Ferroptosis, an iron-dependent form of regulated cell death, has emerged as a critical mechanism in tumor progression and therapeutic response. However, the regulatory network linking non-coding RNAs to ferroptosis in OSCC remains largely undefined. In this study, we investigated the role of the long non-coding RNA OIP5-AS1 in OSCC progression and cisplatin resistance, focusing on its regulation of miR-128-3p-mediated ferroptosis. OIP5-AS1 expression was significantly upregulated in OSCC tissues, cell lines, and cisplatin-resistant CAL-27/DDP cells, whereas miR-128-3p expression was markedly downregulated. Functional assays demonstrated that OIP5-AS1 promoted proliferation, migration, invasion, and epithelial-mesenchymal transition while inhibiting apoptosis and ferroptosis in OSCC cells. Mechanistically, OIP5-AS1 acted as a competing endogenous RNA to sponge miR-128-3p, thereby relieving repression of its downstream target SLC7A11/xCT. This led to activation of the SLC7A11/xCT-GPX4 axis, suppression of lipid peroxidation, and reduced intracellular ROS and Fe2+ accumulation. Restoration of miR-128-3p reversed OIP5-AS1-induced ferroptosis resistance and attenuated malignant phenotypes both in vitro and in vivo. Moreover, miR-128-3p overexpression re-sensitized cisplatin-resistant OSCC cells by promoting ferroptotic cell death. Collectively, our findings identify a novel OIP5-AS1/miR-128-3p/SLC7A11 regulatory axis that drives ferroptosis evasion and cisplatin resistance in OSCC, highlighting a potential therapeutic target for improving treatment outcomes.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-17T00:00:00+00:00",
+  "type": "",
+  "score": 1.21
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.16.774513v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.16.774513v1?rss=1",
+  "title": "Developmentally informed protein profiling identifies opposing ASCL1/HTR3A and ERBB2/3 signatures associated with biologically and clinically distinct neuroblastoma phenotypes",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.16.774513v1?rss=1",
+  "abstract": "Background: Neuroblastoma exhibits remarkable inter- and intratumoral heterogeneity that reflects disrupted developmental programs of the sympathoadrenal lineage. Recent single-cell transcriptomic studies have identified multiple transient cell states during adrenal development. However, whether these developmental identities are recapitulated at the protein level and translated into molecular heterogeneity of neuroblastoma remains unclear. Methods: We systematically profiled 20 developmental markers by immunoblotting across a panel of 20 neuroblastoma cell lines, with a particular focus on ASCL1, HTR3A, ERBB3, and ERBB2. Clinical associations were evaluated in annotated patient datasets, while phenotype-associated traits were assessed using proliferation, migration, clonogenicity, and sphere-formation assays, together with tumorigenicity studies in NSG mice. Finally, BET bromodomain inhibition with JQ1 was used to suppress ASCL1 and assess its biological roles, including effects on HTR3A expression, whereas HTR3A was independently manipulated using RNA interference and lentiviral overexpression. Results: Comprehensive protein profiling revealed two opposing, coordinated expression signatures, the ASCL1-high and ERBB2/3-high states, corresponding to biologically distinct tumor identities and associated with clinicopathological characteristics. Functionally, ASCL1-high neuroblastoma cells exhibited enhanced clonogenicity and sphere-forming capacity, indicating enrichment of stem-like traits, a finding further corroborated by enhanced tumorigenicity in NSG mice. Mechanistically, pharmacological BET bromodomain inhibition selectively impaired sphere-forming capacity in ASCL1-high models, although proliferative responses were not limited to this signature, highlighting a particular vulnerability of the ASCL1-high program. JQ1-mediated ASCL1 suppression was accompanied by a rapid decrease in HTR3A transcripts, supporting a possible transcriptional link between ASCL1 and HTR3A. Remarkably, despite pronounced perturbation of HTR3A transcript levels following pharmacological inhibition, RNA interference, and lentiviral overexpression, no corresponding change in HTR3A immunoreactivity was detected, suggesting tight post-transcriptional buffering of HTR3A protein levels in neuroblastoma cells. Conclusion: Together, these findings provide new insight into the developmental and regulatory mechanisms underlying neuroblastoma heterogeneity and nominate ASCL1 and HTR3A proteins as promising candidates for future patient risk stratification studies.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-17T00:00:00+00:00",
+  "type": "",
+  "score": 0.82
  }
 }
