@@ -29328,5 +29328,75 @@
   "date": "2026-12-18T00:00:00+00:00",
   "type": "",
   "score": 1.43
+ },
+ "https://www.nature.com/articles/s41419-026-09490-7": {
+  "guid": "https://www.nature.com/articles/s41419-026-09490-7",
+  "title": "Functional drug screening across complementary clinical and preclinical models to uncover therapeutic vulnerabilities in mantle cell lymphoma",
+  "link": "https://www.nature.com/articles/s41419-026-09490-7",
+  "abstract": "Mantle cell lymphoma (MCL) is an aggressive subtype of B-cell lymphoma posing significant therapeutic challenges, particularly in relapsed/refractory (R/R) cases. Despite recent advancements in treatment that have improved survival rates, management of R/R disease remains difficult, and access to or use of advanced cellular therapies may be limited by safety considerations and logistical constraints, especially in high-risk disease. A promising strategy to address this unmet need is to perform drug response profiling (DRP) across complementary preclinical and clinical models to identify effective alternative therapies. Here, we performed a DRP approach across multiple MCL models, including MCL patient-derived xenografts (PDXs), a previously established murine MCL-like model that recapitulates aggressive human MCL through combined cyclin D2 overexpression and p53&nbsp; loss, and primary MCL patient samples. Consistent with MCL patients, the murine model displayed Bcl2 overexpression and marked sensitivity to venetoclax both ex vivo and in vivo. By using this integrated functional approach across preclinical models and primary MCL samples, we identified recurrent patterns of compound sensitivity. As a proof of concept, we validated the in vivo efficacy of three translationally relevant targeted therapies. In conclusion, we showed the potential of integrated DRP analysis on different MCL preclinical and clinical models to uncover novel therapeutic candidates for R/R MCL.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-19T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.0
+ },
+ "https://www.nature.com/articles/s41408-026-01704-7": {
+  "guid": "https://www.nature.com/articles/s41408-026-01704-7",
+  "title": "APOBEC3B links the hyper-APOBEC phenotype to replication-stress signaling in multiple myeloma",
+  "link": "https://www.nature.com/articles/s41408-026-01704-7",
+  "abstract": "The hyper-APOBEC phenotype characterizes a subset of multiple myeloma (MM) with high-risk disease features, yet its molecular and cellular context remains incompletely defined. We integrated whole-genome, whole-exome and RNA sequencing data from 1325 patients with newly diagnosed MM and performed APOBEC3B perturbation studies in MM cell lines. Hyper-APOBEC MM was associated with elevated APOBEC3B expression, greater genomic complexity and a transcriptional signature enriched for cell-cycle, proliferative and replication-associated programs. The association between APOBEC3B expression and proliferation extended to breast cancer. In MM cells, RNA sequencing following APOBEC3B gain- and loss-of-function revealed concordant changes in replication- and cell-cycle-associated programs. APOBEC3B depletion was accompanied by reduced \u03b3H2AX, p-RPA2 and p-CHK1 levels, whereas hydroxyurea-induced replication stress is associated with increased APOBEC3B protein levels. Together, these complementary patient-level and experimental data extend the molecular characterization of hyper-APOBEC MM beyond MAF/MAFB-associated disease, identifying a genomically complex, replication stress-associated state marked by elevated APOBEC3B expression. Functional studies in MM cells support coupling between APOBEC3B abundance and replication-stress/DNA-damage signaling, providing a functional context for the replication stress-associated biology of hyper-APOBEC MM.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-19T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.05
+ },
+ "https://www.nature.com/articles/s41419-026-09417-2": {
+  "guid": "https://www.nature.com/articles/s41419-026-09417-2",
+  "title": "The ferrous ion transporter ZIP14 inhibits ferroptosis via stabilization of CoQH2 in FSP1-dependent glioblastoma",
+  "link": "https://www.nature.com/articles/s41419-026-09417-2",
+  "abstract": "As key mediators of ferroptosis, iron transport proteins are subject to precise regulation to control iron levels, which is crucial for maintaining cellular balance in normal and disease states. The biological phenomenon in which ZIP14\u2019s regulatory pattern differs markedly from other iron transporters in response to environmental iron fluctuations suggesting that it may have functions beyond its known role as a ferrous ion transporter. Strikingly, based on the imbalance of ferroptosis defences, we found that&nbsp;ZIP14 could stabilize CoQH2 through hydrogen bonding, contributing to its anti-lipid peroxidation activity in FSP1-driven glioblastoma. However, in GPX4-dependent situation, ZIP14\u2019s dominant role shifts to mediating NTBI uptake, thereby promoting ferroptosis. We further observed that ZIP14 expression, like that of the cystine transporter SLC7A11, was downregulated by K101-acetylated TP53. Thus, targeting ZIP14 in FSP1-dependent contexts attenuates ferroptosis resistance, proposing a novel therapeutic strategy for glioblastoma while expanding the paradigm of targeting ferroptosis as a cancer vulnerability.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-19T00:00:00+00:00",
+  "type": "Article",
+  "score": 2.39
+ },
+ "https://www.nature.com/articles/s41419-026-09500-8": {
+  "guid": "https://www.nature.com/articles/s41419-026-09500-8",
+  "title": "Antagonism of the \u03b17nAChR exerts anti-tumor and immunomodulatory activity in metastatic colorectal cancer via expansion of C1qa+ macrophages",
+  "link": "https://www.nature.com/articles/s41419-026-09500-8",
+  "abstract": "Metastatic colorectal cancer (mCRC) remains lethal due to limited therapeutic options. The tumor immune microenvironment (TIME) critically determines cancer progression, yet regulatory circuits remain incompletely understood. Here we identify the nicotinic acetylcholine receptor \u03b17 subunit (\u03b17nAChR) as an immunomodulatory target whose genetic ablation suppresses peritoneal mCRC development while enhancing immune infiltration, as demonstrated in \u03b17nAChR-knockout (Chrna7\u2212/\u2212) mice in a peritoneal mCRC model (MC38 cells) and tumor-spheroid/immune cell co-cultures. Single-cell RNA sequencing revealed selective expansion of a C1qa+ macrophage subpopulation and an associated increase in C1q following \u03b17nAChR deficiency; this expansion was validated by flow cytometry and Western blotting of isolated F4/80+ cells, and C1q was functionally required for the anti-tumor effect of \u03b17nAChR inhibition. A Chrna7-promoter luciferase screen of Huangqin Decoction (HQD)-derived compounds identified albiflorin (AF) as a hit compound that reduced \u03b17nAChR expression. AF treatment recapitulated the genetic loss-of-function phenotype with reduced tumor burden and augmented immune infiltration in vitro and in vivo. This study establishes \u03b17nAChR as a druggable target for reprogramming the TIME in mCRC, and identifies AF as a promising natural small-molecule agent that exerts anti-tumor effects via expansion of C1qa\u207a macrophages and increased C1q.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-19T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.3
+ },
+ "https://www.nature.com/articles/s41540-026-00835-8": {
+  "guid": "https://www.nature.com/articles/s41540-026-00835-8",
+  "title": "Contextualizing models: deriving a kinetic model of cancer metabolism including growth via stoichiometric reduction",
+  "link": "https://www.nature.com/articles/s41540-026-00835-8",
+  "abstract": "Genome-scale metabolic models (GEMs) offer unprecedented possibilities to study human metabolism, including alterations in cancers. Yet, analyses of GEMs still entail several disadvantages. In particular, constraint-based methods, such as flux balance analysis, are typically restricted to&nbsp;steady-state properties of flux distributions. In contrast, kinetic models based on ordinary differential equations allow to assess regulatory properties and dynamics. While there are increasing efforts to construct large-scale kinetic models, these approaches still remain limited by the availability of kinetic parameters and are not always straightforward to reconcile with detailed pathway-level analysis. Here, we present an approach to derive pathway-focused kinetic models augmented by coarse-grained overall reactions that represent the remaining metabolic processes, thereby embedding them in a cellular context. Using algorithmic network reduction, we derive coarse-grained reactions that preserve the correct stoichiometry of precursors, energy, and redox equivalents required for cellular growth. Analysis of the GEM-embedded kinetic model uses Monte Carlo sampling to address parameter uncertainty. We exemplify our approach by constructing a kinetic model of cancer metabolism that includes an explicit description of cellular growth. We show that the GEM-embedded kinetic model preserves some previously identified control properties while revealing systematic changes in others, with implications for understanding regulatory hotspots in cancer metabolism.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-19T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.98
+ },
+ "https://www.nature.com/articles/s41467-026-81246-5": {
+  "guid": "https://www.nature.com/articles/s41467-026-81246-5",
+  "title": "Integrated signal-autonomous costimulation with CD3\u03b6-CD28 chimeras optimizes the antitumor efficacy of tumor-infiltrating lymphocytes-based immunotherapy",
+  "link": "https://www.nature.com/articles/s41467-026-81246-5",
+  "abstract": "Adoptive cell therapy (ACT) based on tumor-infiltrating lymphocytes (TILs) represents a promising approach for solid tumors, while its efficacy is limited by insufficient costimulatory signals in the tumor microenvironment. Herein, we describe an engineering strategy termed Integrated Signal-Autonomous Costimulated TILs (ISACT), in which CD3\u03b6 is fused with CD28/CD137 intracellular domains (ICD) to enable T cell activation through antigenic stimulation. We find that the ISACT construct molecules 2 (CD3\u03b6-CD28, M2) mediates integrated-signal T cell activation, largely recapitulating the functional programs induced by conventional dual-signal stimulation. In syngeneic tumor models, ISACT exhibits enhanced cytotoxicity and potent antitumor activity, which is further improved by combination with anti-PD-1 therapy. Importantly, in patient-derived xenograft (PDX) models, ISACT achieves durable tumor control and displays favorable long-term persistence, memory formation and safety profiles. In this work, our results validate ISACT as a stable and translational approach to enhance the functional activity of TILs in solid tumor immunotherapy. Tumor infiltrating-lymphocytes (TILs)- based adoptive cell therapy for solid tumors is limited by insufficient costimulatory signals within the tumor microenvironment. The authors here develope an Integrated Signal Autonomous Costimulated TILs (ISACT) strategy, in which CD3\u03b6 is fused with CD28 intracellular domains to drive antigen dependent T-cell activation and durable antitumor efficacy in preclinical mouse tumor models.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-19T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.45
+ },
+ "https://www.nature.com/articles/s41598-026-84919-9": {
+  "guid": "https://www.nature.com/articles/s41598-026-84919-9",
+  "title": "A standardized orthotopic xenograft model of anaplastic thyroid carcinoma that captures selected clinicopathological features",
+  "link": "https://www.nature.com/articles/s41598-026-84919-9",
+  "abstract": "Anaplastic thyroid carcinoma (ATC) is rapidly lethal, and local cervical invasion can compromise the airway and other vital structures. Mouse models that reproduce this anatomy are difficult to establish. We mapped cervical anatomy in three euthanized female C57BL/6J mice using a six-step dissection and refined the implantation procedure through 30 training operations. Operative time, bleeding, and postoperative mortality fell across investigator-defined learning phases. In a prespecified comparison, six training mice had no detectable differences in body weight or monitored clinical signs compared with six non-surgical controls. We compared orthotopic (n\u2009=\u200915) and subcutaneous (n\u2009=\u20099) xenografts derived from a single human ATC cell line, 8305&nbsp;C, in female athymic BALB/c-nu mice. By day 21, ATC-related humane endpoints had occurred in 6/15 orthotopic and 0/9 subcutaneous mice (restricted log-rank P\u2009=\u20090.0352). Orthotopic tumors were accompanied by weight loss, poor appetite, and invasive cervical pathology. Primary cultures from orthotopic tumors showed greater Matrigel invasion and lower paclitaxel sensitivity than those from subcutaneous tumors (three independent tumors per group). The anatomy-guided procedure yielded an orthotopic ATC model that captured selected clinicopathological features. Further studies should assess reproducibility across operators, ATC genotypes, and host immune backgrounds.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-19T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.98
  }
 }
