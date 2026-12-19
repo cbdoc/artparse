@@ -29288,5 +29288,45 @@
   "date": "2026-12-18T00:00:00+00:00",
   "type": "",
   "score": 0.82
+ },
+ "https://www.nature.com/articles/s41420-026-03480-6": {
+  "guid": "https://www.nature.com/articles/s41420-026-03480-6",
+  "title": "Integrated multi-omics and functional validation reveal ACE2-associated programs linked to hypoxia, TNF signaling, and cancer progression",
+  "link": "https://www.nature.com/articles/s41420-026-03480-6",
+  "abstract": "Angiotensin-converting enzyme 2 (ACE2) is a central component of the renin-angiotensin system, but its cell-type-resolved expression and functional significance in cancer remain incompletely defined. We analyzed ACE2 across 31 human cancers and focused on kidney renal papillary cell carcinoma (KIRP), pancreatic adenocarcinoma (PAAD), stomach adenocarcinoma (STAD), and colon adenocarcinoma (COAD), in which ACE2 was elevated at the bulk-tissue level. Single-cell RNA sequencing identified cell-type-associated ACE2 enrichment in tumor samples, with prominent expression in proximal tubule, ductal, gastric mucosa, and enterocyte populations. A patient-level reanalysis of normal and tumor samples broadly reproduced these patterns. SCENIC, GSVA, and CellPhoneDB analyses linked ACE2-high cellular states to interferon-responsive transcriptional programs, hypoxia, angiogenesis, TNF/NF-\u03baB-related signaling, and altered ligand-receptor interactions. Functional experiments showed that ACE2 knockdown reduced proliferation, migration, and invasion; re-expression of an siRNA-resistant ACE2 construct partially rescued migration and invasion, whereas ACE2 overexpression enhanced these two phenotypes. ACE2 manipulation was accompanied by changes in NF-\u03baB-associated protein abundance and c-Fos expression. Additional knockdown experiments in PANC-1 pancreatic cancer cells and ACHN renal cancer cells reproduced the migration and invasion phenotypes. Stable ACE2 knockdown also reduced HGC-27 xenograft growth, although the immunodeficient model cannot directly validate immune-cell communication. An ACE2-associated gene signature was linked to poorer prognosis but may partly reflect broader inflammatory or interferon-related states. Together, these results support a functional role for ACE2 in tumor-cell behavior while indicating that its links to hypoxia, TNF-related signaling, and intercellular communication should be interpreted as pathway associations rather than established direct causal relationships.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-19T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.3
+ },
+ "https://www.nature.com/articles/s41467-026-81105-3": {
+  "guid": "https://www.nature.com/articles/s41467-026-81105-3",
+  "title": "Dynamics of ribosomal RNA transcription and abundance in normal and leukemic hematopoiesis",
+  "link": "https://www.nature.com/articles/s41467-026-81105-3",
+  "abstract": "Transcription of ribosomal RNAs (rRNAs) from rDNA repeats is a critical first step of ribosome biogenesis. Often deemed a housekeeping process, its cell-type-specific regulation is largely unexplored. Here, we profile nascent rRNA and mature rRNAs (ribosome subunits) across mouse hematopoiesis, and observe 10-fold, cell-type-specific variation in rRNA abundance that is largely uncoupled from proliferation and translation rates. We also test and confirm the longstanding assumption that acute myeloid leukemia progenitors show notably higher rRNA levels than matched normal counterparts. These trends in nascent rRNA across hematopoietic contexts parallel changes in the proportion of active rDNA repeats. Absolute quantification of rRNAs unexpectedly reveals an excess of large versus small ribosomal subunits in all cells, particularly in the myeloid lineage. Finally, using an RNA Polymerase I degron system, we show that reduced rRNA transcription promotes myeloid progenitor differentiation. Collectively, our work uncovers the complex dynamics and functional significance of rRNA regulation in hematopoiesis. Cell-type-specific regulation of rRNA synthesis and ribosome biogenesis remains largely unexplored. Here, the authors reveal ten-fold variation in rRNA levels across haematopoiesis, elevated levels in leukaemia, and a role in maintaining cell identity.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-19T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.9
+ },
+ "https://www.nature.com/articles/s41598-026-84608-7": {
+  "guid": "https://www.nature.com/articles/s41598-026-84608-7",
+  "title": "Physicochemical and biological evaluation of rhenium(I) tricarbonyl complexes with 2-pyrazoline-1-carbothioamide derivative",
+  "link": "https://www.nature.com/articles/s41598-026-84608-7",
+  "abstract": "Metal-based compounds offer a promising strategy for cancer and infection treatment due to their ability to modulate various molecular properties. This study presents synthesis and characterisation of nine new, four neutral and five cationic neutralized by PF6\u2212, [Re(CO)3(LNS)LM]0/+ complexes, where LNS is 5-(4-(dimethylamino)phenyl)-3-phenyl-2-pyrazoline-1-carbothioamide bidentate ligand, and LM is halide or pseudohalide (Cl\u2212, Br\u2212, I\u2212, SCN\u2212) or diazole (pyrazole, 3-methylpyrazole, 3,5-dimethylpyrazole, 5-bromo-3,5-dimethylpyrazole, and imidazole) monodentate ligand. The crystal structures of LNS and its Re(I) complexes were determined by scXRD. DFT-supported IR and UV-Vis spectroscopies deepen the interpretation of the spectra. NMR analysis shows that all complexes except one exist as a single diastereoisomer, with possible monodentate ligand-DMSO exchange. The cationic complexes generally showed greater cytotoxicity against the cancer cells than the neutral ones, with the lowest IC50 values of approximately 3 \u00b5M after 48&nbsp;h of exposure. The best selectivity indices (SI48h &gt;12.5, &gt;\u200920, &gt;33.3) were found in the colon model for the complexes with pyrazole, iodide, and 5-bromo-3,5-dimethylpyrazole. Some complexes exhibited antibacterial activity against Gram-positive bacteria (the lowest MIC/MBC values were 2/4&nbsp;mg/L for the iodide complex against Staphylococcus aureus), although their potency was lower than that of ciprofloxacin. The iodide complex showed the highest antibacterial SI against S. aureus (from 11.6 to &gt;\u200936.1) depending on the non-tumorigenic mammalian cell line used for comparison. Antibacterial activity against Gram-negative strains was generally weak or negligible. The LNS ligand exhibited neither antibacterial nor cytotoxic activity.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-19T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.18
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.11.773391v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.11.773391v1?rss=1",
+  "title": "Aneuploid pq split chromosomes are associated with reduced survival in human cancers",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.11.773391v1?rss=1",
+  "abstract": "Aneuploidy is a hallmark of cancer, occurs in 90% of human tumors, and is associated with reduced patient survival. Previously, whole chromosome aneuploidy and arm-level aneuploidy have been considered largely interchangeable, differing only in the degree of imbalance. Here, we define \"pq split\" as (sub)metacentric chromosomes in which the p and q arms exhibit differing copy numbers. We analyze MSK-MET and TCGA patient cohorts to investigate the effects of pq split chromosomes and whole chromosome aneuploidy on patient overall survival. We find that patients with pq split chromosomes showed significantly shorter median survival than those with whole chromosome aneuploidies. Tumors with a higher number of pq split chromosomes showed lower median survival across multiple cancer types and for the majority of metacentric chromosomes. We also report some exceptions where a specific pq split chromosome is associated with longer median survival than whole chromosome aneuploidy, such as chromosome 16 in breast cancer and chromosome 10 in brain cancers. Overall, the number of pq split chromosomes in tumors is significantly associated with a reduced median patient survival in a pan-cancer analysis.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-18T00:00:00+00:00",
+  "type": "",
+  "score": 1.43
  }
 }
