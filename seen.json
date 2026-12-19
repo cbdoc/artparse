@@ -29458,5 +29458,15 @@
   "date": "2026-12-19T00:00:00+00:00",
   "type": "Article",
   "score": 0.95
+ },
+ "https://www.nature.com/articles/s41598-026-79953-6": {
+  "guid": "https://www.nature.com/articles/s41598-026-79953-6",
+  "title": "Disruption of the SIRT1\u2013miR34a axis links telomere epigenetic remodeling to arsenic-driven tumorigenesis",
+  "link": "https://www.nature.com/articles/s41598-026-79953-6",
+  "abstract": "Telomeres are epigenetically regulated chromatin domains essential for genome stability. Chronic arsenic exposure perturbs telomere homeostasis, yet the underlying epigenetic mechanisms remain incompletely defined. Here, we performed a cross-sectional study in arsenic-exposed regions of Murshidabad and arsenic-free areas of East Midnapore, West Bengal, comprising exposed individuals with skin lesions (WSL), without skin lesions (WOSL), unexposed controls (CON) (total N\u2009=\u2009360), and arsenic-induced skin tumor patients (N\u2009=\u200940). Arsenic exposure was associated with marked upregulation of telomeric repeat-containing RNA (TERRA) at 18p and XpYp loci in both blood and tumor tissues. Telomere length (TL) positively associates with TERRA expression and with increased TRF1 and TRF2 mRNA levels, indicating coordinated telomeric remodeling. Epigenetic profiling revealed significant global DNA hypermethylation, reduced histone acetyltransferase (HAT) activity, elevated histone deacetylase (HDAC) activity, and depletion of key heterochromatic marks (H3K9ac, H4K16ac, H4K20me3) in exposed and tumor groups. Interestingly, we identified upregulation of SIRT1 mRNA, accompanied by downregulation of miR34a, implicating disruption of the SIRT1\u2013miR34a axis in arsenic-driven telomere maintenance. Integrative machine learning analyses further prioritized SIRT1 (92.5%) and HDAC5 (62.5%) as key predictors of exposure and malignant transformation, with SIRT1 emerging as a potential early circulating biomarker. Importantly, \u03b2-carotene treatment in arsenic-exposed HEK cells partially restored the aberrant epigenetic landscape, supporting its role as a modulator of telomeric chromatin integrity. Collectively, our findings define a telomere-centered epigenetic framework for chronic arsenic toxicity and identify candidate molecular markers with diagnostic and therapeutic relevance.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-19T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.94
  }
 }
