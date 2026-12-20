@@ -29638,5 +29638,35 @@
   "date": "2026-12-19T00:00:00+00:00",
   "type": "",
   "score": 1.23
+ },
+ "https://www.nature.com/articles/s41523-026-01096-8": {
+  "guid": "https://www.nature.com/articles/s41523-026-01096-8",
+  "title": "EXO1 and SLC7A5 are associated with adverse outcome in ER-negative breast cancer",
+  "link": "https://www.nature.com/articles/s41523-026-01096-8",
+  "abstract": "Oestrogen receptor (ER)-negative breast cancer remains challenging due to its aggressive nature and limited targeted treatment options. While dysregulation of DNA mismatch repair and amino acid metabolism contribute to tumour progression, the relationship between these processes remains unclear. This study investigated the relationship between the DNA mismatch repair gene Exonuclease 1 (EXO1) and the amino acid transporter solute carrier family 7 member 5 (SLC7A5), focusing on ER-negative breast cancer. Transcriptomic and proteomic analyses were performed using public datasets (n\u2009=\u20096807) and the Nottingham breast cancer cohort (n\u2009=\u2009715). Functional effects were assessed following EXO1 and SLC7A5 knockdown in T47D and MDA-MB-231 cell lines. EXO1 expression correlated positively with SLC7A5 (r\u2009=\u20090.62, P\u2009&lt;\u20090.0001) and adverse clinicopathological features, including higher lymph node stage. High EXO1 and SLC7A5 expression was associated with higher tumour grade, hormone receptor negativity and the basal-like subtype. Combined high EXO1/SLC7A5 expression independently predicted poorer survival in ER-negative tumours (P\u2009=\u20090.03). Knockdown of EXO1 and SLC7A5 reduced proliferation and invasion, induced G2 phase arrest and increased apoptosis, with the greatest effects observed following combined silencing. These findings identify a clinically relevant association between metabolic adaptation and DNA repair pathways that highlights a potential therapeutic vulnerability warranting further investigation.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-20T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.06
+ },
+ "https://www.nature.com/articles/s41420-026-03497-x": {
+  "guid": "https://www.nature.com/articles/s41420-026-03497-x",
+  "title": "Immunogenic cell death coordinates microRNA programs in dendritic cells and tumor-derived extracellular vesicles",
+  "link": "https://www.nature.com/articles/s41420-026-03497-x",
+  "abstract": "Dendritic cells (DCs) orchestrate antitumor immunity by integrating antigenic material and danger signals released by dying cancer cells. Immunogenic cell death (ICD) promotes DC activation through the emission of damage-associated molecular patterns; however, how ICD-derived signals reprogram DCs at the post-transcriptional level remains poorly understood. In this study, we examined whether immunogenic tumor cell lysates (iTCLs), generated from lymphoma cells undergoing ICD and employed as a source of tumor-associated antigens for DC pulsing, differentially modulate microRNA (miRNA) regulatory networks in recipient DCs compared with conventional whole-tumor lysates derived from untreated cells. Moreover, we hypothesized that extracellular vesicles (EVs) released by ICD-stressed tumor cells contribute to tumor cell-DC immunogenic communication. Through miRNA-seq analyses, we identified a subset of upregulated miRNAs shared by iTCLs-pulsed DCs and the tumor cell source of iTCLs that target immune-related gene networks. Among these, miR-212-3p and miR-4284 were transcriptionally modulated in iTCL-pulsed DCs, indicating an active reprogramming of DC miRNA circuits in response to immunogenic tumor-derived signals. Moreover, inverse miRNA\u2013mRNA network analysis in iTCL-pulsed DCs and consequent experimental validation identified IL1R2 and CD1a, among miR-212-3p and miR-4284 common targets. Consistently, enhanced secretion of pro-inflammatory cytokines by iTCL-pulsed DCs supported a shift toward an immunostimulatory DC phenotype. In parallel, we showed that ICD reshapes tumor-derived EVs by increasing vesicle release, modifying their size distribution, and selectively enriching their cargo with miR-212-3p. Collectively, our findings revealed that ICD coordinates a miRNA-mediated communication axis between tumor cells and DCs, combining intrinsic DC reprogramming with selective EV-associated miRNA export. This multilayer regulatory mechanism adds a new dimension to ICD-driven antitumor immunity and highlights miRNA networks and EVs as potential tools to enhance immunogenic cancer therapies.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-20T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.12
+ },
+ "https://www.nature.com/articles/s42003-026-11526-9": {
+  "guid": "https://www.nature.com/articles/s42003-026-11526-9",
+  "title": "Dual regulation of CREB expression and phosphorylation mediated by FAT10 promotes hepatocellular carcinoma cell growth",
+  "link": "https://www.nature.com/articles/s42003-026-11526-9",
+  "abstract": "Accumulating evidence indicates that increased cyclic AMP response element-binding protein (CREB) protein expression and phosphorylation promote hepatocellular carcinoma (HCC) proliferation. However, whether a factor that simultaneously regulates CREB protein expression and phosphorylation, thus influencing HCC proliferation, exists remains elusive. Analyses of public databases and clinical HCC samples revealed that high CREB expression correlates with poor clinical outcomes. CREB overexpression promotes HCC cell proliferation. Human leukocyte antigen F locus-adjacent transcript 10 (FAT10) upregulates CREB expression to promote HCC growth. Mechanistically, FAT10 increases CREB expression-mediated transcriptional activity by stabilizing \u03b2-catenin; FAT10 also increases p-CREB-mediated transcriptional activity by promoting K63-linked polyubiquitination-mediated transforming growth factor-beta-activated kinase 1 (TAK1) phosphorylation. The characterization of clinical HCC samples revealed close associations of the FAT10/\u03b2-catenin/CREB and FAT10/p-TAK1/p-CREB pathways with HCC proliferation. Collectively, our findings identified FAT10 is a dual regulator of CREB expression and phosphorylation in HCC cells, expanding the current understanding of FAT10 function.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-20T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.96
  }
 }
