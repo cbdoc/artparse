@@ -29478,5 +29478,75 @@
   "date": "2026-12-19T00:00:00+00:00",
   "type": "Article",
   "score": 1.96
+ },
+ "https://www.nature.com/articles/s41389-026-00674-6": {
+  "guid": "https://www.nature.com/articles/s41389-026-00674-6",
+  "title": "Operational recommendations for defining and studying drug-tolerant persister cells in cancer",
+  "link": "https://www.nature.com/articles/s41389-026-00674-6",
+  "abstract": "Drug-tolerant persister cells (DTPs) are reversible, non-genetically fixed cancer-cell states that enable survival under otherwise lethal therapy and may seed relapse and acquired resistance. Yet the field remains limited by inconsistent terminology, variable experimental designs, and the frequent confusion between DTPs and related states such as transient survivors, quiescent cells, senescent cells, dormant cells, or resistant clones. Here, we propose operational recommendations for defining and studying DTPs in cancer. We clarify the conceptual boundaries of DTPs by prioritizing treatment-associated residual survival and the absence of stable resistance, while using recovery and reassessment of drug response to strengthen functional classification. We further outline experimental considerations for drug dosing, treatment duration, survival kinetics, washout-recovery assays, rechallenge testing, control design, model selection, and multi-omics profiling. Finally, we discuss common sources of bias and future opportunities for integrating DTP research with minimal residual disease monitoring and therapeutic intervention. These recommendations aim to improve reproducibility, cross-study comparability, and the translational relevance of DTP research.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-20T00:00:00+00:00",
+  "type": "Review Article",
+  "score": 1.59
+ },
+ "https://www.nature.com/articles/s41467-026-80959-x": {
+  "guid": "https://www.nature.com/articles/s41467-026-80959-x",
+  "title": "Deep learning framework for predicting fumarate hydratase deficient renal cell carcinoma from whole slide images",
+  "link": "https://www.nature.com/articles/s41467-026-80959-x",
+  "abstract": "Fumarate hydratase-deficient renal cell carcinoma (FH-dRCC) is a rare and aggressive kidney cancer with heterogeneous histological features that can lead to underrecognition and misdiagnosis. Here we show that the West China Hospital FH-dRCC Predicting Model (WCH-FHPM), a deep-learning model, predicts FH-dRCC status directly from haematoxylin and eosin-stained whole-slide images. We develop and evaluate WCH-FHPM using 1,014 slides from 785 patients in one training cohort and four independent testing cohorts. Across three validation cohorts, the model achieves areas under the receiver operating characteristic curve of 0.966-0.983 and shows higher performance than junior and senior pathologists in the pathologist reader study. Model-assisted assessment improves pathologists\u2019 accuracy and interobserver agreement. Model interpretation highlights three stromal features associated with FH-dRCC as potential morphological clues. A web-based platform maintains similar performance in a proof-of-concept evaluation. Together, these findings support WCH-FHPM as an assistive tool for predicting FH-dRCC and prioritizing cases for confirmatory testing. Fumarate hydratase-deficient renal cell carcinoma (FH-dRCC) is a rare and aggressive cancer that exhibits highly heterogeneous histologic features which make it susceptible to misdiagnosis. Here, the authors show that their framework West China Hospital FH-dRCC Predicting Model (WCH-FHPM) has the potential to identify FH- dRCC directly from haematoxylin and eosin (H&amp;E)-stained whole slide images (WSIs).",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-20T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.64
+ },
+ "https://www.nature.com/articles/s41598-026-82551-1": {
+  "guid": "https://www.nature.com/articles/s41598-026-82551-1",
+  "title": "Transcriptomic immune stratification of LUAD using putative exosome-related genes identifies POSTN as a potential target for anti-PD-1 combination therapy",
+  "link": "https://www.nature.com/articles/s41598-026-82551-1",
+  "abstract": "Exosomes play a key role in intercellular communication and immune regulation within the tumor microenvironment, yet their transcriptomic signatures in lung adenocarcinoma (LUAD) remain underexplored. This study aimed to evaluate the transcriptomic expression of genes previously annotated as exosome-related in LUAD and construct an immune score associated with immune infiltration and treatment response. We intersected LUAD differentially expressed genes (DEGs) with a literature- and database-curated list of exosome-related genes (ERGs), identifying 21 overlapping candidates. Cox regression analysis revealed 8 ERGs significantly associated with patient prognosis. Based on these genes, LUAD patients were classified into two molecular subtypes with distinct immune infiltration, stemness features, and survival outcomes. To quantify immune heterogeneity, we developed an immune score via LASSO regression using four genes (FGFR2, POSTN, HOXC6, and ABCB1), and validated it in independent bulk RNA-seq and clinically annotated single-cell datasets. Expression of these genes was further confirmed by qPCR in LUAD clinical samples. The two ERG-based LUAD molecular subtypes exhibited clear differences in immune-infiltration and interferon-related signatures, with one subgroup enriched in T cell and interferon-related pathways. Immune score was positively correlated with CD8+ T cell and NK cell infiltration, and stratified patients by survival and stemness level. Single-cell analysis showed that high-score patients harbored more immune-infiltrated tumors, and clinically annotated immunotherapy response data showed that a higher immune score was associated with better treatment outcomes. qPCR validation demonstrated consistent expression patterns, with POSTN upregulated nearly 8-fold and FGFR2 downregulated in tumor tissues. To functionally validate our model, we employed an immunocompetent syngeneic TC-1 murine tumor model and selectively silenced Postn using LNP-delivered siRNA. In this syngeneic TC-1 tumor model, Postn knockdown was associated with reduced tumor growth, and the combination with anti\u2013PD-1 showed greater tumor inhibition than either monotherapy in this exploratory experiment. These findings provide preliminary in vivo evidence and require confirmation in adequately powered, clinically relevant LUAD models. These findings provide preliminary in vivo evidence for the therapeutic relevance of Postn targeting, but further validation in more clinically relevant LUAD models is required. The four-gene transcriptomic score was associated with immune-infiltration patterns and immunotherapy response in the datasets analyzed. These findings support its potential value as an exploratory immune-stratification tool, but independent prospective validation is required before any clinical application.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-20T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.9
+ },
+ "https://www.nature.com/articles/s41698-026-01824-0": {
+  "guid": "https://www.nature.com/articles/s41698-026-01824-0",
+  "title": "Real-world evidence and artificial intelligence in the development of non-invasive biomarkers for precision oncology",
+  "link": "https://www.nature.com/articles/s41698-026-01824-0",
+  "abstract": "Circulating tumor DNA (ctDNA) analysis, a noninvasive biomarker, offers information for individualized treatment selection. However, the clinical implementation of ctDNA analysis remains suboptimal. Real-world evidence (RWE) can bridge this gap by extending investigations of ctDNA-guided interventions to broader populations and enabling longitudinal assessments. However, data heterogeneity and fragmentation limit the reproducibility of RWE. Artificial intelligence (AI) and machine learning (ML) provide solutions for abstracting complex and unstructured RWE. AI-guided decentralized strategies facilitate multicenter scalability by sharing only mathematical parameters without transferring raw data. ML models support the multimodal integration of clinical, genomic, imaging, pathological, and noninvasive biomarker data, thereby refining clinical risk stratification. Furthermore, AI-based imaging and histopathology analyses promote the development of novel non-invasive biomarkers, including radiomics and computational pathology. Advanced ML-driven algorithms can leverage RWE to generate digital twin models that simulate patient-specific&nbsp;disease trajectories&nbsp;in silico. The optimization and standardization of these technologies hold transformative potential to improve patient care.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-20T00:00:00+00:00",
+  "type": "Review",
+  "score": 1.27
+ },
+ "https://www.nature.com/articles/s41598-026-85156-w": {
+  "guid": "https://www.nature.com/articles/s41598-026-85156-w",
+  "title": "Clinical, genetic, and HCC-related characteristics of MASLD subtypes in a Japanese hepatology-based cohort",
+  "link": "https://www.nature.com/articles/s41598-026-85156-w",
+  "abstract": "A published classifier identifies cardiometabolic, liver-specific, and reference (originally termed \u201ccontrol\u201d) subtypes of metabolic dysfunction-associated steatotic liver disease (MASLD). We retrospectively analyzed 351 Japanese participants (49, 162, and 140 by subtype, respectively). Cirrhosis was most prevalent in the reference subtype (25.0%). An exploratory unweighted six-single-nucleotide-polymorphism (SNP) score differed among subtypes in the available-case analysis (n\u2009=\u2009173, p\u2009=\u20090.028), but not in the unadjusted complete-case analysis (n\u2009=\u2009158, p\u2009=\u20090.095). Age/sex-weighted comparisons suggested a higher score in the liver-specific than in the cardiometabolic subtype, including in complete cases; the contrast with the reference subtype was inconclusive. No individual SNP association remained significant after false discovery rate correction. Among 337 participants without baseline or prior hepatocellular carcinoma (HCC) or intrahepatic cholangiocarcinoma, five cases of HCC occurred during 1,512.8 person-years. Unadjusted HCC incidence differed among subtypes (log-rank p\u2009=\u20090.006). Five-year cumulative HCC incidences accounting for competing mortality were 10.6%, 1.1%, and 1.6%, respectively. The adjusted subtype association was not significant; estimates were imprecise and residual cirrhosis imbalance limited interpretation. Overall survival did not differ significantly. These findings characterize clinical and exploratory candidate-genetic heterogeneity in Japanese hepatology practice and highlight the importance of assessing fibrosis severity alongside subtype classification.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-20T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.74
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.17.774758v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.17.774758v1?rss=1",
+  "title": "Chromosomal instability and genomic evolution in gastrointestinal stromal tumors",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.17.774758v1?rss=1",
+  "abstract": "Chromosomal instability (CIN) fuels cancer evolution, but its role in oncogene-driven tumors with relatively simple genomes remains poorly understood. Gastrointestinal stromal tumor (GIST) is defined by KIT or PDGFRA dependency, low mutational burden and relatively simple karyotypes. In a clinically annotated multi-omic cohort of 148 biopsies spanning the entire spectrum of GIST clinical evolution, we uncovered pervasive chromosomal alterations associated with impaired patient outcomes. Initial near-diploid tumors accumulated loss of heterozygosity (LOH) prior to whole genome duplication (WGD), which was followed by additional numerical and structural alterations, including chromothripsis, while preserving pre-WGD LOH architecture, resulting in a distinctive loss-dominant cytogenetic model of tumor progression. Single-cell clonal evolution experiments and mitotic phenotyping demonstrated ongoing CIN and rapid karyotypic diversification, while paired biopsies suggested CIN-mediated evolution under tyrosine kinase inhibitor exposure in a subset of cases. Together, these findings establish CIN as a complementary evolutionary force alongside KIT/PDGFRA dependence.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-19T00:00:00+00:00",
+  "type": "",
+  "score": 2.02
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.18.775126v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.18.775126v1?rss=1",
+  "title": "Longitudinal cytogenetic and genomic profiling in newly diagnosed myelodysplastic syndrome",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.18.775126v1?rss=1",
+  "abstract": "Risk stratification in myelodysplastic syndromes (MDS) is heavily reliant on genomic features at diagnosis. However, the evolution of mutations and cytogenetic profiles and their correlation with leukemic transformation remain poorly understood. We longitudinally profiled 76 patients with MDS using serial cytogenetics and targeted sequencing of 57 myeloid genes, comprising 316 mutational and 387 cytogenetic events over up to 14 years of follow-up. Acquisition of new mutations during follow-up, but not baseline mutational burden, was associated with transformation to secondary acute myeloid leukemia (sAML; 69% vs 32%, p=0.004). Integration of mutational and cytogenetic changes defined four evolutionary trajectories: parallel (37%), mutation-only (30%), cytogenetic-only (13%), and stable (20%), with corresponding sAML rates of 71%, 61%, 50%, and 20%, respectively (p=0.011). Baseline DNMT3A mutations were associated with a stable evolutionary trajectory (p=0.047), with 50% of mutated patients showing minimal somatic or karyotypic evolution. In contrast, TP53 mutant patients were not enriched for any specific evolutionary trajectory despite significant associations with complex karyotype, high-risk IPSS-R, and shorter overall survival. Longitudinal acquisition of genomic alterations, rather than baseline mutational burden or individual mutation status, was associated with leukemic transformation in MDS. Integrating serial mutational and cytogenetic profiling may provide a more informative assessment of disease evolution and warrants prospective evaluation.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-19T00:00:00+00:00",
+  "type": "",
+  "score": 0.78
  }
 }
