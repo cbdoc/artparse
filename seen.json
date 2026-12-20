@@ -29468,5 +29468,15 @@
   "date": "2026-12-19T00:00:00+00:00",
   "type": "Article",
   "score": 0.94
+ },
+ "https://www.nature.com/articles/s41419-026-09562-8": {
+  "guid": "https://www.nature.com/articles/s41419-026-09562-8",
+  "title": "KCNA5 reprograms metabolic-immune crosstalk in non-small cell lung cancer through the Ca\u00b2\u207a/NFATC1/OGT axis",
+  "link": "https://www.nature.com/articles/s41419-026-09562-8",
+  "abstract": "Non-small cell lung cancer (NSCLC) remains a leading cause of cancer-related mortality. Metabolic reprogramming and immune evasion are recognized as core drivers of NSCLC progression, and identification of novel molecular targets that govern these processes is crucial for developing effective therapies. This study investigates the expression, biological functions, and underlying mechanisms of KCNA5, a voltage-gated potassium channel gene, in NSCLC. Bioinformatic analysis revealed significant downregulation of KCNA5 in NSCLC tissues, correlating with adverse clinical outcomes. Decreased KCNA5 expression was further confirmed in human NSCLC tissues and cells. Ectopic KCNA5 expression suppressed NSCLC cell proliferation and metastasis in vitro and in vivo, whereas KCNA5 depletion accelerated these malignant phenotypes. Transcriptomic and metabolic profiling indicated that KCNA5 suppresses glycolytic reprogramming, with overexpression reducing glucose uptake, lactate production, and extracellular acidification rate. Mechanistically, KCNA5 attenuated intracellular Ca\u00b2\u207a signaling, sequestering NFATC1 in the cytosol and impeding its direct transactivation of O-GlcNAc transferase (OGT), thereby restraining glycolytic activity. Elevated KCNA5 expression correlated with increased CD8\u207a T-cell infiltration and GZMB\u207a effectors. KCNA5 knockout reduced the proportion of CD8\u207a GZMB\u207a T cells upon PBMC co-culture, an effect partially rescued by OGT silencing. In syngeneic murine models, KCNA5 overexpression further enhanced the antitumor efficacy of PD-1 blockade. Finally, a novel KCNA5-targeting nanobody, VHH957, suppressed NSCLC progression in vivo, with no obvious histopathological abnormalities observed in the heart, liver, and kidneys. Collectively, these findings indicate that KCNA5 functions as a tumor suppressor in NSCLC by restraining glycolysis and immune evasion via the Ca\u00b2\u207a/NFATC1/OGT axis. Enhancing KCNA5 expression or function may represent a potential therapeutic strategy to overcome metabolic adaptation and sensitize NSCLC to immunotherapy.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-19T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.96
  }
 }
