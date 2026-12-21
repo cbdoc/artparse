@@ -29888,5 +29888,155 @@
   "date": "2026-12-21T00:00:00+00:00",
   "type": "Article",
   "score": 0.65
+ },
+ "https://www.nature.com/articles/s43018-026-01320-1": {
+  "guid": "https://www.nature.com/articles/s43018-026-01320-1",
+  "title": "Cancer research through the prism of 2026",
+  "link": "https://www.nature.com/articles/s43018-026-01320-1",
+  "abstract": "Nature Cancer, Published online: 21 December 2026; doi:10.1038/s43018-026-01320-1 Our December issue focuses on 2026 in cancer research and oncology through news features, commissioned opinion pieces and research articles highlighted by the editorial team.",
+  "source": "Nature Cancer",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "",
+  "score": 0.77
+ },
+ "https://www.nature.com/articles/s43018-026-01319-8": {
+  "guid": "https://www.nature.com/articles/s43018-026-01319-8",
+  "title": "A first-in-class KEAP1-dependent inhibitor of NRF2 shows anti-cancer efficacy in multiple tumor types",
+  "link": "https://www.nature.com/articles/s43018-026-01319-8",
+  "abstract": "Nature Cancer, Published online: 21 December 2026; doi:10.1038/s43018-026-01319-8 A first-in-class KEAP1-dependent inhibitor of NRF2 shows anti-cancer efficacy in multiple tumor types",
+  "source": "Nature Cancer",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "",
+  "score": 2.17
+ },
+ "https://www.nature.com/articles/s43018-026-01272-6": {
+  "guid": "https://www.nature.com/articles/s43018-026-01272-6",
+  "title": "Targeting KRAS G12D and the next frontier of RAS-directed therapy",
+  "link": "https://www.nature.com/articles/s43018-026-01272-6",
+  "abstract": "KRAS G12D-targeted therapies are rapidly reshaping the RAS treatment landscape. Early clinical successes established KRAS G12D as an important target and accelerated the development of diverse therapeutic approaches. In this Clinical Outlook, we discuss their impact on the future of RAS-directed therapy.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Clinical Outlook",
+  "score": 1.93
+ },
+ "https://www.nature.com/articles/s43018-026-01310-3": {
+  "guid": "https://www.nature.com/articles/s43018-026-01310-3",
+  "title": "AI and the autonomous future of cancer research labs",
+  "link": "https://www.nature.com/articles/s43018-026-01310-3",
+  "abstract": "In 2026, AI scientists generated hypotheses, selected experiments to test them, and directed robots to run the experiments. Their value for cancer research will depend on a range of factors, from the quality of tumor models to their ability to learn from new experimental results. We outline a path from optimization tasks to autonomous discovery.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Comment",
+  "score": 0.75
+ },
+ "https://www.nature.com/articles/s43018-026-01299-9": {
+  "guid": "https://www.nature.com/articles/s43018-026-01299-9",
+  "title": "Calibrating the AI-enabled cancer lab as a new instrument",
+  "link": "https://www.nature.com/articles/s43018-026-01299-9",
+  "abstract": "Artificial intelligence (AI) is rapidly entering every aspect of cancer research laboratories, from designing experiments to analyzing data and assisting in hypothesis generation. We argue that AI tools should be held to the same standards as any new experimental technology, including reliability, reproducibility and independent validation.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Comment",
+  "score": 0.76
+ },
+ "https://www.nature.com/articles/s43018-026-01304-1": {
+  "guid": "https://www.nature.com/articles/s43018-026-01304-1",
+  "title": "Cancer drug approvals and setbacks in 2026",
+  "link": "https://www.nature.com/articles/s43018-026-01304-1",
+  "abstract": "Nature Cancer, Published online: 21 December 2026; doi:10.1038/s43018-026-01304-1 RAS inhibitors, cancer vaccines and degraders take center stage.",
+  "source": "Nature Cancer",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "",
+  "score": 1.74
+ },
+ "https://www.nature.com/articles/s41420-026-03504-1": {
+  "guid": "https://www.nature.com/articles/s41420-026-03504-1",
+  "title": "Single-cell and spatial multi-omics delineate MIF-centered resistant niches and vascular\u2013stromal remodeling in rectal cancer following neoadjuvant chemotherapy",
+  "link": "https://www.nature.com/articles/s41420-026-03504-1",
+  "abstract": "Patients with locally advanced rectal cancer show heterogeneous responses to neoadjuvant chemotherapy (nCT), and the contribution of the tumor microenvironment to this heterogeneity remains unclear. Here, we integrated single-cell RNA sequencing (20 tissue specimens) and Stereo-seq spatial transcriptomics (six tumor specimens) with histological and functional validation to characterize the tumor microenvironment associated with differential nCT responses. We identified 14 major cellular populations and distinct patterns of microenvironmental remodeling. Responder tumors exhibited reduced malignant-cell abundance and enrichment of endothelial, fibroblast, mural, and non-malignant epithelial compartments. Non-negative matrix factorization identified a responder-associated tissue-reconstruction program characterized by enrichment of inflammatory ACKR1\u207a endothelial cells and enhanced fibroblast-derived collagen signaling, particularly COL1A1/2\u2013CD44 interactions. In contrast, non-responder tumors exhibited increased intercellular communication and intensified MIF-centered signaling involving the MIF\u2013(CD74\u2009+\u2009CXCR4) and MIF\u2013(CD74\u2009+\u2009CD44) axes. A distinct REG1A\u207a malignant epithelial population was enriched in non-responders and displayed enhanced xenobiotic metabolism, IL6\u2013JAK\u2013STAT3 signaling, transcriptional features associated with cellular plasticity, and putative MIF-related transcriptional regulation. Spatial transcriptomics and multiplex immunofluorescence supported the spatial organization of MIF-associated tumor\u2013immune niches. Elevated MIF expression in non-responder tumors was associated with worse overall survival. Functionally, MIF depletion enhanced oxaliplatin-mediated inhibition of clonogenic growth, migration, and patient-derived organoid expansion, whereas MIF overexpression attenuated the antitumor efficacy of oxaliplatin in vivo. Together, these findings delineate divergent multicellular ecosystems associated with nCT response in rectal cancer, characterized by vascular\u2013stromal remodeling in responders and REG1A\u207a malignant-cell states coupled with MIF-centered tumor\u2013immune communication in non-responders. These findings support further investigation of MIF inhibition as a strategy to improve oxaliplatin sensitivity in rectal cancer.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.22
+ },
+ "https://www.nature.com/articles/s41419-026-09453-y": {
+  "guid": "https://www.nature.com/articles/s41419-026-09453-y",
+  "title": "CDK4/6 inhibition stabilizes B7-H3 through the HSF1\u2013HSPA8 axis and potentiates enoblituzumab-mediated NK-cell ADCC in diffuse midline gliomas",
+  "link": "https://www.nature.com/articles/s41419-026-09453-y",
+  "abstract": "Diffuse midline glioma (DMG) is a lethal pediatric brain tumor with no effective therapies. The recurrent H3K27M histone mutation epigenetically silences P16INK4A, driving aberrant CDK4/6 activation and rendering CDK4/6 a rational therapeutic target. Here, we demonstrate that palbociclib, an FDA-approved CDK4/6 inhibitor, suppresses DMG proliferation and induces therapy-induced senescence (TIS), but fails to enhance antibody-independent NK cell-mediated cytotoxicity. Instead, palbociclib dose-dependently elevates cell-surface B7-H3 expression across multiple DMG cell lines, thereby potentiating enoblituzumab-mediated antibody-dependent cell-mediated cytotoxicity (ADCC). Mechanistically, CDK4/6 inhibition reduces HSF1 phosphorylation at serine 326, attenuating HSF1 transcriptional activity and suppressing its downstream target HSPA8, a key chaperone-mediated autophagy (CMA) effector. Reduced HSPA8 impairs CMA-mediated lysosomal degradation of B7-H3, leading to its accumulation on the tumor cell surface. Co-immunoprecipitation and HSF1 domain-mapping assays supported an interaction between CDK4 and HSF1 involving the DNA-binding and HR-A/B oligomerization domains of HSF1. In an orthotopic xenograft model, the triple combination of palbociclib, NK-92MICD16 and enoblituzumab achieved the greatest tumor growth inhibition and survival benefit, with no overt histopathological toxicity detected in major organs. Collectively, our findings uncover the CDK4\u2013HSF1\u2013HSPA8\u2013B7-H3 signaling axis and provide a mechanistic rationale for combining CDK4/6 inhibition with B7-H3-targeted immunotherapy as a novel therapeutic strategy for DMG.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Article",
+  "score": 2.38
+ },
+ "https://www.nature.com/articles/s41419-026-09508-0": {
+  "guid": "https://www.nature.com/articles/s41419-026-09508-0",
+  "title": "PGM3-driven hexosamine biosynthesis facilitates hepatocellular carcinoma progression through YBX1 O-glcNAcylation",
+  "link": "https://www.nature.com/articles/s41419-026-09508-0",
+  "abstract": "Phosphoglucomutase 3 (PGM3) is one of the rate-limiting enzymes in the hexosamine biosynthesis pathway (HBP) and a key regulator of HBP metabolic output. Although the functional role of PGM3 has been validated in various tumors, its function and molecular mechanism in hepatocellular carcinoma (HCC) remain to be elucidated. This study found that PGM3 expression is upregulated in HCC tissues, and high PGM3 expression is closely associated with poor prognosis in HCC patients. In vitro and in vivo results demonstrated that PGM3 enhances UDP-GlcNAc synthesis and protein O-GlcNAcylation, thereby promoting HCC proliferation, migration, and invasion. Further O-GlcNAcylomic sequencing of HCC cells identified Y-box binding protein 1 (YBX1) as a key substrate for PGM3-mediated O-GlcNAcylation. Notably, O-GlcNAcylation of YBX1 at a specific serine residue (Ser165) enhances its nuclear translocation, thereby promoting the transcription of its downstream molecule EGFR and PKM2. Additionally, we validated that FR054, a novel reported PGM3 inhibitor, retards HCC progression by diminishing PGM3-mediated O-GlcNAcylation. Collectively, our findings reveal the potential therapeutic value of targeting the PGM3-HBP-YBX1 signaling axis in HCC.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.53
+ },
+ "https://www.nature.com/articles/s44172-026-00825-y": {
+  "guid": "https://www.nature.com/articles/s44172-026-00825-y",
+  "title": "Computational design maps of aluminum and Au open-shell nanostructures for photothermal applications in the NIR-II/III windows",
+  "link": "https://www.nature.com/articles/s44172-026-00825-y",
+  "abstract": "Cancer remains a leading cause of mortality, and deep-seated tumors are difficult to treat because conventional therapies can suffer from limited penetration and off-target toxicity. Photothermal therapy (PTT) in the low-scattering NIR-II (1000\u20131350 nm) and NIR-III (1400\u20131850 nm) windows offers a minimally invasive alternative but requires efficient, spectrally tunable photothermal agents. We develop and benchmark a nanoparticle-scale finite-element multiphysics framework for SiO2-core open-shell plasmonic nanostructures with spherical, rod, and bipyramidal geometries and Al or Au shells. The framework maps geometry to localized surface plasmon resonance (LSPR), absorption\u2013scattering balance, photothermal conversion efficiency (PCE), and local temperature response in a homogeneous tissue-like medium under prescribed plane-wave irradiation. The model is benchmarked against the optical and thermal response of a 100 nm Au nanosphere. Thin, partially covered shells promote inner\u2013outer mode hybridization and rim/tip field localization, yielding the performance order bipyramid &nbsp;&gt;&nbsp;rod &nbsp;&gt;&nbsp;sphere. Al structures achieve PCE values of approximately 30%-71% across 820\u20131030 nm, while Au structures reach about 78% near 1580 nm. Transient analysis reveals geometry-dependent thermal time constants. It does not model tissue-scale optical transport and therefore does not predict treatment depth, ablation volume, or clinical efficacy. The framework provides comparative nanoparticle-scale design guidance for future synthesis and multiscale modeling. Hannaneh Dortaj and Saeed Baghaee Ivriq developed a benchmarked finite-element framework to map the optical and photothermal response of Al and Au SiO2-core open-shell spheres, rods and bipyramids across the NIR-II/III windows. Bipyramids give the strongest field localization, while Al performs best near 820-1030 nm and Au reaches 78% PCE near 1580 nm.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.63
+ },
+ "https://www.nature.com/articles/s41389-026-00680-8": {
+  "guid": "https://www.nature.com/articles/s41389-026-00680-8",
+  "title": "Combinatorial tumor suppressor gene targeting immortalizes primary pancreatic ductal cells resulting in site-specific structural rearrangements",
+  "link": "https://www.nature.com/articles/s41389-026-00680-8",
+  "abstract": "Pancreatic carcinoma develops from pre-cancerous lesions. Limited sensitivity of current imaging modalities and biomarkers challenges early detection. Recent findings from murine in vivo models revealed early deterministic structural patterns following heterozygous TP53 alteration. Few pancreatic duct cell culture models exist to study similar molecular concepts in the earlier stages of the disease process. A Golden Gate assembly cloning method was used to generate multiplexed vectors that targeted the main pancreatic carcinoma driver genes (KRAS, CDKN2A, TP53, SMAD4). Their transient transfection was implemented in six experimental arms in both, HEK293T and primary ductal cells. Immortalized cell lines were characterized via established in vitro assays. In-depth whole exome (\u2009~\u200963X) and nanopore sequencing (\u2009~\u200911X) at two distinct evolutionary time points was conducted. Multiplexed vectors targeted main driver genes with an observed NHEJ (non-homologous end joining) efficiency of up to 26%. Following transient transfection of primary pancreatic ductal cells, six cell lines were generated from three patient samples, all of which exhibited loss of function in the two genes, CDKN2A and TP53. The immortalized cell lines maintained a duct epithelial phenotype. Genomic analysis confirmed gene editing and revealed reproducible, site-specific structural changes at breakpoint-associated regions that evolved consistently from early (P10) to later (P25) passages. Our study successfully demonstrated the immortalization of pancreatic duct epithelial cells through combinatorial CRISPR/Cas9 gene editing. The methodology could be expanded to other difficult-to-transfect cells and may then inflict site-specific complex genomic changes for modeling earlier carcinogenic processes.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.72
+ },
+ "https://www.nature.com/articles/s42003-026-11633-7": {
+  "guid": "https://www.nature.com/articles/s42003-026-11633-7",
+  "title": "Widening the therapeutic window of amanitin-based ADCs by understanding its off-target toxicity",
+  "link": "https://www.nature.com/articles/s42003-026-11633-7",
+  "abstract": "Antibody drug conjugates (ADCs) aim to reduce unwanted toxicities of chemotherapeutics by targeted delivery of cytotoxic agents to tumors. However, many ADCs are limited by a narrow therapeutic window (TW). Here we demonstrate how understanding off-target toxicity mechanisms can widen the TW of ADCs, using amatoxin-based ADCs (ATACs) as example. We show that ATAC-mediated liver toxicity is caused by unspecific ADC uptake into liver cells, at least partially mediated by Fc\u03b3-receptors (Fc\u03b3R). Based on this knowledge we improved the tolerability of ATACs while maintaining efficacy following two approaches: i) reducing ADC uptake in the liver by reduction of Fc\u03b3R binding and ii) modifying administration from intravenous to subcutaneous delivery to optimize hepatic uptake kinetics and reduce peak exposure. This illustrates how rational-driven molecular engineering combined with PK optimization can improve the TW of ADCs in a platform-based manner, emphasizing the importance of understanding the toxicity mechanism of ADCs.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.57
+ },
+ "https://www.nature.com/articles/s41419-026-09548-6": {
+  "guid": "https://www.nature.com/articles/s41419-026-09548-6",
+  "title": "CALD1/IGF2BP1 complex promotes cisplatin resistance in bladder cancer via recognizing m\u2076A modification",
+  "link": "https://www.nature.com/articles/s41419-026-09548-6",
+  "abstract": "Chemoresistance is a major therapeutic challenge in advanced bladder cancer (BCa). N6-methyladenosine (m6A) modification plays an important biological function in a variety of tumors, and its underlying mechanisms in cisplatin (CDDP) resistance of BCa remain elusive. Here, we established a cisplatin-resistant xenograft model of human BCa through long-term intermittent chemotherapy and identified CALD1 as a critical determinant of cisplatin resistance in BCa. Clinically, CALD1 was highly expressed in BCa and was associated with poor outcomes. Knockdown of CALD1 promoted the chemosensitivity of BCa to cisplatin in multiple preclinical models. Mechanistically, CALD1 interacted with the RRM1 domain of insulin-like growth factor 2 mRNA-binding protein 1 (IGF2BP1), which enhanced the mRNA stability of the downstream gene RFC4 in an m6A-dependent manner. The elevated RFC4 potentiated tumor cell stemness and promoted cisplatin resistance in BCa. Importantly, silencing of RFC4 could reverse the reduction of chemosensitivity mediated by the CALD1/IGF2BP1 complex. Collectively, these findings identify that targeting the CALD1/IGF2BP1-RFC4 axis may represent a novel strategy to reverse cisplatin chemoresistance.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.41
+ },
+ "https://www.nature.com/articles/s41698-026-01849-5": {
+  "guid": "https://www.nature.com/articles/s41698-026-01849-5",
+  "title": "Integrating HPV genomic status and Immunoscore for risk stratification in HPV-associated oropharyngeal cancer",
+  "link": "https://www.nature.com/articles/s41698-026-01849-5",
+  "abstract": "Robust prognostic biomarkers are needed to guide de-escalation trials for HPV-associated oropharyngeal squamous cell carcinoma (OPSCC). Although the prognostic value of HPV genomic status has been described, evidence remains debated. We evaluated whether combining HPV genomic status with Immunoscore (IS) improves risk stratification. In 146 HPV-associated OPSCC patients, HPV genomic status, classified as episomal (WT_HPV) or integrated/structural variants (Non-WT_HPV), was determined using Capture HPV and next-generation sequencing. IS (High/Low) was assessed by CD3/CD8 immunohistochemistry. RNA sequencing and sequential immunofluorescence (seqIF) profiling explored the relationship between the tumor microenvironment and HPV genomic status. Of 146 patients, 82 (56%) were IS-High and 64 (44%) IS-Low. WT_HPV was identified in 29 patients (19.9%) and was associated with superior 3-year disease-free survival (DFS) compared with Non-WT_HPV (96.6% vs. 73.1%, P\u2009=\u20090.01). Among IS-Low patients, WT_HPV had outcomes comparable to IS-High patients (P\u2009&gt;\u20090.05) and better than IS-Low/Non-WT_HPV patients (P\u2009=\u20090.027). Adding WT_HPV to IS and clinical variables improved prognostic performance (LRT P\u2009=\u20090.018). Transcriptomic, IS, and seqIF analyses revealed no significant differences in adaptive immune components between WT_HPV and other tumors. Episomal HPV status complements Immunoscore and clinical factors to refine prognostic stratification, supporting their integration for improved risk stratification.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.86
+ },
+ "https://www.nature.com/articles/s41392-026-03168-4": {
+  "guid": "https://www.nature.com/articles/s41392-026-03168-4",
+  "title": "Gluing anaplastic lymphoma kinase to destruction: overcoming kinase-inhibitor resistance",
+  "link": "https://www.nature.com/articles/s41392-026-03168-4",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Research Highlight",
+  "score": 1.61
  }
 }
