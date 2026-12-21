@@ -79,16 +79,6 @@
   "type": "Article",
   "score": 0.3
  },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)01016-0?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01016-0?rss=yes",
-  "title": "A geothermal amoeba sets a new upper temperature limit for eukaryotes",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01016-0?rss=yes",
-  "abstract": "The amoeba Incendiamoeba cascadensis demonstrates that eukaryotic life can withstand temperatures beyond what was thought possible and sheds light on molecular strategies for survival in extreme heat.",
-  "source": "Cell",
-  "date": "2026-09-22T00:00:00+00:00",
-  "type": "Short article",
-  "score": 0.02
- },
  "https://aacrjournals.org/cancerdiscovery/article/16/10/2060/788544/Asynchronous-Evolution-of-Epithelium-and-Stroma": {
   "guid": "https://aacrjournals.org/cancerdiscovery/article/16/10/2060/788544/Asynchronous-Evolution-of-Epithelium-and-Stroma",
   "title": "Asynchronous Evolution of Epithelium and Stroma Differentiates Precursor Lesions from Pancreatic Cancer",
@@ -919,26 +909,6 @@
   "type": "",
   "score": 0.95
  },
- "https://www.nature.com/articles/s43018-026-01202-6": {
-  "guid": "https://www.nature.com/articles/s43018-026-01202-6",
-  "title": "Adipocyte methionine reduction promotes cancer cachexia",
-  "link": "https://www.nature.com/articles/s43018-026-01202-6",
-  "abstract": "Nature Cancer, Published online: 22 September 2026; doi:10.1038/s43018-026-01202-6 Cancer cachexia is a common wasting syndrome in individuals with cancer that involves activation of PKA in white adipose tissue, but the mechanisms that control PKA activity are unclear. A study now identifies iron-activated MSRA as a regulator of PKA in cancer cachexia, which reduces oxidized PKA and thereby increases PKA activity.",
-  "source": "Nature Cancer",
-  "date": "2026-09-22T00:00:00+00:00",
-  "type": "",
-  "score": 0.88
- },
- "https://www.nature.com/articles/s43018-026-01234-y": {
-  "guid": "https://www.nature.com/articles/s43018-026-01234-y",
-  "title": "An iron-regulated methionine redox axis governs adipose browning and cancer cachexia",
-  "link": "https://www.nature.com/articles/s43018-026-01234-y",
-  "abstract": "Nature Cancer, Published online: 22 September 2026; doi:10.1038/s43018-026-01234-y Chio and colleagues describe an iron-dependent pathway with a role in the induction of cancer cachexia-linked events such as adipose browning and identify methionine sulfoxide reductase A as an important and targetable factor in this process.",
-  "source": "Nature Cancer",
-  "date": "2026-09-22T00:00:00+00:00",
-  "type": "",
-  "score": 1.15
- },
  "https://www.nature.com/articles/s41568-026-00984-2": {
   "guid": "https://www.nature.com/articles/s41568-026-00984-2",
   "title": "Boosting CAR T cell efficacy in cancer with metabolic insights from design to diet",
@@ -978,26 +948,6 @@
   "date": "2026-10-01T00:00:00+00:00",
   "type": "",
   "score": 0.42
- },
- "https://www.nature.com/articles/s41568-026-00980-6": {
-  "guid": "https://www.nature.com/articles/s41568-026-00980-6",
-  "title": "From blunt-force treatment to precision: 25 years of transformation in cancer research",
-  "link": "https://www.nature.com/articles/s41568-026-00980-6",
-  "abstract": "Nature Reviews Cancer, Published online: 22 September 2026; doi:10.1038/s41568-026-00980-6 This Editorial marks the 25th anniversary of Nature Reviews Cancer. On this milestone we contemplate how our view of cancer has changed over the past 25 years and speculate on what the future holds.",
-  "source": "Nature Reviews Cancer",
-  "date": "2026-09-22T00:00:00+00:00",
-  "type": "",
-  "score": 0.78
- },
- "https://www.nature.com/articles/s41568-026-00979-z": {
-  "guid": "https://www.nature.com/articles/s41568-026-00979-z",
-  "title": "Replication stress in cancer: origins, consequences and therapeutic opportunities",
-  "link": "https://www.nature.com/articles/s41568-026-00979-z",
-  "abstract": "Nature Reviews Cancer, Published online: 22 September 2026; doi:10.1038/s41568-026-00979-z Replication stress drives genomic instability, tumour evolution and therapeutic adaptation, yet also creates exploitable vulnerabilities. In this Review, Chen and Zou discuss how chronic replication stress shapes cancer biology and how emerging therapies are targeting the pathways that enable tumour cells to survive it.",
-  "source": "Nature Reviews Cancer",
-  "date": "2026-09-22T00:00:00+00:00",
-  "type": "",
-  "score": 1.99
  },
  "https://www.nature.com/articles/s41392-026-03039-y": {
   "guid": "https://www.nature.com/articles/s41392-026-03039-y",
@@ -4168,16 +4118,6 @@
   "date": "2026-10-15T00:00:00+00:00",
   "type": "Article",
   "score": 0.99
- },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)01022-6?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01022-6?rss=yes",
-  "title": "Switching of transcriptional control from interferon regulatory factor 2 to interferon regulatory factor 1 drives innate immune cell activation",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01022-6?rss=yes",
-  "abstract": "Toll-like receptor signaling activates proinflammatory interferon-stimulated genes (ISGs) even in the absence of interferon by triggering a shift from IRF2 to IRF1 occupancy at ISG promoters and enhancers. Newly translated IRF1 promotes proteasomal degradation of the weaker transcriptional activator IRF2 by engaging the E3 ubiquitin ligase SPOP.",
-  "source": "Cell",
-  "date": "2026-09-22T00:00:00+00:00",
-  "type": "Article",
-  "score": 0.94
  },
  "https://www.cell.com/cell/fulltext/S0092-8674(26)01070-6?rss=yes": {
   "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01070-6?rss=yes",
@@ -29668,5 +29608,35 @@
   "date": "2026-12-20T00:00:00+00:00",
   "type": "Article",
   "score": 0.96
+ },
+ "https://www.nature.com/articles/s41598-026-71985-2": {
+  "guid": "https://www.nature.com/articles/s41598-026-71985-2",
+  "title": "A dual-channel deep learning model for rapid diagnosis and Gleason grading of prostate cancer",
+  "link": "https://www.nature.com/articles/s41598-026-71985-2",
+  "abstract": "Prostate cancer is the second most common cancer worldwide, and how to implement Gleason grade diagnosis using computer-aided diagnosis and treatment methods has become a hot research topic. This paper proposes a dual-channel rapid diagnosis deep learning model based on prostate cancer WSI images. On the EfficientNet backbone network, two channels are set to extract global and local features of WSI images respectively, and the spatial-channel dual attention mechanism (CBAM) module is introduced into the channels. CBAM can focus on key pathological regions and effectively suppress stromal interference. Finally, the features of the two channels are fused with each other, and ECA is used for attention focusing to improve classification accuracy. The proposed model achieves an accuracy of 96.28 $$\\%$$ for Gleason grade recognition, which is superior to common pathological grading models. Moreover, the proposed model has a small variance and certain robustness. In ablation experiments, the classification accuracy is about 5 $$\\%$$ higher than that of the EfficientNetV2_b3 framework, providing a new solution for the application of deep learning algorithms in prostate cancer image detection.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.58
+ },
+ "https://www.nature.com/articles/s41598-026-54199-4": {
+  "guid": "https://www.nature.com/articles/s41598-026-54199-4",
+  "title": "The novel circRNA_0022587/miR-216a-5p/PRKCE axis restricts glioblastoma (GBM) progression",
+  "link": "https://www.nature.com/articles/s41598-026-54199-4",
+  "abstract": "GBM is the most common primary neuroepithelial tumor in adults, characterized by an extremely poor clinical prognosis. The roles and mechanisms by which circRNAs regulate biological behaviors associated with GBM remain poorly understood. In this study, quantitative real-time PCR (qRT-PCR) and fluorescence in situ hybridization (FISH) were employed to determine the cellular localization as well as the expression regulatory relationships within the circRNA-0022587/miR-216a-5p/PRKCE axis. Dual-luciferase reporter assays along with RNA pulldown experiments confirmed direct binding interactions among these molecules. Additionally, CCK-8 assays, wound-healing assays, Transwell invasion assays, Western blotting analyses, and immunohistochemistry (IHC) were conducted to investigate how this axis affects GBM biological behaviors both in vitro and in vivo. circRNA_0022587 is significantly downregulated GBM cell lines and predominantly localized in the cytoplasm. By acting as a competing endogenous RNA (ceRNA), circRNA_0022587 sequesters miR-216a-5p, thereby relieving its inhibitory effect on PRKCE and leading to increased PRKCE expression at both mRNA and protein levels. Activation of the circRNA_0022587/miR-216a-5p/PRKCE axis suppresses GBM cell proliferation and migration in vitro and in vivo. Mechanistic analyses further demonstrate that this functional inhibition is mediated through the modulation of key proliferation markers (PCNA and Ki-67) and epithelial-mesenchymal transition (EMT)-related proteins (N-cadherin and E-cadherin). Our findings indicate that this axis inhibits GBM progression by precisely regulating proteins associated with proliferation and migration, representing a potential novel therapeutic direction for treating GBM.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.03
+ },
+ "https://www.nature.com/articles/s41598-026-84885-2": {
+  "guid": "https://www.nature.com/articles/s41598-026-84885-2",
+  "title": "Quantum-enhanced deep learning for MRI-based radiologically suspicious pelvic lymph node segmentation in colorectal cancer",
+  "link": "https://www.nature.com/articles/s41598-026-84885-2",
+  "abstract": "This retrospective study evaluated a quantum-enhanced deep learning framework for segmentation of radiologically suspicious pelvic lymph nodes (PLNs) on MRI in patients with colorectal cancer. We analyzed 116 pelvic MRI examinations from 116 patients (mean age, 61.08\u2009\u00b1\u200912.72 years; 83 men [71.55%]) acquired between January 2019 and June 2024, comprising 866 radiologically suspicious PLNs annotated on T2-weighted imaging. A quantum-enhanced module was integrated into nnU-Net and nnFormer, and performance was evaluated using instance-level detection rate at intersection-over-union (IoU) of 0.1, Dice similarity coefficient (DSC), and IoU, with additional analyses stratified by lymph node size and anatomical region. Q-nnUNet with 8 qubits achieved the highest nodal-level DSC (51.7% \u00b1 38.9%) and IoU (43.8% \u00b1 35.0%), with a DR@0.1 of 67.3% versus 65.5% for reference nnU-Net. At the patient level, no single model consistently achieved the highest performance across metrics, and no quantum-enhanced model demonstrated statistically significant superiority over its corresponding reference architecture after Bonferroni correction. At the nodal level, the largest numerical DSC difference was observed for medium-sized nodes measuring 5\u20139&nbsp;mm (62.0% \u00b1 36.6% versus 55.7% \u00b1 38.7% for baseline nnUNet). Lesion-level precision at an IoU of 0.1 ranged from 44.9% to 63.6%, with 1.82\u20133.91 false positives per patient. Mesorectal nodes were detected most reliably, whereas no model detected small obturator nodes. In an exploratory subgroup of three medium-sized internal iliac nodes, Q-nnFormer with 8 qubits achieved a DSC of 89.4% \u00b1 1.3%. In this exploratory evaluation, the quantum-enhanced models performed comparably to their reference architectures, with small numerical differences in selected node-size and anatomical subgroups that were not statistically established; larger independent studies are needed to determine whether these differences are robust and generalizable.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.53
  }
 }
