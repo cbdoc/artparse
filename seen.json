@@ -29638,5 +29638,255 @@
   "date": "2026-12-21T00:00:00+00:00",
   "type": "Article",
   "score": 0.53
+ },
+ "https://www.nature.com/articles/s43018-026-01291-3": {
+  "guid": "https://www.nature.com/articles/s43018-026-01291-3",
+  "title": "Cancer cells share thymidylate to sustain proliferation",
+  "link": "https://www.nature.com/articles/s43018-026-01291-3",
+  "abstract": "Cancer cells that cannot synthesize thymidylate can keep dividing by acquiring it from neighboring cells through gap junctions. This contact-dependent sharing supports tumor growth in mouse models and may weaken responses to therapies that block thymidylate synthesis.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Research Briefing",
+  "score": 1.31
+ },
+ "https://www.nature.com/articles/s43018-026-01296-y": {
+  "guid": "https://www.nature.com/articles/s43018-026-01296-y",
+  "title": "Putting T cell engagers in motion",
+  "link": "https://www.nature.com/articles/s43018-026-01296-y",
+  "abstract": "Solid tumors present physical barriers that reduce the penetration of T cell engagers, resulting in suboptimal activity limited by systemic drug toxicity. An aptamer-coated nanoparticle combines light-driven motion with T cell engagement and inflammatory tumor cell death to improve tumor access and restrict where immune activation begins.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "News & Views",
+  "score": 1.15
+ },
+ "https://www.nature.com/articles/s43018-026-01288-y": {
+  "guid": "https://www.nature.com/articles/s43018-026-01288-y",
+  "title": "An infrared-controlled T cell-engaging nanorobot targets nucleolin for mechanically controlled immunotherapy in solid tumors",
+  "link": "https://www.nature.com/articles/s43018-026-01288-y",
+  "abstract": "Bispecific T cell engagers (BiTEs) redirect T cells for cancer immunotherapy, but their application in solid tumors is limited by poor penetration, insufficient co-stimulation and adverse effects. Here we develop a near-infrared light-driven bispecific T cell-engaging nanorobot (BiTE-robot) capable of deep tumor penetration that mechanically modulates T cell receptor (TCR)-CD3 engagement and induces sufficient co-stimulation. BiTE-robots are constructed by functionalizing Janus Au\u2013Cu2O nanoparticles with CD3- and nucleolin-targeting aptamers. The self-thermophoretic motion of the BiTE-robot promotes tumor accumulation and penetration, thereby improving its access to T cells and tumor cells. Under remote light control, the BiTE-robot exerts controllable mechanical force on TCR\u2013CD3 and tumor cells, inducing localized co-stimulatory signals and T cell effector functions via different mechanosensitive ion conduction pathways. In vivo, BiTE-robot treatment significantly inhibits tumor growth without apparent adverse effects. This work presents the first mobile T cell engager enabling spatiotemporally controlled T cell redirection in solid tumors. Zhang et al. develop a nanorobot binding the TCR\u2013CD3 complex from T cells and nucleolin from cancer cells. Infrared light mechanically co-stimulates T cells and allows penetrance deep within solid tumors, providing a strong antitumor response.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.65
+ },
+ "https://www.nature.com/articles/s41568-026-01017-8": {
+  "guid": "https://www.nature.com/articles/s41568-026-01017-8",
+  "title": "When life gives you lemons",
+  "link": "https://www.nature.com/articles/s41568-026-01017-8",
+  "abstract": "Glioma-induced acidosis drives collagen deposition in the perivascular space. In a recent study, Cheng, Huang, Liang, Han et al. show that this impairs CD8+ T cell entry into the tumour and limits antitumour immunity.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Research Highlight",
+  "score": 1.75
+ },
+ "https://www.nature.com/articles/s41568-026-01015-w": {
+  "guid": "https://www.nature.com/articles/s41568-026-01015-w",
+  "title": "Detecting ovarian cancer early",
+  "link": "https://www.nature.com/articles/s41568-026-01015-w",
+  "abstract": "Wilhelm et al. identify a non-invasive blood-based RNA marker, termed Tu-stroma, for the detection of premalignant and early stages of high-grade serous carcinoma, which outperforms CA125 in both sensitivity and specificity.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Research Highlight",
+  "score": 0.68
+ },
+ "https://www.nature.com/articles/s41568-026-01016-9": {
+  "guid": "https://www.nature.com/articles/s41568-026-01016-9",
+  "title": "Low complexity, high reward",
+  "link": "https://www.nature.com/articles/s41568-026-01016-9",
+  "abstract": "In a recent study, Schmoellerl, Maerschalk et al. describe a streamlined CRISPR-based sensitizer screening platform for identifying determinants of drug hypersensitivity.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Research Highlight",
+  "score": 1.62
+ },
+ "https://www.nature.com/articles/s41419-026-09515-1": {
+  "guid": "https://www.nature.com/articles/s41419-026-09515-1",
+  "title": "The increased SEMA4D and its interaction with PLXNB1 confers chemoresistance to non-small cell lung cancer by potentiating vasculogenic mimicry",
+  "link": "https://www.nature.com/articles/s41419-026-09515-1",
+  "abstract": "Chemoresistance forms a major threat to chemotherapeutic efficacy and eventually to the survival and outcome of NSCLC patients. However, the underlying molecular mechanisms responsible for chemoresistance are still poorly understood. Here, using RNA-seq profiling analysis and functional studies, we found that axon guidance-related SEMA4D gene was aberrantly up-regulated in chemoresistant NSCLC cells. The reduced SEMA4D expression sensitized NSCLC cells to chemotherapeutics and suppressed the survival of NSCLC cells under chemotherapeutic stress in vitro and in vivo. Conversely, overexpression of SEMA4D confers chemoresistance to NSCLC cells. More importantly, the responsible molecular mechanisms were further clarified whereby SEMA4D promotes vasculogenic mimicry (VM) formation by binding to its high-affinity receptor, PLXNB1, thereby driving chemoresistance of NSCLC cells. The obviously elevated VM formation ability, increased expression and membrane location of PLXNB1 and more frequent binding of SEMA4D with PLXNB1 were observed in chemoresistant NSCLC cells, compared with the corresponding parental cells. Accordingly and more notably, VM inhibitor, Recombinant Hirudin or ginsenoside Rg3, and the inhibitor targeting the interaction between SEMA4D and PLXNB1, VX15/2503, synergize with chemotherapeutics in antagonizing NSCLC progression in vitro and in vivo, resulting in enhanced anti-NSCLC growth effect. In agreement, the abnormally high expression of SEMA4D-PLXNB1 signaling axis is associated with a lack of sensitivity to chemotherapy in NSCLC patient samples. Overall, our findings demonstrate a significant role of SEMA4D in driving chemoresistance of NSCLC by potentiating VM formation through interacting with PLXNB1. Targeted inhibition of this axis and subsequent VM formation alone or in cascades combined with chemotherapeutics unveils a new avenue to alleviate or even overcome chemoresistance in NSCLC.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.9
+ },
+ "https://www.nature.com/articles/s41420-026-03508-x": {
+  "guid": "https://www.nature.com/articles/s41420-026-03508-x",
+  "title": "Phosphoinositide-dependent protein kinase 1 is potentially a widely effective target for AKT inhibition in lymphoma",
+  "link": "https://www.nature.com/articles/s41420-026-03508-x",
+  "abstract": "AKT protein kinases are active in many types of cancer but difficult to inhibit therapeutically, in part due to compensatory mechanisms that maintain AKT activity when targeted with single agents. AKT activation involves phosphorylation by phosphoinositide-dependent protein kinase 1 (PDPK1) and binding of phosphatidylinositol (3,4,5)-trisphosphate (PIP3), produced by phosphatidylinositol 3-kinase (PI3K) lipid kinases. PIP3 is reduced by PTEN, whose loss is often a cause of AKT activation and therapy resistance, especially in the germinal center B-cell (GCB) subtype of diffuse large B-cell lymphoma (DLBCL). We previously showed that \u201cvertical\u201d inhibition of the PI3K/AKT pathway by combined agents, including an ATP-competitive inhibitor of PDPK1 (GSK2334470), provided synergistic and sustained reduction of AKT activity in cell lines representing GCB-DLBCL. In this study, we interrupted PDPK1 activity in a wider spectrum of lymphoma cell lines, using GSK2334470, genetic knockout (KO), and a model system for induced degradation. PDPK1 KO was uniformly toxic to cell lines of GCB-DLBCL (7), the activated B-cell subtype of DLBCL (2), and mantle cell lymphoma (2). PDPK1 KO was toxic despite baseline or experimental KO of PTEN, which rescues from other causes of AKT inhibition. The principal consequence of PDPK1 abrogation was AKT inhibition, as shown by complementation rescue studies and a genetically encoded reporter of AKT activity; it also caused G1-phase cell cycle arrest, and reduced glycolysis and oxidative phosphorylation. PDPK1 inhibition by GSK2334470 synergized with standard chemotherapy agents to inhibit growth of GCB-DLBCL lines in vitro and inhibited a cell line xenograft in vivo. Induced PDPK1 degradation was also highly toxic in a GCB-DLBCL line. Targeting PDPK1 may be effective at inhibiting AKT in lymphoma and other cancers, even with loss of PTEN.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.04
+ },
+ "https://www.nature.com/articles/s41467-026-78750-z": {
+  "guid": "https://www.nature.com/articles/s41467-026-78750-z",
+  "title": "Author Correction: Inhibition of cytoplasmic EZH2 induces antitumor activity through stabilization of the DLC1 tumor suppressor protein",
+  "link": "https://www.nature.com/articles/s41467-026-78750-z",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Author Correction",
+  "score": 1.94
+ },
+ "https://www.nature.com/articles/s41420-026-03526-9": {
+  "guid": "https://www.nature.com/articles/s41420-026-03526-9",
+  "title": "SKAP2 promotes chemoresistance in small cell lung cancer via matrix stiffness-induced NETosis",
+  "link": "https://www.nature.com/articles/s41420-026-03526-9",
+  "abstract": "Platinum\u2011based chemotherapy resistance remains a major challenge in small cell lung cancer (SCLC), yet the underlying mechanisms are incompletely understood. Here, we show that Src kinase\u2011associated phosphoprotein 2 (SKAP2) is markedly upregulated in chemoresistant SCLC cells and that high SKAP2 expression correlates with poor patient prognosis. Functional assays in vitro (cell viability and apoptosis) and in vivo (subcutaneous xenograft models) demonstrated that SKAP2 knockdown suppressed proliferation, induced apoptosis, and restored cisplatin sensitivity, whereas its overexpression promoted cell survival, drug resistance, and tumor growth. Mechanistically, SKAP2 activated integrin \u03b21 by promoting Talin1 phosphorylation at Ser425, leading to increased extracellular matrix stiffness and subsequent neutrophil extracellular trap (NET) formation (NETosis), as confirmed by co\u2011immunoprecipitation, GST pull\u2011down, immunofluorescence, and atomic force microscopy. Clinically, elevated levels of NETosis markers (MPO\u2011DNA complexes and elastase activity) were observed in relapsed SCLC patients, directly linking this pathway to therapeutic failure. Collectively, these findings establish that SKAP2 drives cisplatin resistance through the Talin1\u2013integrin \u03b21\u2013matrix stiffness\u2013NETosis axis, positioning this cascade as a promising prognostic biomarker and a viable therapeutic target for overcoming platinum resistance in refractory SCLC.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.58
+ },
+ "https://www.nature.com/articles/s12276-026-01903-z": {
+  "guid": "https://www.nature.com/articles/s12276-026-01903-z",
+  "title": "Protease-gated PDGF-C signaling in tumor microenvironmental adaptation and therapy resistance",
+  "link": "https://www.nature.com/articles/s12276-026-01903-z",
+  "abstract": "Anti-cancer therapy can reshape extracellular proteolysis and stromal organization, creating microenvironments that support adaptive resistance. Platelet-derived growth factor-C (PDGF-C) provides a mechanistic model for how these changes may be coupled to growth factor signaling: unlike classical PDGF ligands, PDGF-C is secreted as a latent precursor and requires extracellular proteolytic cleavage to become receptor active. This architecture potentially links PDGF-C engagement to protease-rich remodeling niches, including those generated or amplified by therapy. Evidence is strongest in anti-angiogenic resistance, where PDGF-C supports VEGF-independent perfusion through fibroblast activation, extracellular matrix reinforcement, and perivascular maturation. Recent targeted-therapy studies extend this framework to tumor cell-intrinsic adaptation, showing that PDGF-C can support compensatory signaling and adaptive responses under therapeutic pressure. Other associations with cancer-associated fibroblast states, immune suppression and metastatic outgrowth remain context dependent and require direct validation in longitudinal resistance models. We therefore frame PDGF-C as a protease-gated mediator of tumor ecosystem adaptation rather than a universal resistance driver. Translation will require biomarkers that distinguish active cleaved ligand from total expression and integrate protease activity, responsive stromal states and treatment phenotype. Platelet-derived growth factor-C (PDGF-C) plays a crucial role in tissue homeostasis and requires extracellular proteolytic activation to become biologically active. Unlike PDGF-A and PDGF-B, PDGF-C is secreted as a latent precursor, which restricts its activity to specific microenvironments rich in proteases. This Review explores the role of PDGF-C in tumor resistance to anti-angiogenic therapies, particularly its involvement in stromal activation, vascular stabilization and tumor cell survival. Evidence from various models indicates that PDGF-C supports vascular integrity and tumor growth by activating PDGFR\u03b1 signaling in stromal fibroblasts and promoting perivascular stabilization. These findings highlight the significance of PDGF-C as a context-dependent mediator of adaptive resistance, suggesting that targeting PDGF-C could enhance treatment efficacy in selected treatment settings. Future research should focus on developing PDGF-C-specific inhibitors and exploring their potential in combination therapies to overcome resistance in cancer treatment. This summary was initially drafted using artificial intelligence, then revised and fact-checked by the author.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Review Article",
+  "score": 1.42
+ },
+ "https://www.nature.com/articles/s41419-026-09539-7": {
+  "guid": "https://www.nature.com/articles/s41419-026-09539-7",
+  "title": "Indole-3-aldehyde suppresses melanoma progression by activating the AHR\u2013INPP5D axis and reprogramming T-cell methionine metabolism",
+  "link": "https://www.nature.com/articles/s41419-026-09539-7",
+  "abstract": "Melanoma is an aggressive malignancy driven by persistent oncogenic signaling, metabolic reprogramming, and an immunosuppressive tumor microenvironment. Although the PI3K\u2013AKT pathway is a key driver of melanoma progression, its direct therapeutic targeting is limited by toxicity. Tryptophan-derived microbial metabolites have emerged as important regulators of tumor metabolism and antitumor immunity; however, the role of indole-3-aldehyde (I3A), an endogenous AHR ligand, in melanoma remains poorly defined. Here, we evaluated the antitumor effects of I3A in melanoma cells and mouse models and investigated AHR involvement using genetic, pharmacological, DARTS, CETSA, and immunofluorescence approaches, together with Transwell co-culture, transcriptomic, metabolomic, and public dataset analyses. I3A significantly inhibited melanoma cell proliferation, induced S-phase arrest and apoptosis, and suppressed migration, invasion, and lung metastasis. Mechanistically, I3A activated AHR and transcriptionally upregulated INPP5D, resulting in sustained inhibition of PI3K\u2013AKT signaling. AHR blockade markedly attenuated these effects, confirming pathway dependency. Notably, AHR acted as a metabolic checkpoint by repressing methionine transporter expression in tumor cells, thereby limiting methionine uptake and inducing metabolic vulnerability. Multi-omics analyses further demonstrated that I3A reprogrammed methionine metabolism in tumors. Importantly, AHR expression was positively associated with CD8\u207a T-cell infiltration. By alleviating tumor methionine competition, I3A enhanced methionine metabolism in tumor-infiltrating T cells, promoted their activation and memory differentiation, and reduced T-cell exhaustion, ultimately strengthening antitumor immunity. Collectively, I3A suppresses melanoma progression by activating the AHR\u2013INPP5D axis, inhibiting PI3K\u2013AKT signaling, and reprogramming methionine metabolism. These findings highlight a microbiota-derived metabolic pathway with potential translational relevance and therapeutic implications for overcoming metabolic constraints in cancer therapy.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.18
+ },
+ "https://www.nature.com/articles/s41698-026-01855-7": {
+  "guid": "https://www.nature.com/articles/s41698-026-01855-7",
+  "title": "Postoperative plasma ccfDNA methylation is associated with recurrence risk after colorectal cancer resection",
+  "link": "https://www.nature.com/articles/s41698-026-01855-7",
+  "abstract": "In a prospective multicenter SETOUCHI cohort, we evaluated a six-locus postoperative plasma ccfDNA methylation score (Fc, combining methylation and recovery scores). Among 381 landmark patients (44 recurrences), Fc was associated with recurrence-free survival in 380 complete cases (adjusted HR per point 1.18, 95% CI 1.02\u20131.36), whereas Fc\u2009\u2265\u200916 was not statistically significant (HR 2.21, 95% CI 0.97\u20135.06). Fc did not demonstrate improved discrimination beyond clinicopathologic factors in this cohort.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Brief Communication",
+  "score": 0.72
+ },
+ "https://www.nature.com/articles/s41375-026-03228-2": {
+  "guid": "https://www.nature.com/articles/s41375-026-03228-2",
+  "title": "Targeting HDAC8 to suppress MYC-driven escape from venetoclax and menin inhibition in KMT2A-rearranged acute myeloid leukemia",
+  "link": "https://www.nature.com/articles/s41375-026-03228-2",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Correspondence",
+  "score": 1.22
+ },
+ "https://www.nature.com/articles/s41467-026-80259-4": {
+  "guid": "https://www.nature.com/articles/s41467-026-80259-4",
+  "title": "Genetic contributions to differences in prostate cancer risk between Black and White participants in the Multiethnic Cohort",
+  "link": "https://www.nature.com/articles/s41467-026-80259-4",
+  "abstract": "Germline variation is a major determinant of prostate cancer (PCa) risk and is hypothesized to contribute to Black-white differences in PCa incidence. In a prospective analysis in the Multiethnic Cohort (n\u2009=\u20099556), Black men had a higher median genetic risk score (GRS) comprised of 451 variants (398 vs 385). Adjusting for the GRS decreased Black-white RR estimates from 1.83 to 0.92 for incidence, and from 2.37 to 1.16 for mortality. In a multivariable model, the GRS explained a greater proportion of the variation in incidence (17.3% vs &lt;0.1%) and mortality (15.6% vs 0.2%) than race. Genetic variation therefore explains Black-white differences in PCa incidence and the majority of Black-white differences in mortality, although remaining mortality differences unexplained by genetics suggest disparities in care. These findings support using genetic information rather than race in cancer early detection guidelines.&nbsp;Disparities research should focus on factors affecting survival following PCa diagnosis. In the Multiethnic Cohort, genetic variation explained Black-white differences in prostate cancer incidence and the majority of Black-white differences in prostate cancer mortality, supporting genetic information rather than race in cancer early detection guidelines.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.61
+ },
+ "https://www.nature.com/articles/s43588-026-01110-w": {
+  "guid": "https://www.nature.com/articles/s43588-026-01110-w",
+  "title": "Setting cell snapshots in motion",
+  "link": "https://www.nature.com/articles/s43588-026-01110-w",
+  "abstract": "A multi-agent reinforcement learning framework treats each cell as an agent moving through a learned space, turning static single-cell measurements into trajectories that can be rerun after virtual gene knockdowns.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "News & Views",
+  "score": 0.79
+ },
+ "https://www.nature.com/articles/s41698-026-01838-8": {
+  "guid": "https://www.nature.com/articles/s41698-026-01838-8",
+  "title": "Sensitivity profiling reveals consistent drug responses across preclinical neuroblastoma models",
+  "link": "https://www.nature.com/articles/s41698-026-01838-8",
+  "abstract": "Despite intensive treatment, overall survival for high-risk and relapse neuroblastoma patients remains below 50%. Although comprehensive molecular profiling enables treatment stratification, druggable alterations have been identified for only a subset of patients. In vitro drug screening offers a complementary approach. Here, we compare the translational potential of three preclinical drug screening methods: ex vivo short-term, organoid and patient-derived xenograft (PDX) drug testing. 55 drug screens were performed from 38 neuroblastoma samples and five pediatric non-malignant samples, testing 77\u2013224 drugs per screen. Ex vivo short-term drug screens achieved higher success rates than organoid screens for both patient-derived (31% versus 13%) and PDX-derived models (78% versus 25%), while reducing turnaround times from 3\u201312 months to 14 days. Matched samples showed consistent drug sensitivities across sample origin (patient versus PDX-derived; mean r\u2009=\u20090.84) and method (ex vivo short-term versus organoids; mean r\u2009=\u20090.87). In parallel, ten compounds were tested in vivo in eight matched PDX models. For 7 of 10 clinically available compounds, ex vivo drug responses were comparable with in vivo responses. These results demonstrate that, while organoids and PDX models remain essential for drug discovery, ex vivo short-term drug screening provides a rapid alternative for functional precision oncology in neuroblastoma.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.05
+ },
+ "https://www.nature.com/articles/s41423-026-01499-4": {
+  "guid": "https://www.nature.com/articles/s41423-026-01499-4",
+  "title": "An IgA immunotherapy strategy overcomes the blood\u2013brain barrier to disrupt the glioma\u2013neuron nexus and restrain glioblastoma",
+  "link": "https://www.nature.com/articles/s41423-026-01499-4",
+  "abstract": "Glioblastoma (GBM), the most lethal type of primary brain tumor, remains incurable because of its invasive \u201ctree-root-like\u201d growth intertwined with neurons and glial cells and the formidable obstacle of the blood\u2013brain barrier (BBB). Here, we developed a multipronged immunotherapeutic strategy based on immunoglobulin A (IgA) antibodies against brain-derived neurotrophic factor (BDNF) and nerve growth factor (NGF) to achieve central nervous system (CNS) delivery and disrupt glioma\u2013neuron symbiosis. In vitro, these IgA antibodies strongly inhibited glioma cell proliferation and migration and induced caspase-dependent apoptosis by blocking BDNF and NGF signaling through tropomyosin receptor kinase (Trk) and p75 neurotrophin receptors. In vivo, systemic administration of IgA antibodies against BDNF and NGF suppressed tumor growth and prolonged median survival by 139\u2013144%. Knockout of neurotrophin receptors also significantly reduced tumor burden and prolonged the survival of mice, confirming a role for these receptors in tumor growth in this model. Compared with IgG antibodies, IgA antibodies accumulated more in glioma tissue after intravenous dosing, a finding compatible with polymeric immunoglobulin receptor (pIgR)-dependent transport. The interaction of IgA with Fc\u03b1RI (IgA Fc receptor/CD89) triggered robust antibody-dependent cellular cytotoxicity (ADCC) and phagocytosis by microglia in vitro. This combination offers a practical route for blocking neurotrophin in the glioma microenvironment and for further development of IgA-based antibodies in GBM.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Article",
+  "score": 2.21
+ },
+ "https://www.nature.com/articles/s41598-026-85029-2": {
+  "guid": "https://www.nature.com/articles/s41598-026-85029-2",
+  "title": "Effect of Ag/ZnO bimetallic nanocomposite synthesized using Aloe vera gel in inhibiting HT-29 colon cancer cell proliferation",
+  "link": "https://www.nature.com/articles/s41598-026-85029-2",
+  "abstract": "Colon cancer is one of the most common cancers for men, which is the second leading cause of cancer-related deaths worldwide. The purpose of this research is the preparation of Ag/ZnO bimetallic nanocomposite using green method in presence of Aloe vera gel and investigation of anitioxidant and anticancer activity on HT-29 colon cancer cells. Ag/ZnO bimetallic nanocomposite was characterized by UV-Vis, XRD, DLS, EDS, FE-SEM and cyclic voltammetry methods. To determine antioxidant properties of Ag/ZnO nanocomposite, DPPH radical scavenging assay was used. After treatment HT-29 colon cancer cells with Ag/ZnO nanocomposite, the viability was measured by MTT test. Results was investigated using One-Way ANOVA statistical analysis. The synthesis test of Ag/ZnO nanocomposite showed that nanocomposite was functionalized by phytochemical molecules of Aloe vera gel. The measurement of total phenols of Ag/ZnO nanocomposite by Folin-Ciocalteau reagent was found 0.59 ppm of phenols. The study of antioxidant activity of Ag/ZnO nanocomposite showed 82.1% of DPPH scavenging activity with IC50 of 283&nbsp;mg/mL. Also, the cytotoxicity assays showed that Ag/ZnO nanocomposite has higher viability loss and significant toxicity (cell viability of 18.9%) at 24&nbsp;h against HT-29 cancer cells. The IC50 of Ag/ZnO nanocomposite was found 28.4\u2009\u00b1\u20091.1&nbsp;\u00b5g/mL value at 24&nbsp;h. Ag/ZnO bimetallic nanocomposite showed more potent cytotoxicity effects in HT-29 compared with ZnONPs alone, indicating that the combination of ZnO and Ag exhibited synergistic effects on tumor suppression. Furthermore, the nitric oxide (NO) generation assay showed that NO-releasing Ag/ZnO bimetallic nanocomposite can kill HT-29 cells. Based on the results of this research, the Ag/ZnO system as anticancer agent can be an appropriate choice for replacement of multiple-doses injections of chemotherapy drugs for colon cancer treatment and eliminated the limitations of using of chemical drugs in chemotherapy.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.86
+ },
+ "https://www.nature.com/articles/s41598-026-79349-6": {
+  "guid": "https://www.nature.com/articles/s41598-026-79349-6",
+  "title": "Unveiling the anticancer potential of new ciprofloxacin/thiazole chalcone hybrids: design, synthesis\u200b, and mechanistic study",
+  "link": "https://www.nature.com/articles/s41598-026-79349-6",
+  "abstract": "Two novel ciprofloxacin\u2013thiazole\u2013chalcone hybrids (4a and 4b) were designed, synthesized, and evaluated for their anticancer activity. The compounds were screened against the NCI-60 human cancer cell line panel, where both hybrids exhibited potent antiproliferative activity, particularly against leukemia and colon cancer models. Compound 4a showed IC\u2085\u2080 values of 3.31 \u00b5M (HL-60), 4.27 \u00b5M (RPMI-8226), and 3.09 \u00b5M (HCT-116), whereas compound 4b demonstrated enhanced potency with IC\u2085\u2080 values of 2.96 \u00b5M (HL-60), 0.56 \u00b5M (RPMI-8226), and 0.44 \u00b5M (HCT-116). Notably, both compounds displayed lower cytotoxicity toward the normal WI-38 cell line compared to doxorubicin, indicating a degree of tumor selectivity. Mechanistic investigations revealed that compounds 4a and 4b reduced the cellular levels of human DNA topoisomerase I (Topo I) and topoisomerase II\u03b2 (Topo II\u03b2), with compound 4b acting as a more effective dual topoisomerase modulator. Cycle analysis showed G1-phase arrest, accompanied by pronounced induction of early and late apoptosis in HCT-116 cells. In addition, compound 4b inhibited cyclin-dependent kinase 6 (CDK6) in vitro (IC\u2085\u2080 = 0.283\u2009\u00b1\u20090.011 \u00b5M), although it was less potent than palbociclib against cyclin-dependent kinase 4 (CDK4). Furthermore, treatment with compound 4b significantly upregulated the tumor suppressor proteins p53 and p21 by approximately 7-fold and 4-fold, respectively, relative to untreated controls. Collectively, these findings suggest that ciprofloxacin\u2013thiazole\u2013chalcone hybridization represents an effective strategy for developing multitarget anticancer agents, with compound 4b emerging as a promising lead for leukemia and colon cancer through coordinated inhibition of topoisomerases, CDK6 modulation, cell cycle arrest, and apoptosis induction.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.51
+ },
+ "https://www.nature.com/articles/s41423-026-01501-z": {
+  "guid": "https://www.nature.com/articles/s41423-026-01501-z",
+  "title": "HELQ coordinates genomic stress and the immune microenvironment to govern chemo-immunotherapy",
+  "link": "https://www.nature.com/articles/s41423-026-01501-z",
+  "abstract": "Immune checkpoint blockade (ICB) combined with chemotherapy has transformed the treatment landscape of esophageal squamous cell carcinoma (ESCC), yet therapeutic responses remain highly heterogeneous because of poorly understood tumor-intrinsic mechanisms. Here, we identify the DNA helicase HELQ as a central gatekeeper of tumor immune evasion and a regulator of chemo-immunotherapy responsiveness in ESCC. HELQ promotes R-loop homeostasis through its DNA-binding activity; its loss leads to pathological accumulation of nuclear and mitochondrial R-loops (mtR-loops), driving R-loop-dependent genomic instability and mitochondrial DNA release, thereby activating the cGAS-STING pathway. This cascade remodels the tumor immune microenvironment, resulting in increased CD8+ T-cell infiltration and heightened cytotoxic activity. We further demonstrated that DNA damage actively disengages HELQ from LARP1-mediated mitochondrial retention, thereby unleashing mtR-loop accumulation and amplifying tumor-intrinsic immune activation. Strikingly, HELQ inhibition is associated with R-loop accumulation at the PD-L1 transcriptional region, which is accompanied by increased PD-L1 transcription, and profoundly potentiates the efficacy of chemo-immunotherapy. Collectively, our findings establish HELQ targeting as a rational strategy to overcome immune resistance in ESCC and potentially across diverse malignancies.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Article",
+  "score": 2.31
+ },
+ "https://www.nature.com/articles/s43588-026-01102-w": {
+  "guid": "https://www.nature.com/articles/s43588-026-01102-w",
+  "title": "Using multi-agent reinforcement learning to infer virtual cell models representing cell dynamics and interactions with CellTRIP",
+  "link": "https://www.nature.com/articles/s43588-026-01102-w",
+  "abstract": "Cells and cell environments are highly dynamic. Recent single-cell-scale gene expression data capture changes across conditions, temporally or spatially. Emerging approaches such as virtual cells use these datasets to learn useful representations of individual cells, but their representations are typically static and overlook underlying cell dynamics. Here, to address this, we developed CellTRIP, a multi-agent reinforcement learning method that infers a virtual cell model to simulate the cell dynamics underlying single-cell data. It models cells as individual agents in a reinforcement learning environment, optimized through self-attention and targeted rewards. We applied and benchmarked CellTRIP on simulated and real gene expression datasets, including predicting developmental gene expression changes after drug treatment in cancer cells and performing spatiotemporal reconstruction of Drosophila embryonic development, demonstrating its outperformance and broad applicability. Interactive manipulation of CellTRIP environments, including in silico perturbation, can also be used to prioritize genes relevant to spatial and temporal dynamics at the single-cell level. This study presents CellTRIP, a multi-agent reinforcement learning method that infers virtual cell models to represent and simulate temporal and spatial cell dynamics and interactions.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.0
+ },
+ "https://www.nature.com/articles/s41533-026-00590-7": {
+  "guid": "https://www.nature.com/articles/s41533-026-00590-7",
+  "title": "The epidemiology of lung cancer among smokers and never smokers in Taiwan, 2011\u20132020",
+  "link": "https://www.nature.com/articles/s41533-026-00590-7",
+  "abstract": "Smoking has been one of the most notorious carcinogens for lung cancer. However, trend has been seen that lung cancer incidence in never smokers is increasing. This study aimed to analyze lung cancer epidemiology among smokers and never smokers in Taiwan over time. We utilized data from the Taiwan Cancer Registry and the Adult Smoking Behavior Survey from 2011\u20132020. Overall, 50.7% of newly diagnosed lung cancer patients were never smokers (25.0% in males and 85.3% in females); the percentage increased progressively from 46.2\u201354.2%. In 2020, nonsmoking-related lung cancer ranked as the third most common and the second deadliest malignancy among females, and the eighth most common and the ninth deadliest malignancy among males in Taiwan. The estimated age-standardized incidence rates (EASIRs) of lung cancer in male never smokers, female never smokers, male smokers, and female smokers were 35.42, 47.20, 86.67, and 249.56 per 100,000 population, respectively. A statistically significant increase in EASIR was observed among male and female never smokers, with an average annual percentage change (AAPC) of 2.1 and 4.5, respectively. Regarding histology, the EASIR of adenocarcinoma increased over time in smokers and never smokers of both sexes (AAPC, 1.8\u20139.4). In contrast, the EASIR of squamous cell carcinoma decreased in all subgroups (AAPC, \u22123.7 to \u22125.8), except in female smokers (AAPC, 8.6). Lung cancer, especially adenocarcinoma, in never smokers is increasing in Taiwan. Females may carry specific risk factors that have interactions with smoking. Further studies are needed to identify carcinogens responsible for nonsmoking-related lung cancer.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.81
+ },
+ "https://www.nature.com/articles/s41593-026-02532-5": {
+  "guid": "https://www.nature.com/articles/s41593-026-02532-5",
+  "title": "Schwann cell PIEZO1 mediates pain from tumor perineural invasion through neuronal FGF receptor signaling",
+  "link": "https://www.nature.com/articles/s41593-026-02532-5",
+  "abstract": "Pain associated with perineural invasion (PNI) is a major complication of pancreatic ductal adenocarcinoma (PDAC), yet the underlying cellular contributions remain poorly defined. Using a mouse model of PNI induced by intraneural PDAC cell injection, we show that Schwann cell membrane stretching triggers mechanical allodynia through PIEZO1 activation. PIEZO1 activation in mouse and human Schwann cells elicits intracellular calcium influx, while selective PIEZO1 silencing and genetic deletion prevent allodynia. RNA sequencing revealed that PIEZO1 activation induces fibroblast growth factor 9 (FGF9) upregulation. In human pancreatic cancer samples, FGF9 levels are higher in invaded nerves compared to non-invaded nerves, and tumor FGF9 expression correlates with pain intensity. Transcriptomic analysis of sensory neurons further indicated that FGF9\u2013FGF receptor signaling induces carbonic anhydrase upregulation, disrupting pH homeostasis and promoting proton-dependent neuronal hyperexcitability through transient receptor potential vanilloid 1 and acid-sensing ion channels to signal pain. These findings identify a Schwann cell\u2013sensory neuron axis driving PNI-associated pain and highlight PIEZO1\u2013FGF9 signaling as a potential therapeutic target in PDAC. Marini et al. show that pancreatic cancer invading nerves activates PIEZO1 in nerve-supporting Schwann cells, triggering FGF9 release and pain signaling. Blocking this pathway reduces pain in mice, suggesting potential targets for pain relief.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.4
+ },
+ "https://www.nature.com/articles/s41598-026-84648-z": {
+  "guid": "https://www.nature.com/articles/s41598-026-84648-z",
+  "title": "Clinical association of miR-4791 and FGL1 expression in hepatitis B infection and preliminary regulatory evidence in HepG2 cells",
+  "link": "https://www.nature.com/articles/s41598-026-84648-z",
+  "abstract": "Hepatitis B virus (HBV) infection causes liver disease, fibrosis, cirrhosis and hepatocellular carcinoma. This study aimed to identify candidate microRNAs potentially associated with FGL1 expression and evaluate their clinical relevance in HBV infection, alongside preliminary assessment of miR-4791 modulation in HepG2 cells. An integrated bioinformatic workflow involving target prediction, tissue-expression prioritization, functional enrichment, and protein interaction analyses identified miR-4791 as a candidate miRNA associated with FGL1 expression. Whole-blood expression analysis was performed in healthy controls and patients with acute and chronic HBV infection, followed by preliminary assessment of miR-4791 modulation in HepG2 cells using mimic and inhibitor transfection under standard culture conditions without HBV infection or HBV genome transfection. Across clinically classified groups, miR-4791 and HNF4\u03b1 expression decreased, whereas FGL1 and SOCS3 expression increased. In the single HepG2 transfection experiment, miR-4791 mimic and inhibitor transfection were accompanied by reciprocal changes in FGL1 expression. These cell-based observations are preliminary and require validation through independent biological experiments. Elevated FGL1 expression was additionally associated with higher APRI-defined fibrosis-risk categories. As APRI categories were strongly associated with clinical group, this analysis was repeated among HBV-infected participants and within the chronic HBV subgroup, where similar expression patterns were observed. ROC analysis showed discrimination of chronic from acute HBV infection, with AUC values of 0.972 for FGL1 and 0.924 for miR-4791, both exceeding APRI (0.796). Collectively, these findings demonstrate an association between miR-4791 and FGL1 expression across clinically classified HBV groups, highlighting their potential relevance as molecular markers in HBV-related liver disease.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-21T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.65
  }
 }
