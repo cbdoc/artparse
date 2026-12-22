@@ -30118,5 +30118,115 @@
   "date": "2026-12-21T00:00:00+00:00",
   "type": "",
   "score": 2.07
+ },
+ "https://www.nature.com/articles/s41389-026-00681-7": {
+  "guid": "https://www.nature.com/articles/s41389-026-00681-7",
+  "title": "Targeting the CDK4\u2013PRMT1 axis reverses docetaxel resistance by disrupting chromatin interactome remodeling in castration-resistant prostate cancer",
+  "link": "https://www.nature.com/articles/s41389-026-00681-7",
+  "abstract": "Prostate cancer poses a major threat to men\u2019s health worldwide. Although androgen deprivation therapy initially controls the disease, most patients eventually develop castration-resistant prostate cancer (CRPC). Docetaxel (DTX) remains the standard first-line chemotherapy for CRPC; however, acquired resistance significantly limits its clinical efficacy. DTX-resistant CRPC cell models (DU145DR+ and 22Rv1DR+) were established and subjected to integrated analyses, including clinical correlation, proteomics, biochemistry, transcriptomics, structural modeling, CUT&amp;Tag, and xenograft studies, to identify drivers of resistance and actionable mechanisms. CDK4 was upregulated in resistant models and correlated with poor prognosis in clinical datasets. Genetic depletion or pharmacologic inhibition of CDK4 restored DTX sensitivity, suppressed proliferation, and induced apoptosis. Mechanistically, CDK4 physically interacted with both PRMT1 and PRMT5. Notably, CDK4 was required to sustain PRMT1 Ser304 phosphorylation, and functional assays demonstrated that this modification was the primary determinant of the resistant phenotype, whereas PRMT5-associated phosphosites exerted limited impact. Ser304 phosphorylation promoted K63-linked ubiquitination of PRMT1, which in turn destabilized PRMT1, as S304A abrogated this ubiquitination and elevated PRMT1 expression. Concurrently, phosphorylated PRMT1 was enriched at key regulatory loci within active enhancer\u2013promoter loops regulating cell-cycle progression and multidrug resistance, including the CDK4 locus itself, thereby reinforcing a pathogenic feed-forward circuit. Structural modeling further supported abemaciclib binding to the ATP-binding pocket of CDK4, while combined treatment with abemaciclib and DTX reduced the viability of resistant cells more strongly than either treatment alone. These findings identify a CDK4\u2013PRMT1 signaling axis that sustains DTX resistance in CRPC through Ser304-dependent PRMT1 functional activity and resistance-associated transcriptional regulation. Targeting this axis may provide a strategy for improving the response to DTX in resistant CRPC.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-22T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.84
+ },
+ "https://www.nature.com/articles/s41698-026-01841-z": {
+  "guid": "https://www.nature.com/articles/s41698-026-01841-z",
+  "title": "ZNF217 promotes receptor tyrosine kinase plasticity and AXL-ERK dependency in ovarian cancer",
+  "link": "https://www.nature.com/articles/s41698-026-01841-z",
+  "abstract": "ZNF217 is a potent oncogene that drives ovarian cancer progression and therapeutic resistance. We show that ZNF217 overexpression markedly increases ERBB2 levels in ovarian cancer cells, suggesting its potential as a biomarker to identify ovarian tumors that will respond to ERBB2-targeted therapeutics. Unexpectedly, ZNF217-high ovarian cancer cells exhibit resistance to multiple ERBB2 inhibitors, revealing a disconnect between receptor abundance and drug sensitivity. Mechanistically, ZNF217 drives chemoresistance by elevating the expression of several key receptor tyrosine kinases, most notably AXL, that activates MAPK signaling. Further, ZNF217 also upregulates ERK1/2 levels in ovarian cancer cells. This induces rewiring of downstream signaling, promoting an ERK-dominant state that sustains survival despite ERBB2 inhibition. Therapeutic targeting of the AXL\u2013ERK axis reduced cell viability and metastatic potential in vitro, while suppressing tumor burden and prolonging survival in xenograft models. Thus, by elevating the expression of several key signaling receptors and their downstream effectors in ovarian cancer cells, ZNF217 establishes signaling plasticity that defines a novel mechanism of chemoresistance. These findings identify ZNF217 as a key determinant of signaling state and drug response and provides rationale to evaluate targeting AXL and ERK signaling in ZNF217-high ovarian tumors.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-22T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.73
+ },
+ "https://www.nature.com/articles/s41523-026-01101-0": {
+  "guid": "https://www.nature.com/articles/s41523-026-01101-0",
+  "title": "Patterns of care and treatment-related complications following breast reconstruction after mastectomy for breast cancers (KROG 24-06)",
+  "link": "https://www.nature.com/articles/s41523-026-01101-0",
+  "abstract": "Breast reconstruction after mastectomy enhances cosmetic and psychological outcomes in breast cancer survivors. This multicenter retrospective study investigated practice patterns and complications in 1592 breast cancer patients from 14 institutions who underwent breast reconstruction after mastectomy (2017\u20132020), focusing on the interaction between reconstructive modalities and postmastectomy radiation therapy (PMRT). Over a median follow-up of 69.7 months, 1123 patients received PMRT and 469 did not. In irradiated patients, immediate autologous reconstruction was associated with significantly fewer major complications than implant-based reconstruction (P\u2009=\u20090.031). Conversely, autologous reconstruction showed higher major complications in non-irradiated patients (P\u2009=\u20090.047). On multivariate analysis, prepectoral implant placement independently increased risks for major complications under PMRT (P\u2009=\u20090.027) and any complication without PMRT (P\u2009=\u20090.014). Diabetes mellitus increased complications in irradiated implants and non-irradiated autologous groups (P\u2009&lt;\u20090.05). Radiation fractionation and technique did not significantly affect complications. In conclusion, immediate autologous reconstruction demonstrates favorable complication profiles when PMRT is required, whereas implant-based approaches are advantageous without PMRT. These findings emphasize tailored, multidisciplinary treatment strategies that integrate anticipated radiation, comorbidities, and preferred surgical techniques.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-22T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.55
+ },
+ "https://www.nature.com/articles/s41593-026-02533-4": {
+  "guid": "https://www.nature.com/articles/s41593-026-02533-4",
+  "title": "Schwann cells convert mechanical stress from nerve-invading cancer into pain",
+  "link": "https://www.nature.com/articles/s41593-026-02533-4",
+  "abstract": "Invasion of peripheral nerves by pancreatic cancer cells exerts mechanical stress on Schwann cells, triggering the activation of the mechanosensitive channel PIEZO1 and transcriptional reprogramming in mice. The resulting upregulation of Fgf9 promotes paracrine signaling to primary sensory neurons that increases their excitability, contributing to the development and maintenance of chronic pain.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-22T00:00:00+00:00",
+  "type": "Research Briefing",
+  "score": 1.19
+ },
+ "https://www.nature.com/articles/s41598-026-84519-7": {
+  "guid": "https://www.nature.com/articles/s41598-026-84519-7",
+  "title": "TRULI induces a highly proliferative, spheroid-forming state in the glioblastoma cells in vitro",
+  "link": "https://www.nature.com/articles/s41598-026-84519-7",
+  "abstract": "Glioblastoma (GBM) is a brain tumour characterised by a poor prognosis, treatment resistance, and high recurrence rate; driven in part by a subpopulation of glioblastoma stem-like cells (GSCs). Standard GSC evaluation typically relies on assessing spheroid formation ability and confirming GSC marker expression. However, GSCs constitute only a very small fraction of tumour cells, making it difficult to prepare enough GSCs for high-throughput screening purposes. The Hippo pathway is a key signalling pathway involved in regulating cell proliferation and cancer stem cell properties; however, the impact of inhibiting the core kinases, including the large tumour suppressor kinases 1 and 2 (LATS1/2), on the cellular state of GBM cells remains poorly investigated. In this study, we demonstrated that the LATS inhibitor TRULI (Lats-IN-1) promoted multicellular aggregate and spheroid formation in U251MG and U87MG GBM cells, accompanied by changes in the expression of proteins previously reported to be associated with stemness. Proteomic and cell cycle analyses further indicated that TRULI promoted cell cycle progression. Collectively, our findings suggest that TRULI promotes multicellular aggregate and spheroid formation accompanied by proliferation-related molecular and cellular responses in GBM cells in vitro.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-22T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.67
+ },
+ "https://www.nature.com/articles/s41698-026-01886-0": {
+  "guid": "https://www.nature.com/articles/s41698-026-01886-0",
+  "title": "AI-enabled dynamic magnetic resonance imaging for rectal cancer staging and treatment planning",
+  "link": "https://www.nature.com/articles/s41698-026-01886-0",
+  "abstract": "Accurate staging of rectal cancer on MRI is compromised by physiological peristalsis. AI-enabled dynamic imaging has the potential to overcome this limitation, yet its diagnostic impact remains unclear. This three-phase study evaluated whether a deep learning-accelerated dynamic protocol improves image quality, staging accuracy, and treatment planning in rectal cancer. Patients were prospectively enrolled at a single institution across three phases. Phase 1 compared paired conventional and dynamic T2-weighted imaging in 224 patients to optimize acquisition parameters. Phase 2 evaluated the optimized protocol through a multi-reader multi-case study involving 23 readers and 106 patients. Phase 3 assessed its potential impact on treatment planning through retrospective simulated multidisciplinary team decision-making in an independent cohort of 98 patients. Image quality was evaluated using Likert scores and contrast-to-noise ratio (CNR), and staging performance was assessed using the area under the curve (AUC) and accuracy. Clinical utility was assessed by the proportion of treatment recommendations that changed and the appropriateness of these changes. Dynamic oblique axial T2WI improved tumor visualization (highest Likert scores: 75.9% vs. 45.1%, P\u2009&lt;\u20090.001) and CNR (5.10 vs. 3.91, P\u2009&lt;\u20090.001). In Phase 1, DynaFusion, integrating dynamic oblique axial T2WI with conventional sagittal, coronal, and large-field axial T2WI, improved T-staging AUC (0.76 vs. 0.63, P\u2009&lt;\u20090.001) and N-staging AUC (0.75 vs. 0.70, P\u2009=\u20090.02). In Phase 2, DynaFusion improved T-staging accuracy (median, 0.76 vs. 0.73, P\u2009&lt;\u20090.01), whereas N-staging accuracy did not differ significantly (median, 0.60 vs. 0.59, P\u2009=\u20090.09). In Phase 3, simulated treatment recommendations changed in 13.3% (13/98) of cases, of which 84.6% (11/13) were clinically appropriate. Reading times did not differ significantly between the two protocols (P\u2009=\u20090.76). These findings demonstrate that AI-enabled dynamic MRI improves T-staging performance and may inform treatment planning in rectal cancer, supporting its potential clinical application in precision oncology.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-22T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.68
+ },
+ "https://www.nature.com/articles/s44482-026-00069-9": {
+  "guid": "https://www.nature.com/articles/s44482-026-00069-9",
+  "title": "Development and evaluation of corrective comments to counter HPV vaccine misinformation on social media",
+  "link": "https://www.nature.com/articles/s44482-026-00069-9",
+  "abstract": "Exposure to human papillomavirus (HPV) vaccine misinformation on social media may influence vaccination beliefs and decisions. This study developed and evaluated a theory-informed, comment-based intervention to mitigate these effects. Two sequential randomized pretest-posttest experiments included participants eligible to make HPV vaccination decisions under current US guidelines. Experiment 1 (n\u2009=\u20091782) evaluated corrective comment styles and informed intervention development. Experiment 2 (n\u2009=\u20093297) evaluated the finalized intervention across three monthly administrations. In Experiment 1, misinformation exposure increased vaccine hesitancy and conspiracy beliefs and reduced vaccination intentions. Corrective comments reduced hesitancy (p\u2009=\u20090.006) and conspiracy beliefs (p\u2009=\u20090.002) and increased perceived vaccine effectiveness (p\u2009&lt;\u20090.001). Comment style and apparent messenger did not significantly influence effectiveness. In Experiment 2, the intervention reduced hesitancy (p\u2009=\u20090.035) and conspiracy beliefs (p\u2009=\u20090.009) during Month 1, but not subsequently. Vaccine safety worry was lower during Months 1 and 2, while perceived effectiveness did not differ significantly across administrations. Corrective comments may mitigate some effects of HPV vaccine misinformation, although findings were inconsistent across administrations and significant effects on vaccination intentions were not demonstrated. Research in authentic social media environments is needed.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-22T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.54
+ },
+ "https://www.nature.com/articles/s41598-026-84937-7": {
+  "guid": "https://www.nature.com/articles/s41598-026-84937-7",
+  "title": "Early fluid balance and adverse outcomes after cardiac surgery in patients with and without recorded cancer diagnoses",
+  "link": "https://www.nature.com/articles/s41598-026-84937-7",
+  "abstract": "Early fluid balance after cardiac surgery may reflect organ dysfunction and its treatment. We examined associations with subsequent outcomes. A 24-h landmark study in MIMIC-IV and eICU-CRD required survival, continued ICU stay, valid weight and complete 6-hourly fluid records. Outcome-specific analyses included splines, strictly pre-ICU creatinine restriction and adjustment for concurrent treatment burden. Eligible sets contained 6882 MIMIC-IV and 1,452 eICU-CRD patients. In the MIMIC-IV mortality model (n\u2009=\u20096,880; 55 deaths), the odds ratio per 10&nbsp;mL/kg was 1.295 (95% confidence interval 1.187\u20131.412). After treatment-burden adjustment, this was 1.041 (0.948\u20131.144); acute kidney injury (AKI) and prolonged-ventilation estimates remained positive at 1.068 (1.034\u20131.103) and 1.089 (1.028\u20131.153), respectively. Splines showed functional-form uncertainty. Cancer modification was inconclusive. Among landmark-eligible MIMIC-IV patients with complete fluid documentation, associations with AKI and prolonged ventilation persisted after treatment-burden adjustment; the mortality estimate was sensitive to that adjustment. Residual severity and treatment response remain plausible explanations. External death and AKI estimates were imprecise, and prolonged ventilation was evaluated only in MIMIC-IV.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-22T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.55
+ },
+ "https://www.nature.com/articles/s41598-026-84433-y": {
+  "guid": "https://www.nature.com/articles/s41598-026-84433-y",
+  "title": "Longitudinal transcriptomic signatures associated with nilotinib treatment reveal pathway-level changes linked to cardiovascular toxicity in chronic myeloid leukemia",
+  "link": "https://www.nature.com/articles/s41598-026-84433-y",
+  "abstract": "Nilotinib, a second-generation tyrosine kinase inhibitor, used as first-line therapy in chronic myeloid leukemia (CML), is associated with superior molecular responses and survival compared with imatinib. However, its use is limited by cardiovascular toxicity, including dyslipidaemia and arterial occlusive events, which increase long-term cardiovascular risk. We analysed 38 CML patients treated with nilotinib (300&nbsp;mg BID) for 12 months. All patients achieved complete cytogenetic response, with no detectable Philadelphia chromosome-positive nuclei at 12 months. Cardiovascular events occurred in 26.3% of patients and included carotid stenosis, stable angina, and peripheral arterial disease. Gene expression profiling was performed on bone marrow CD34+/Lin\u2212 cells at diagnosis and after 12 months of treatment using Affymetrix HTA 2.0 arrays. Patients were stratified by cardiovascular event occurrence. Gene Set Enrichment Analysis, based on longitudinal transcriptional changes between diagnosis and 12 months, identified significant enrichment of pathways involved in lipid metabolism and vascular biology. Lipid and Atherosclerosis pathway (adjusted p\u2009=\u20090.0002) and a curated Macrophage\u2013related Lipid and Atherosclerosis gene set (adjusted p\u2009=\u20090.0008) were significantly enriched, involving genes associated with endothelial dysfunction and inflammatory signalling. These findings suggest nilotinib-associated cardiovascular toxicity is accompanied by transcriptional changes in hematopoietic progenitor cells, potentially reflecting molecular alterations associated with vascular injury.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-22T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.82
+ },
+ "https://www.nature.com/articles/s41598-026-85207-2": {
+  "guid": "https://www.nature.com/articles/s41598-026-85207-2",
+  "title": "Endobronchial ultrasound-guided transbronchial needle aspiration specimens support prolonged lung cancer organoid culture",
+  "link": "https://www.nature.com/articles/s41598-026-85207-2",
+  "abstract": "We assessed the feasibility of establishing and propagating lung cancer organoid cultures from endobronchial ultrasound-guided transbronchial needle aspiration (EBUS-TBNA) specimens. We cultured 57 EBUS-TBNA, 53 surgical, and 16 bronchoscopic forceps biopsy specimens. Operational culture establishment was defined as reaching passage 3 (P3) or beyond. Group comparisons were exploratory and unadjusted; absolute rate differences with 95% confidence intervals (CIs) and two-sided Fisher exact tests were calculated. Histological, genomic, and pharmacological findings were evaluated in the characterized subsets. Cultures reached P3 or beyond in 30/57 (52.6%) EBUS-TBNA and 19/53 (35.8%) surgical specimens (95% CI \u2013 1.7 to 33.7; p\u2009=\u20090.087), and in 0/16 forceps biopsy specimens. Cultures persisted for more than 3 months in 18/57 (31.6%) and 8/53 (15.1%), respectively (95% CI 0.5\u201331.3; p\u2009=\u20090.047). Disease stage and histology differed substantially between groups. Characterized cultures showed histological similarity to parental tumors. Four small-cell lung cancer (SCLC) organoid-tumor pairs retained 81.0-89.5% of parental tumor variant sites. Three illustrative clinical cases showed qualitative agreement between in vitro drug responses and clinical courses, without establishing predictive accuracy. EBUS-TBNA specimens can support prolonged organoid culture, especially in the SCLC models. These findings support technical feasibility, while comparative efficiency and clinical predictive performance require further validation.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-22T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.46
+ },
+ "https://www.nature.com/articles/s41589-026-02408-6": {
+  "guid": "https://www.nature.com/articles/s41589-026-02408-6",
+  "title": "Lymphoma-selective small molecules disrupt mitochondrial structure by targeting MIMS1",
+  "link": "https://www.nature.com/articles/s41589-026-02408-6",
+  "abstract": "Pyrazolo-thiazoles identified in phenotypic screens show selective activity against B-cell lymphoma cells and are undergoing clinical evaluation, but their target and basis for selectivity remain unknown. Here, using forward genetics and chemical proteomics, we identify FAM210A as their target. Resistance-conferring FAM210A mutations prevent crosslinking by photoreactive pyrazolo-thiazole probes, linking target engagement to cytotoxicity. Pyrazolo-thiazoles inhibit FAM210A but spare its functional paralog, FAM210B. B-cell lymphomas lack FAM210B and therefore depend on FAM210A, creating a synthetic-lethal vulnerability to its inhibition. Without FAM210B, FAM210A inhibition rapidly disrupts mitochondrial cristae, induces mitochondrial fragmentation and activates a downstream mitochondrial stress response. Based on their roles in mitochondrial architecture, we propose renaming FAM210A and FAM210B to mitochondrial inner membrane structural 1 (MIMS1) and mitochondrial inner membrane structural 2 (MIMS2), respectively. These findings establish pyrazolo-thiazoles as first-in-class MIMS1 inhibitors, explain their selective activity against lymphoma and support evaluating MIMS2 expression as a biomarker for patient enrollment. Pyrazolo-thiazoles were identified that directly target the mitochondrial protein MIMS1 while sparing its paralog, MIMS2. A synthetic-lethal vulnerability was identified in lymphoma cells that lack MIMS2 but depend on MIMS1 for survival.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-22T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.34
  }
 }
