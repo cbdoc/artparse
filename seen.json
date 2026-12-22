@@ -30228,5 +30228,135 @@
   "date": "2026-12-22T00:00:00+00:00",
   "type": "Article",
   "score": 1.34
+ },
+ "https://www.nature.com/articles/s42003-026-11234-4": {
+  "guid": "https://www.nature.com/articles/s42003-026-11234-4",
+  "title": "A mechanistic model for dynamics between CAR T cells and target cells captures features that determine killing profiles",
+  "link": "https://www.nature.com/articles/s42003-026-11234-4",
+  "abstract": "Chimeric antigen receptor (CAR) T cells represent a potent therapeutic that repurposes T cell cytotoxicity toward target elimination. Tumor cell killing has been demonstrated in several contexts but deficits in destroying solid tumors have been attributed to molecular and mechanical complexity. Predicting the efficacy of CAR T cell therapy requires a rigorous framework to capture the mechanistic interactions between immune cells and targets. Toward enumerating such features, we propose a parametric hazard rate model for the right-censored conditional lifetime of a tumor cell, having the form of a time-discounted integral of cell:cell engagement. As a model, we use in vitro interactions between cancer cell line targets and second-generation CAR T cell effectors. The model, conditioned using data on the numbers, durations, and modes of contacts, extracts mechanistic details from experiments. We show that phenotypic heterogeneity from interactions mediated by substrate-engaged CAR T cells dominate killing outcomes. Additionally, biasing the arrival process toward engagement in the adherent mode tunes killing rate. Collectively, insights from the model framework imply that CAR T cell accumulation and killing efficiency depend not on the sum of individual T cell interactions, but rather on the weighted, time-dependent sum of heterogeneous interactions that are environmentally modulated.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-22T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.16
+ },
+ "https://www.nature.com/articles/s41467-026-81321-x": {
+  "guid": "https://www.nature.com/articles/s41467-026-81321-x",
+  "title": "Effect of age at HPV vaccination on incidence and persistence of vaccine-targeted HPV types",
+  "link": "https://www.nature.com/articles/s41467-026-81321-x",
+  "abstract": "Many countries use catch-up vaccination against human papillomavirus (HPV). However, there is limited data directly comparing the effect of vaccination before and after sexual debut. We evaluated HPV prevalence, incidence, persistence, and vaccine effectiveness according to vaccination age among 16,969 women who participated in a randomized HPV-vaccination trial (NCT00534638). Women aged 12-to-15 were randomized to HPV16/18 vaccination or hepatitis B-virus vaccination and cross-HPV16/18-vaccination at age 18. HPV-vaccinated participants were invited to a cervical screening trial (NCT02149030) with four study visits at ages 18, 22, 25 and 28 and HPV genotyping of cervical samples. Women vaccinated after sexual debut had lower vaccine effectiveness (incidence rate compared to controls IR[18yrs]=0.16 versus IR[12-15yrs]=0.09 between ages 22-25) and their screen-detected HPV commonly reflected a persistent infection (76.5% [18yrs] versus 10.0%[12-15yrs]; p-value\u2009=\u20090.0008 at age 25) implying a requirement for different screening intensities. Evaluating the impact of age and sexual debut on HPV vaccination and cervical screening, this study demonstrates that vaccine effectiveness is higher when administered before sexual debut and at a younger age. Conversely, it shows that HPV positivity among women vaccinated after sexual debut is primarily driven by persistent infections. These findings offer guidance for optimizing vaccination and screening strategies in the global effort to eliminate cervical cancer.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-22T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.61
+ },
+ "https://www.nature.com/articles/s41419-026-09510-6": {
+  "guid": "https://www.nature.com/articles/s41419-026-09510-6",
+  "title": "RPRM (Reprimo) enhances tumor radiosensitivity by promoting SCFFBXW11-mediated degradation of phosphorylated DNA-PKcs in non-homologous end joining",
+  "link": "https://www.nature.com/articles/s41419-026-09510-6",
+  "abstract": "Targeting DNA damage repair pathways is central to cancer radiotherapy; however, how activated repair machinery is dynamically resolved remains poorly understood. DNA-dependent protein kinase catalytic subunit (DNA-PKcs) is essential for non-homologous end joining (NHEJ), but whether and how its activated form is selectively regulated is unclear. Here, we identify Reprimo (RPRM), a p53-inducible tumor suppressor, as a potent inhibitor of NHEJ. RPRM promotes the proteasomal degradation of DNA-PKcs phosphorylated at the T2609 site. Upon irradiation, RPRM rapidly translocates into the nucleus to enhance transcription of FBXW11, an F-box protein gene encoding the substrate recognition component of the SCF (SKP1-CUL1-F-box protein) E3 ubiquitin-protein ligase complex. In the nucleus, RPRM also scaffolds the assembly of the SCFFBXW11 complex by binding to both CUL1 and FBXW11. This complex specifically recognizes DNA-PKcs phosphorylated at T2609 and targets it for ubiquitination and degradation, leading to reduced levels of both phosphorylated DNA-PKcs (T2609) and total DNA-PKcs, thereby suppressing NHEJ-driven repair and enhancing tumor radiosensitivity. Consistently, inhibition of the SCFFBXW11 complex abolishes RPRM-mediated radiosensitization by protecting DNA-PKcs. Clinically, high RPRM expression in non-small cell lung cancer (NSCLC) predicts better patient prognosis. Moreover, RPRM expression positively correlates with FBXW11 and PRKDC (DNA-PKcs) at the transcript level in tumor tissues from the NSCLC patient cohort. Importantly, high RPRM protein expression is associated with enhanced radiosensitivity of patient-derived organoids (PDOs) from these NSCLC patients. These results establish RPRM as a key negative regulator of the NHEJ repair pathway and identify the RPRM-SCFFBXW11-DNA-PKcs axis as a potential target for enhancing cancer radiosensitivity.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-22T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.93
+ },
+ "https://www.nature.com/articles/s44303-026-00223-1": {
+  "guid": "https://www.nature.com/articles/s44303-026-00223-1",
+  "title": "Balancing affinity and chelator density: random versus site-specific single-domain antibody radiolabeling for PET imaging of B7-H3-expressing tumors",
+  "link": "https://www.nature.com/articles/s44303-026-00223-1",
+  "abstract": "Single-domain antibody fragments (sdAbs) are versatile vectors for nuclear molecular imaging. Their tracers are typically radiolabeled through random lysine conjugation, generating heterogeneous radioconjugates with variable chelator-to-antibody ratios (CAR) and regioisomers, which may compromise binding, especially at high chelator loading or when modification occurs near the antigen-binding site. Site-specific conjugation, by contrast, yields homogeneous radioconjugates with preserved binding properties. We randomly conjugated an anti-B7-H3 sdAb with p-SCN-Bn-NOTA to produce two variants with distinct CARs and evaluated them for biophysical properties and tumor targeting in B7-H3+ models. In parallel, site-specific conjugation was achieved using a novel peptide asparaginyl ligase, VyPAL2, followed by labeling with gallium-68 (68Ga) and copper-64 (64Cu). These radioconjugates were assessed for binding, radiochemical stability, and non-invasive imaging of B7-H3 expression in glioblastoma and melanoma mouse models and benchmarked against their randomly conjugated counterparts. Despite distinct biophysical properties, both 68Ga-labeled random tracers accumulated specifically in B7-H3+ tumors at 1-h post-injection, with higher uptake for the low-CAR variant (p\u2009=\u20090.0262). Additionally, both the random low-CAR and site-specific radiotracers displayed about 95% radiochemical stability up to 6\u2009h and enabled B7-H3+ tumor imaging from 0.5\u2009h post-injection, with comparable tumor uptake (site-specific: 3.7\u2009\u00b1\u20090.6%IA/g; random: 3.4\u2009\u00b1\u20091.1%IA/g) and biodistribution up to 6\u2009h. VyPAL2-mediated site-specific radiolabeling yields stable radiotracers with comparable PET-imaging and tumor-targeting potential to their randomly radiolabeled counterparts and exhibits reproducible radionuclide-independent targeting performance across tumor models. These results support its potential for next-generation sdAb-based radiopharmaceutical development.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-22T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.03
+ },
+ "https://www.nature.com/articles/s41698-026-01837-9": {
+  "guid": "https://www.nature.com/articles/s41698-026-01837-9",
+  "title": "Spatially resolved oxidative stress heterogeneity and single-cell-informed prognostic stratification in hepatocellular carcinoma",
+  "link": "https://www.nature.com/articles/s41698-026-01837-9",
+  "abstract": "Hepatocellular carcinoma (HCC) exhibits substantial molecular heterogeneity, yet the cellular and spatial organization of oxidative stress-associated transcriptional programs remains incompletely understood. We integrated single-cell and spatial transcriptomics with bulk transcriptomic, proteomic and histopathological data to characterize this heterogeneity and assess the prognostic relevance of associated genes. Single-cell analysis identified an oxidative stress-high (OS-high) epithelial state, and spatial mapping showed its enrichment in tumor regions and association with TREM2-positive tumor-associated macrophages. Genes associated with this state were subsequently used as candidate features to develop the Oxidative Stress-Associated Risk Signature (OSARS) for patient-level prognostic stratification. High OSARS was associated with poorer survival, adverse clinicopathological characteristics and immunosuppressive features of the tumor microenvironment. Exploratory treatment-related analyses suggested differences between OSARS risk groups, while virtual knockout analysis nominated NQO1 as a candidate for further functional investigation. Together, these findings characterize oxidative stress-associated heterogeneity at cellular and spatial resolution and identify OSARS as a single-cell-informed prognostic signature for HCC.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-22T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.94
+ },
+ "https://www.nature.com/articles/s41698-026-01840-0": {
+  "guid": "https://www.nature.com/articles/s41698-026-01840-0",
+  "title": "Targeting p38\u03b1 reprograms the tumor immune landscape and cooperates with immune checkpoint therapy to restrain metastatic breast cancer",
+  "link": "https://www.nature.com/articles/s41698-026-01840-0",
+  "abstract": "Metastatic breast cancer (MBC) conditions the tumor microenvironment (TME) to suppress the antitumor immune response. We demonstrate that tumor p38\u03b1 signaling controls the production of tumor-derived exosomes and cytokines that promote the immune-suppressive TME. Tumor-specific or systemic blockade of p38\u03b1 reduces tumor-induced expansion and infiltration of immunosuppressive myeloid cells, such as myeloid-derived suppressor cells (MDSCs) and tumor-associated macrophages (TAMs). Single-cell transcriptomic analysis shows that blockade of p38\u03b1 reprograms the immune TME. Blockade of p38\u03b1 enhances an antitumor CD8+ T cell phenotype and reduces TAMs and MDSCs. This shift in the T cell phenotype is characterized by a reduction in multiple inhibitory receptors on CD8+ T cells, including PD-1 and LAG-3, whereas p38 inihibition does not reduce proliferation of T cells in vitro. Depletion of CD8+ T cells negates the anti-metastatic effects of p38 inihibition. High p38 signature scores correlate with high T cell exhaustion and MDSC scores. Pharmacological inhibition of p38\u03b1 cooperates with anti-PD-1 therapy to greatly enhance antitumor response in two immune therapy-resistant MBC models. Thus, the tumor p38\u03b1 pathway promotes the immune suppressive TME, and targeting of p38\u03b1 reprograms the immune TME and improves efficacy of the immune therapy to restrain metastatic breast cancer.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-22T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.09
+ },
+ "https://www.nature.com/articles/s42255-026-01701-x": {
+  "guid": "https://www.nature.com/articles/s42255-026-01701-x",
+  "title": "Author Correction: BDH2-driven lysosome-to-mitochondria iron transfer shapes ferroptosis vulnerability of the melanoma cell states",
+  "link": "https://www.nature.com/articles/s42255-026-01701-x",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-22T00:00:00+00:00",
+  "type": "Author Correction",
+  "score": 1.11
+ },
+ "https://www.nature.com/articles/s41598-026-84394-2": {
+  "guid": "https://www.nature.com/articles/s41598-026-84394-2",
+  "title": "Random block reconstruction for data-efficient kidney tumor segmentation on 3D CT scans",
+  "link": "https://www.nature.com/articles/s41598-026-84394-2",
+  "abstract": "Self-supervised learning (SSL) may improve medical image segmentation when annotated volumetric data are limited, but SSL strategies developed for natural images are not always directly transferable to three-dimensional computed tomography (CT). We evaluate Random Block Reconstruction (RBK), a spatially structured pretraining task in which an encoder learns from permuted and flipped 3D subvolumes by predicting their spatial order and orientation. RBK was assessed on the public KiTS23 kidney tumor segmentation training and validation cases and compared with Masked Generative modeling (MG), Bootstrap Your Own Latent (BYOL), and a supervised nnU-Net baseline within a shared downstream pipeline. In a study-specific low-label protocol, the 400 public KiTS23 cases were partitioned into approximately 80% unlabeled cases for SSL pretraining, 10% labeled cases for supervised fine-tuning, and 10% held-out cases for evaluation; the 89 private challenge cases were not used for pretraining, fine-tuning, model selection, or evaluation. Across repeated partitions and runs, RBK produced the numerically highest average Dice score among the evaluated methods, with a 2.82% relative increase over the supervised baseline and the largest gain for tumor segmentation. MG produced smaller numerical gains, whereas BYOL underperformed in the present 3D CT implementation. These findings support RBK as a promising spatial pretraining strategy within this KiTS23 low-label setting, but they should be interpreted as a focused empirical result from one dataset, one backbone, and one label regime rather than as evidence of broad generalizability or clinical readiness.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-22T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.55
+ },
+ "https://www.nature.com/articles/s41698-026-01888-y": {
+  "guid": "https://www.nature.com/articles/s41698-026-01888-y",
+  "title": "Targeting the GTSE1-p53-CREB3 axis as a druggable metabolic vulnerability in diffuse large B-cell lymphoma",
+  "link": "https://www.nature.com/articles/s41698-026-01888-y",
+  "abstract": "Diffuse large B-cell lymphoma (DLBCL) frequently exhibits chemoresistance linked to functional p53 inactivation and metabolic adaptation. To elucidate the oncogenic role and therapeutic exploitability of the GTSE1\u2013p53\u2013CREB3\u2013PYCR3 axis in DLBCL, we integrated single-cell and bulk transcriptomics with clinical tissue microarrays, ChIP-qPCR, dual-luciferase reporter assays, and targeted metabolomics. We found that GTSE1 is significantly overexpressed in malignant B cells, predominantly in the aggressive non-germinal center B-cell-like (non-GCB) subtype, and predicts poor patient survival. Mechanistically, GTSE1 binds and sequesters p53 in the cytoplasm, relieving sequence-specific p53-mediated transcriptional repression on the CREB3 promoter. Derepressed CREB3 directly transactivates PYCR3, fueling adaptive proline biosynthesis to sustain intracellular ATP pools and G2/M cell cycle progression. Notably, this metabolic cascade is conserved across DLBCL cells irrespective of TP53 mutational status. Virtual screening and cellular thermal shift assays identified Tirofiban as a direct GTSE1 inhibitor (engaging residues Lys-112 and Val-262) that selectively suppresses downstream CREB3/PYCR3 signaling. Evaluating these agents across GCB and non-GCB cell lines and xenograft models revealed that combining GTSE1-degrading disulfiram (DSF) with Tirofiban exerts a synergistic \u201cdouble-hit\u201d disruption, triggering metabolic collapse, G2/M arrest, and marked tumor growth inhibition in vivo. Ultimately, the GTSE1\u2013p53\u2013CREB3\u2013PYCR3 cascade couples p53 inactivation to an actionable proline metabolic vulnerability, highlighting dual-targeting with DSF and Tirofiban as a rational therapeutic strategy to surmount drug resistance in DLBCL.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-22T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.14
+ },
+ "https://www.nature.com/articles/s41598-026-85149-9": {
+  "guid": "https://www.nature.com/articles/s41598-026-85149-9",
+  "title": "Reduced expression of the E3 ligase and tumour suppressor FBW7 attenuates vitamin D signaling",
+  "link": "https://www.nature.com/articles/s41598-026-85149-9",
+  "abstract": "Hormonal 1,25-dihydroxyvitamin D (1,25D) and its analogues signal through the nuclear vitamin D receptor (VDR). While numerous preclinical studies have provided evidence for antiproliferative and anti-tumour activities of 1,25D (analogues), such compounds have failed in clinical trials because of acquired tumour resistance. We previously found that the E3 ligase FBW7 interacts with the VDR, and that 1,25D accelerates the proteasomal degradation of FBW7 target proteins in a VDR- and FBW7-dependent manner. FBW7 regulates turnover of cell cycle drivers and is a tumour suppressor that is mutated in multiple malignancies, including head and neck squamous cell carcinoma (HNSCC). Surprisingly, we also previously found that FBW7 is required for 1,25D-dependent transactivation. Here, we investigated the effects of FBW7 ablation by CRISPR/Cas9 editing on gene expression in 1,25D-sensitive human SCC25 HNSCC cells. In the present study, we found that FBW7 depletion induces the expression of several genes implicated in tumour progression and represses expression of those inhibiting tumour growth. Fold induction of the vast majority of the top 50 genes induced or repressed by 1,25D is attenuated by FBW7 ablation, suppressing 1,25D-driven regulation of genes implicated in cell proliferation and immune responses. Collectively, these data reveal that FBW7 is a critical cofactor of 1,25D signaling and may influence cellular responsiveness to vitamin D.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-22T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.01
+ },
+ "https://www.nature.com/articles/s41589-026-02412-w": {
+  "guid": "https://www.nature.com/articles/s41589-026-02412-w",
+  "title": "Deep mutational scanning of DNMT3A reveals a self-assembly safeguard",
+  "link": "https://www.nature.com/articles/s41589-026-02412-w",
+  "abstract": "Protein\u2013protein interactions underlie biological functions and can be altered by cancer mutations. However, how cancer mutations promote aberrant interactions remains poorly understood. Here, we show that the dominant-negative R882H cancer hotspot mutation in DNMT3A drives macro self-assembly by removing the safeguarding function of R882 at the protein dimerization interface. Using paired deep mutational scanning of wild-type and R882H mutant proteins, we identify mutations that suppress, phenocopy or selectively rescue R882H dominant-negative behavior. Positively charged residues at position R882 prevent aberrant macro-oligomerization, and almost any mutation at this site exhibits a dominant-negative signature. Hydrogen\u2013deuterium exchange mass spectrometry of rescue mutants reveals that R882H rigidifies the central dimerization interface of DNMT3A, promoting macro self-assembly. Altogether, we identify the molecular mechanism underpinning the DNMT3AR882H hotspot mutation and an underappreciated cancer mechanism in which point mutations drive aberrant protein\u2013protein interactions by co-opting the vulnerability of a symmetric protein on the verge of self-assembly. Using large-scale mutation mapping, Garcia et al. show that a cancer-associated mutation in DNMT3A removes a safeguard against excessive protein self-assembly, revealing that positive charge at a single site prevents aberrant oligomerization.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-22T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.15
+ },
+ "https://www.nature.com/articles/s41698-026-01885-1": {
+  "guid": "https://www.nature.com/articles/s41698-026-01885-1",
+  "title": "Computer vision quantification of tumour-adipocyte architecture across obesity-associated cancers reveals a prognostic association in breast cancer",
+  "link": "https://www.nature.com/articles/s41698-026-01885-1",
+  "abstract": "Obesity is associated with adverse outcomes across cancer types, but body mass index (BMI) does not capture local adipose remodelling at the tumour interface, where adjacent adipocytes become smaller and metabolically altered. Whether this provides scalable, prognostic information remains unclear. We developed AdiFind, a deep-learning, tumour-aware whole-slide image pipeline for adipocyte segmentation, morphometric quantification, and peritumoural spatial profiling on routine H&amp;E histology, applied to 17,144 slides from TCGA and ABCTB, with over 75 million adipocytes quantified across development and analytical application. On an independent test set of 4,296 adipocytes, AdiFind achieved 85.3% mask AP, 86.7% precision, and 86.0% recall. In descriptive analyses across obesity-associated cancers, tumour-adjacent regions were enriched for smaller adipocytes. In a primary breast cancer survival analyses smaller proximal adipocytes were associated with poorer disease-specific survival in postmenopausal patients, with associations replicated in TCGA-BRCA (HR 3.42, 95% CI 1.49\u20137.87) and ABCTB (HR 1.76, 95% CI 1.22\u20132.55), with a larger point estimate in overweight/obese patients (HR 2.39, 95% CI 1.42\u20134.00). Exploratory transcriptomic analysis of this phenotype showed enrichment of hypoxia, inflammatory, mesenchymal, and glycolytic programmes. In the ABCTB cohort, BMI and local adipocyte architecture capture complementary aspects of obesity-associated tumour biology, supporting tumour-proximal adipocyte size as a candidate digital pathology biomarker.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-22T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.67
+ },
+ "https://www.nature.com/articles/s41698-026-01892-2": {
+  "guid": "https://www.nature.com/articles/s41698-026-01892-2",
+  "title": "m5C mediated USP38 stabilizes KRAS through deubiquitination to promote malignant progression of Osteosarcoma",
+  "link": "https://www.nature.com/articles/s41698-026-01892-2",
+  "abstract": "NOP2 (NSUN1), a member of the NOL1/NOP2/SUN domain (NSUN) family, catalyzes post-transcriptional RNA modification via 5-methylcytosine (m5C). Although dysregulation of m5C modification has been implicated in the pathogenesis of multiple malignancies, the role of NOP2-mediated m5C modification in OS remains poorly understood. Our results demonstrate that NOP2 is highly expressed in OS tissues and is associated with poor prognosis. Functional validation reveals that NOP2 overexpression enhances the malignant phenotype of OS cells and facilitates tumor growth, while NOP2 knockout remarkably inhibits such malignant characteristics. Through RNA sequencing, bisulfite sequencing (Bis-seq), and RNA immunoprecipitation assays, we identify USP38 as a direct target of NOP2. Mechanistically, NOP2 regulates USP38 expression through m5C modification, and the m5C \u201creader\u201d YBX1 recognizes the methylated USP38 transcript to enhance its mRNA stability. Functionally, USP38 binds to KRAS and promotes its deubiquitination, thereby facilitating OS progression. Furthermore, we identify NRF1 as an upstream transcription factor of NOP2, which directly binds to the NOP2 promoter and activates its transcription. Collectively, this study uncovers a novel oncogenic signaling axis\u2014NRF1/NOP2/USP38/KRAS\u2014in OS, providing potential therapeutic targets for this disease, and by integrating RNA methylation and protein ubiquitination pathways, our findings offer new insights into the epigenetic and post-translational regulatory landscape of cancer.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-22T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.81
  }
 }
