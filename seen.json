@@ -2749,16 +2749,6 @@
   "type": "",
   "score": 1.01
  },
- "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00388-0?rss=yes": {
-  "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00388-0?rss=yes",
-  "title": "Human-centric preclinical models for CAR T cell therapy in solid tumors: Where patient-derived organoids fit",
-  "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00388-0?rss=yes",
-  "abstract": "Chimeric antigen receptor (CAR) T cell therapy has shown promising activity in solid tumors, yet translational progress remains limited by preclinical models that incompletely capture human tumor biology. Patient-derived organoids (PDOs) preserve key features of human tumors, including cellular heterogeneity and tissue architecture, thereby enabling functional evaluation of CAR T cell targets, next-generation approaches, resistance mechanisms, and selected safety considerations. We discuss how PDOs complement existing preclinical platforms to support CAR T cell development for solid tumors.",
-  "source": "Cancer Cell",
-  "date": "2026-09-24T00:00:00+00:00",
-  "type": "Commentary",
-  "score": 0.92
- },
  "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00397-1?rss=yes": {
   "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00397-1?rss=yes",
   "title": "Microbial cues for a stem-like lymphoid niche",
@@ -4108,16 +4098,6 @@
   "date": "2026-10-15T00:00:00+00:00",
   "type": "Article",
   "score": 0.99
- },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)01070-6?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01070-6?rss=yes",
-  "title": "Resident tissue macrophages transfer selenium transporter protein to protect pancreatic cancer from ferroptosis",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01070-6?rss=yes",
-  "abstract": "Resident tissue macrophages establish a selenium-rich niche at the pancreatic tumor border and protect invading tumor cells from ferroptosis by transferring Selenop protein to EMThi cancer cells.",
-  "source": "Cell",
-  "date": "2026-09-24T00:00:00+00:00",
-  "type": "Article",
-  "score": 1.51
  },
  "https://www.cell.com/cell/fulltext/S0092-8674(26)01133-5?rss=yes": {
   "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01133-5?rss=yes",
@@ -19659,16 +19639,6 @@
   "type": "Article",
   "score": 0.7
  },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)01069-X?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01069-X?rss=yes",
-  "title": "A pericyte-to-myofibroblast transition links APOE4 to cerebrovascular degeneration",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01069-X?rss=yes",
-  "abstract": "APOE4 causes a pericyte-to-myofibroblast transition that promotes cerebrovascular fibrosis and perivascular amyloid accumulation. TGF-\u03b2 inhibition reverses this pathological remodeling and thus presents a therapeutic strategy to restore cerebrovascular homeostasis in these high-risk individuals.",
-  "source": "Cell",
-  "date": "2026-09-24T00:00:00+00:00",
-  "type": "Article",
-  "score": 0.73
- },
  "https://www.cell.com/cell/fulltext/S0092-8674(26)01326-7?rss=yes": {
   "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01326-7?rss=yes",
   "title": "The blood-brain barrier imports diverse neuroprotective proteins through pathways impaired early in Alzheimer\u2019s disease models",
@@ -19688,16 +19658,6 @@
   "date": "2026-10-21T00:00:00+00:00",
   "type": "Article",
   "score": 0.06
- },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)01062-7?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01062-7?rss=yes",
-  "title": "Shifts in embryonic oxygen levels cue heterochrony in limb initiation",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01062-7?rss=yes",
-  "abstract": "Mammalian embryos see a substantial increase in available oxygen once the placenta forms. This increase in oxygen exposure serves as a trigger for initiating the development of the hindlimb, thus controlling developmental timing and, more broadly, linking the maternal environment to evolutionary changes in body plan.",
-  "source": "Cell",
-  "date": "2026-09-24T00:00:00+00:00",
-  "type": "Article",
-  "score": 0.1
  },
  "https://www.cell.com/cell/fulltext/S0092-8674(26)01255-9?rss=yes": {
   "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01255-9?rss=yes",
@@ -30358,5 +30318,25 @@
   "date": "2026-12-22T00:00:00+00:00",
   "type": "Article",
   "score": 1.81
+ },
+ "https://www.nature.com/articles/s41525-026-00648-y": {
+  "guid": "https://www.nature.com/articles/s41525-026-00648-y",
+  "title": "Expanding preventive genomics beyond ACMG Secondary Findings through guideline-supported surveillance pathways",
+  "link": "https://www.nature.com/articles/s41525-026-00648-y",
+  "abstract": "Preventive genomic initiatives have largely focused on ACMG Secondary Findings and CDC Tier 1 conditions, potentially overlooking additional genomic disorders associated with established surveillance and management pathways. We performed whole-genome sequencing in 14,852 asymptomatic adults voluntarily undergoing preventive genomic screening in private healthcare settings from Spain, the United Kingdom, and Poland and evaluated the epidemiological yield of ACMG Secondary Findings and additional guideline-supported surveillance conditions. Monogenic preventive findings were identified in 4.9% of individuals. ACMG Secondary Findings accounted for 2.8% of the cohort, while additional guideline-supported conditions contributed a further 2.1%, representing a 77.1% relative increase in reportable preventive findings. Most of the incremental yield originated from hereditary cancer predisposition syndromes, whereas gains in cardiovascular disorders were more modest. Population-specific patterns were observed across monogenic findings, common risk alleles and polygenic risk scores. These results demonstrate that additional guideline-supported surveillance conditions contribute substantially to the overall prevalence of reportable genomic findings beyond ACMG Secondary Findings. The clinical impact of their disclosure requires further prospective evaluation.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-22T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.71
+ },
+ "https://www.nature.com/articles/s44528-026-00087-2": {
+  "guid": "https://www.nature.com/articles/s44528-026-00087-2",
+  "title": "Geospatial hot spots of early cancer mortality in the United States",
+  "link": "https://www.nature.com/articles/s44528-026-00087-2",
+  "abstract": "Geographic patterns of early cancer mortality remain insufficiently characterized across cancer sites. Identifying counties with elevated relative early cancer mortality may inform further investigation and assessment of local cancer control needs. We examined county-level patterns of early cancer mortality for all sites combined and those with the highest mortality in populations younger than 50 years of age: colorectal, breast, and lung cancers. We conducted a cross-sectional study of contiguous U.S. counties using 1999\u20132020 National Vital Statistics System mortality data. Multivariable Bayesian hierarchical spatial models incorporated demographic, socioeconomic, and behavioral covariates. Observed death counts were modeled using expected deaths from indirect age standardization as an offset. We estimated county relative risks and posterior probabilities that relative risks exceeded 1.50. Separate analyses examined mortality at age 50 or older. Sensitivity analyses evaluated alternative relative risk thresholds and covariate time periods. Early cancer mortality hot spots are concentrated in the Southeast, particularly along the lower Mississippi River, with additional clusters in the Midwest and along the southern Atlantic coast. Geographic overlap across cancer sites was greatest in the Southeast and lung cancer mortality hot spots are the most geographically extensive. We additionally found non-Hispanic Black percentage was positively associated with early colorectal cancer mortality (mortality rate ratio [MRR]: 1.0015, 95% CrI: 1.0005\u20131.0025) and early breast cancer mortality (MRR: 1.0035, 95% CrI: 1.0032\u20131.0039), and that area deprivation was positively associated with early mortality for all cancers studied, with MRRs ranging from 1.002 for breast cancer (95% CrI: 1.001\u20131.004) to 1.009 (95% CrI: 1.008\u20131.010) for lung cancer. Compared with mortality at age 50 or older, early cancer mortality generally shows more extensive hot spots. Our findings identify counties with elevated early cancer mortality that warrant further investigation and assessment of prevention, outreach, diagnostic, and treatment needs.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-22T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.69
  }
 }
