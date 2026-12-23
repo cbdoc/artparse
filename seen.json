@@ -30338,5 +30338,95 @@
   "date": "2026-12-22T00:00:00+00:00",
   "type": "Article",
   "score": 0.69
+ },
+ "https://www.nature.com/articles/s43018-026-01289-x": {
+  "guid": "https://www.nature.com/articles/s43018-026-01289-x",
+  "title": "Inflammatory remodeling of the spatial bone marrow niche drives cytopenias after CAR T cell therapy of multiple myeloma",
+  "link": "https://www.nature.com/articles/s43018-026-01289-x",
+  "abstract": "Chimeric antigen receptor (CAR) T cell therapy is an effective treatment for relapsed or refractory multiple myeloma but has been linked to potentially fatal hematologic side effects, including prolonged, severe or recurrent cytopenia, a condition also referred to as immune effector cell-associated hematotoxicity (ICAHT). To address this, we performed single-cell RNA sequencing and Xenium spatial transcriptomics on bone marrow (BM) core biopsies of individuals treated with CAR T cells (n\u2009=\u200924). Our analysis revealed that CAR T cells persist in the BM of individuals with ICAHT, whose hematopoietic stem cell niche is altered toward an inflammatory cellular network involving mesenchymal cells and monocytes, licensed by interferon-\u03b3 signaling from T cells. Monocytes and mesenchymal cells in turn provide proinflammatory feedback to each other through IL-1\u03b2 and IL-6 signaling. Hematopoietic stem cells from individuals with ICAHT exposed to this niche upregulate a senescence signature, indicating a cause of dysfunctional hematopoiesis. Our study deciphers a BM niche interaction network that maintains prolonged inflammation and impairs BM regeneration. Cheung et al. use spatial transcriptomics to characterize the bone marrow of individuals with multiple myeloma who experience cytopenia after CAR T cell therapy and describe an inflammatory cellular network that induces senescence in hematopoietic stem cells.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-23T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.86
+ },
+ "https://www.nature.com/articles/s41598-026-83424-3": {
+  "guid": "https://www.nature.com/articles/s41598-026-83424-3",
+  "title": "Exploring the potential toxicological mechanism of Ginkgo biloba based on network toxicology and molecular docking",
+  "link": "https://www.nature.com/articles/s41598-026-83424-3",
+  "abstract": "Ginkgo biloba is widely consumed as both a medicine and a food, but growing evidence links it to neurotoxicity, digestive problems, and possible cancer risk, while how it causes harm remains unclear. Here, we combined network toxicology with molecular docking to explore its toxicity. Eight toxic compounds were identified from public databases. Network analysis of their protein targets revealed 85 nodes and 305 connections, with EGFR and ESR1 emerging as the most important targets. Functional enrichment analysis showed that these targets are mainly involved in signal transduction, calcium signaling, and immune-related pathways. Disease enrichment analysis linked them to artery disease, gastrointestinal disease, and breast cancer. Molecular docking further showed that ginkgolic acids and their derivatives bind strongly to ESR1 and EGFR, with ginkgolic acid C17:2 showing the strongest binding to ESR1 (\u20136.79&nbsp;kcal/mol). These results suggest that toxic compounds in Ginkgo biloba may cause vomiting, diarrhea, and allergic reactions by disrupting key signaling pathways and receptor activities, and may also be linked to breast cancer risk. This study helps clarify how Ginkgo biloba may be harmful and supports the use of network toxicology in studying the safety of traditional Chinese herbs.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-23T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.84
+ },
+ "https://www.nature.com/articles/s41598-026-85213-4": {
+  "guid": "https://www.nature.com/articles/s41598-026-85213-4",
+  "title": "Colchicine reprograms myeloid derived suppressor cells and enhances antitumor T cell immunity",
+  "link": "https://www.nature.com/articles/s41598-026-85213-4",
+  "abstract": "Myeloid-derived suppressor cells (MDSCs) are immature myeloid cells that accumulate in the blood, lymph nodes, and spleen during cancer and chronic inflammation. Although colchicine is known for its anti-inflammatory properties and ability to modulate interleukin (IL)-1\u03b2 levels, some studies have reported that colchicine treatment can increase IL-1\u03b2 production. We hypothesized that colchicine treatment could enhance MDSC immunogenicity by altering inflammatory signaling. Functional analyses revealed that colchicine-treated MDSCs exhibited reduced expression of immunosuppressive mediators and increased IL-1\u03b2 secretion without significant changes in the phosphorylation of signal transducer and activator of transcription 3 (STAT3) or nuclear factor kappa-light-chain-enhancer of activated B cells (NF-\u03baB) under the conditions examined. Colchicine-treated MDSCs suppressed tumor growth and enhanced antigen-specific cytotoxic T lymphocyte responses in vivo. Collectively, these findings suggest that colchicine modulates MDSC-associated immunosuppressive and immunogenic properties, highlighting its potential as an immunomodulatory agent for cancer therapy.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-23T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.47
+ },
+ "https://www.nature.com/articles/s41746-026-03745-5": {
+  "guid": "https://www.nature.com/articles/s41746-026-03745-5",
+  "title": "Integrative cross-scale modeling reveals shared genetic architecture, molecular programs and health determinants across carcinomas",
+  "link": "https://www.nature.com/articles/s41746-026-03745-5",
+  "abstract": "Carcinomas share genetic susceptibility and molecular programs across tissues, but translating this cross-scale architecture into clinically relevant insights remains challenging. We developed an integrative framework combining population genomics, genomic structural equation modeling, multimodal molecular profiling, deep-learning-based variant annotation, and machine-learning prognostic evaluation. Genome-wide association data from 429,158 European-ancestry cases spanning nine carcinomas supported a hierarchical genetic architecture across eight cancers, comprising three first-order factors and a higher-order general epithelial carcinoma factor. Triangulated evidence across genome-wide, regional, and locus-specific levels revealed genetic sharing and directionally discordant effects that genome-wide correlations could obscure. Multivariate analyses identified 279 pleiotropic loci, including 170 not previously reported as pleiotropic in cross-cancer scans. Integrating fine-mapping, transcriptome- and proteome-wide associations, bulk molecular profiles, and single-cell programs prioritized 167 candidate effector genes enriched in epithelial proliferation and differentiation. Phenome-wide Mendelian randomization (PWMR) across 1649 non-cancer traits linked general and domain-specific carcinoma liability to systemic health-related factors. A prognostic model selected from 117 estimable machine-learning models was assessed in three independent external cohorts, with concordance indices ranging from 0.598 to 0.670. Preliminary cross-ancestry analyses suggested overlapping genetic signals. Together, these findings connect inherited risk with cellular programs and clinical outcomes, supporting biomarker prioritization and future validation.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-23T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.94
+ },
+ "https://www.nature.com/articles/s41598-026-84848-7": {
+  "guid": "https://www.nature.com/articles/s41598-026-84848-7",
+  "title": "Initial systemic therapy and clinical outcomes in hepatocellular carcinoma without prior locoregional treatment: a nationwide korean claims-based cohort study",
+  "link": "https://www.nature.com/articles/s41598-026-84848-7",
+  "abstract": "Systemic therapy for hepatocellular carcinoma (HCC) has evolved rapidly, but survival patterns among patients initiating systemic therapy without prior locoregional treatment remain incompletely characterized. In this nationwide retrospective cohort study, we identified patients with incident HCC in the Korean National Health Insurance Service database during 2020-2023 who initiated systemic therapy within 30 days of diagnosis. Mortality data were obtained through linkage with the national death registry; follow-up ended on December 31, 2024. Of 2,097 patients (atezolizumab plus bevacizumab [atezo/bev], n\u2009=\u2009613; lenvatinib, n\u2009=\u2009489; sorafenib, n\u2009=\u2009995), 918 entered a 1:1 propensity score-matched comparison. The mortality hazard was higher among lenvatinib recipients than among atezo/bev recipients (hazard ratio, 1.49; 95% confidence interval, 1.29-1.72). A secondary weighted comparison included sorafenib as a historical reference. Calendar time was not included in the propensity score model, and atezo/bev reimbursement began later than that for the other regimens. Clinically important prognostic factors were unavailable. These estimates describe mortality associations across selected treatment populations and reimbursement eras; the contribution of treatment itself cannot be isolated.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-23T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.9
+ },
+ "https://www.nature.com/articles/s41467-026-81306-w": {
+  "guid": "https://www.nature.com/articles/s41467-026-81306-w",
+  "title": "A clinically translatable Tet-On-controlled dimerizable Caspase9 safety switch enables rapid termination of CAR-T cell activity",
+  "link": "https://www.nature.com/articles/s41467-026-81306-w",
+  "abstract": "Life-threatening on-target/off-tumor toxicity significantly impedes chimeric antigen receptor T cell (CAR-T) therapy development in solid tumor. Existing On/Off switches offer conceptual solutions, but their translational potential is limited by incomplete toxicity control or reliance on non-approved or clinically impractical inducing agents. Here, we engineered a Tet-On-regulated dimerizable Caspase-9 safety switch (TetoC9), by replacing the activator recruitment domain of Caspase-9 with a coiled-coil dimerization module and placing its expression under Tet-On control. Doxycycline (Dox) treatment rapidly and robustly induced dimerized Caspase-9 expression within 2\u2009hours, triggering effective Caspase-3 cleavage, CAR-T cell apoptosis, and complete ablation of CAR-T cell cytotoxicity. In two independent mouse models of acute and lethal CAR-T cell-mediated on-target/off-tumor toxicity, activation of TetoC9 fully rescued mice from fatal toxicity. As Dox is a widely used and clinically accessible antibiotic, TetoC9 offers immediate clinical translatability to enhance CAR-T safety, especially for solid tumors with imperfect antigen specificity. On-target/off-tumor toxicity remains a major barrier to CAR-T therapy in solid tumours, highlighting the need for clinically applicable safety switches. Here, the authors develop a doxycycline-controlled Caspase-9 switch that rapidly eliminates CAR-T cells and prevents lethal toxicity in mice.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-23T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.05
+ },
+ "https://www.nature.com/articles/s41551-026-01859-5": {
+  "guid": "https://www.nature.com/articles/s41551-026-01859-5",
+  "title": "A potent tumour-suppressive subset of platelet-derived extracellular vesicles enables targeted therapeutic delivery",
+  "link": "https://www.nature.com/articles/s41551-026-01859-5",
+  "abstract": "Platelets are generally considered promoters of cancer progression. Here we identify a paradoxical tumour-suppressive function mediated by a population of activated platelet-derived small extracellular vesicles. Using purification, molecular profiling and in vivo validation, we isolated vesicles enriched in P-selectin and integrins \u03b1IIb and \u03b23 that selectively bound tumour cells and delivered tumour-suppressive microRNAs. Mechanistically, microRNA-127-3p induced cell-cycle arrest, whereas microRNA-145-5p suppressed epithelial\u2013mesenchymal transition and metastatic traits. Across cell-based assays and animal models, these vesicles inhibited tumour growth and dissemination. In humanized patient-derived xenograft models of bladder cancer and acute myeloid leukaemia, they also enhanced the efficacy of chemotherapy and immune checkpoint blockade when used as natural delivery vehicles. Analysis of patient samples showed that advanced bladder cancer was associated with increased platelet counts but reduced vesicle-to-platelet ratios and altered vesicle cargo, indicating stage-dependent remodelling of circulating vesicle profiles. Safety studies in mice, Bama pigs and cynomolgus macaques revealed no toxicities. These findings uncover a dual role for platelets in cancer and establish platelet-derived small extracellular vesicles as a candidate platform for targeted cancer therapy. Activated platelet-derived small extracellular vesicles selectively target tumour cells and deliver tumour-suppressive microRNAs, inhibiting cancer progression across tumour models.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-23T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.25
+ },
+ "https://www.nature.com/articles/s41598-026-85372-4": {
+  "guid": "https://www.nature.com/articles/s41598-026-85372-4",
+  "title": "Blood-based machine-learning stratification of healthy individuals, chronic liver disease, and hepatocellular carcinoma",
+  "link": "https://www.nature.com/articles/s41598-026-85372-4",
+  "abstract": "Hepatocellular carcinoma (HCC) requires early detection, yet no blood-based test can stratify individuals across the spectrum from healthy status through chronic liver disease (CLD) to HCC. We developed a two-step machine-learning system using four blood biomarkers\u2014methylated HOXA1, TERT copy number, alpha-fetoprotein, and des-gamma-carboxy prothrombin. In this retrospective study of 700 participants (238 healthy individuals, 107 patients with CLD, and 355 patients with HCC), data were split 60:40 into training and test sets. Step 1 distinguished healthy individuals from those with liver disease, and Step 2 distinguished CLD from HCC; CatBoost was selected for both steps by nested cross-validation on the training data. On the internal test set, the areas under the receiver operating characteristic curve were 0.946 for Step 1 and 0.926 for Step 2; both outperformed each individual biomarker (adjusted P\u2009&lt;\u20090.05). The model achieved 79.3% three-class accuracy (balanced accuracy, 70.7%) and detected HCC with 90.2% sensitivity, including 85.7% for early-stage disease. Although CLD sensitivity was modest (42.9%), 92.3% of patients with cirrhosis were recognized as having liver disease (classified as CLD or HCC). This blood-based approach may support triage for diagnostic imaging and warrants external validation.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-23T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.79
+ },
+ "https://www.nature.com/articles/s42003-026-11524-x": {
+  "guid": "https://www.nature.com/articles/s42003-026-11524-x",
+  "title": "Trp53 loss compensates for ribosome biogenesis defects and enhances malignant transformation in Rps6 heterozygous cells",
+  "link": "https://www.nature.com/articles/s42003-026-11524-x",
+  "abstract": "Ribosome biogenesis is essential for proliferation. Heterozygous inactivating mutations in ribosomal protein (RP) genes reduce proliferation but paradoxically increase cancer risk, particularly associated with TP53 mutations. To investigate these interactions, we generated mouse embryonic fibroblasts carrying conditional Rps6 and Trp53 alleles and induced their deletion individually or in combination. We found that Rps6 heterozygosity activated the RPL5/RPL11/5S rRNA\u2013MDM2\u2013p53 checkpoint and reduced proliferation. Loss of Trp53 disabled this checkpoint and enhanced proliferation, accompanied by activation of the mTORC1, MYC and E2F pathways. These changes were associated with increased cap-dependent translation of Rps6 mRNA and expression of ribosome biogenesis genes, partially compensating for impaired ribosome biogenesis while disrupting metabolic homeostasis and inducing proteotoxic stress. Consequently, Trp53 loss enabled Rps6-heterozygous cells to acquire clonogenicity and anchorage-independent growth beyond that observed with Trp53 loss alone. These findings reveal how Rps6 haploinsufficiency cooperates with Trp53 loss to promote proliferation and transformation and suggest therapeutic vulnerability in cancers with combined RP haploinsufficiency and TP53 loss.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-22T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.33
  }
 }
