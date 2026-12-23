@@ -30428,5 +30428,185 @@
   "date": "2026-12-22T00:00:00+00:00",
   "type": "Article",
   "score": 1.33
+ },
+ "https://www.nature.com/articles/s43018-026-01297-x": {
+  "guid": "https://www.nature.com/articles/s43018-026-01297-x",
+  "title": "Engineering T cells to enable scalable cell therapies by modulating senescence",
+  "link": "https://www.nature.com/articles/s43018-026-01297-x",
+  "abstract": "Cellular senescence restricts the ex vivo expansion and function of T and natural killer cells, constraining production of off-the-shelf cell therapies at scale. CRISPR\u2013Cas9 editing of three genes enabled the engineering of cells capable of quintillion-fold ex vivo expansion while maintaining in vivo functionality and essential lymphocyte attributes.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-23T00:00:00+00:00",
+  "type": "Research Briefing",
+  "score": 1.07
+ },
+ "https://www.nature.com/articles/s41419-026-09521-3": {
+  "guid": "https://www.nature.com/articles/s41419-026-09521-3",
+  "title": "HDAC7 drives hepatocellular carcinoma stemness and lenvatinib resistance via the DNA methylation/HDAC7/YAP1 axis",
+  "link": "https://www.nature.com/articles/s41419-026-09521-3",
+  "abstract": "Hepatocellular carcinoma (HCC) is characterized by high metastatic potential and frequent resistance to systemic therapies, yet the epigenetic mechanisms driving tumor stemness and therapeutic refractoriness remain poorly defined. Here, we identify histone deacetylase 7 (HDAC7) as a critical epigenetic regulator that is aberrantly upregulated in HCC through DNMT1-dependent promoter hypomethylation and predicts poor clinical outcome. Genetic silencing of HDAC7 suppressed HCC proliferation, stem-like properties, and metastatic potential and enhanced lenvatinib sensitivity. Elevated HDAC7 expression was associated with reduced lenvatinib responsiveness in patient-derived organoid and xenograft models, whereas combined treatment with apicidin and lenvatinib enhanced antitumor efficacy in vivo. Mechanistically, HDAC7 binds YAP1 at K204 and impairs FBXW7-mediated K48-linked ubiquitination, thereby preventing proteasomal degradation and stabilizing YAP1. Collectively, these findings identify the DNMT1\u2013HDAC7\u2013YAP1 signaling axis as a key driver of HCC progression and lenvatinib resistance, establishing HDAC7 as a therapeutically actionable vulnerability for overcoming treatment resistance in HCC.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-23T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.36
+ },
+ "https://www.nature.com/articles/s41598-026-85162-y": {
+  "guid": "https://www.nature.com/articles/s41598-026-85162-y",
+  "title": "Sirt3, VEGF, and oxidative stress responses in squamous cell carcinoma and keratinocytes after 660 and 808 nm laser irradiation",
+  "link": "https://www.nature.com/articles/s41598-026-85162-y",
+  "abstract": "Squamous cell carcinoma (SCC) is one of the most common types of head and neck cancers. Cancer stem cells (CSC) are rare, immortal tumor cells that can initiate tumor growth, progression, and resistance. This study aims to select the common radiation wavelength used in the field of oral lesions and to investigate colony formation, the Sirt3 signaling pathway, expression of vascular endothelial growth factor, and oxidative stress. The study was conducted in two phases. In the pilot phase, both 660&nbsp;nm and 808&nbsp;nm diode lasers were compared at different energy densities to determine their effects on keratinocyte and SCC cell viability. Based on MTT results, 660&nbsp;nm laser irradiation (2&nbsp;J/cm2, 150&nbsp;mW output power, 0.25&nbsp;W/cm2 power density, and 8&nbsp;s exposure time) was selected for the second phase. In this phase, the chosen laser was applied to OSCC cancer cells and healthy keratinocytes. After 14&nbsp;days, CD133 and OCT4 markers were examined, and Sirt3 and VEGF expression and malondialdehyde (MDA) levels were evaluated. Immunocytochemistry and immunofluorescence analyses revealed that OCT4 expression was significantly upregulated in both irradiated SCC cells (37.47\u2009\u00b1\u20097.70 vs. 24.37\u2009\u00b1\u20091.37; p\u2009=\u20090.044) and irradiated keratinocytes (21.87\u2009\u00b1\u20093.86 vs. 12.57\u2009\u00b1\u20091.23; p\u2009=\u20090.016). CD133 expression increased significantly in irradiated SCC cells (19.80\u2009\u00b1\u20092.61 vs. 12.80\u2009\u00b1\u20093.42; p\u2009=\u20090.048) but not in keratinocytes (p\u2009=\u20090.746). Sirt3 expression increased significantly in SCC cells following irradiation (16.41\u2009\u00b1\u20091.43 vs. 9.45\u2009\u00b1\u20090.51; p\u2009=\u20090.001), while VEGF showed a non-significant trend toward increase (0.0857\u2009\u00b1\u20090.047 vs. 0.0158\u2009\u00b1\u20090.004; p\u2009=\u20090.062). MDA levels increased significantly in irradiated SCC cells (37.11\u2009\u00b1\u20092.22 vs. 27.67\u2009\u00b1\u20092.67; p\u2009=\u20090.009) but not in keratinocytes (p\u2009=\u20090.593). Under the specific in vitro conditions of this study 660&nbsp;nm laser irradiation was associated with increased expression of CD133, OCT4, Sirt3, along with a non-significant trend toward increased VEGF expression and increased MDA levels in OSCC cells, i.e., markers that have been linked to tumor progression and poorer prognosis in oral cancer. OCT4 can be suggested as a marker sensitive to laser irradiation in healthy keratinocytes. Given the in vitro design, use of a single cell line, and a single irradiation protocol, these findings should be interpreted with caution and require confirmation in in vivo and clinical studies before any conclusions can be drawn regarding cancer progression in patients.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-23T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.02
+ },
+ "https://www.nature.com/articles/s41571-026-01250-y": {
+  "guid": "https://www.nature.com/articles/s41571-026-01250-y",
+  "title": "Ivosidenib effective in patients with newly diagnosed AML",
+  "link": "https://www.nature.com/articles/s41571-026-01250-y",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-23T00:00:00+00:00",
+  "type": "Research Highlight",
+  "score": 0.9
+ },
+ "https://www.nature.com/articles/s41698-026-01858-4": {
+  "guid": "https://www.nature.com/articles/s41698-026-01858-4",
+  "title": "Tumor sequencing uncovers germline FH mutations in hereditary leiomyomatosis and renal cell carcinoma",
+  "link": "https://www.nature.com/articles/s41698-026-01858-4",
+  "abstract": "Tumor-only next-generation sequencing increasingly identifies fumarate hydratase (FH) alterations, but distinguishing somatic from germline variants remains a clinical challenge. We reviewed 2074 solid tumors profiled at our institution to determine the prevalence of pathogenic FH alterations and describe five unrelated families with hereditary leiomyomatosis and renal cell carcinoma (HLRCC). Pathogenic or likely pathogenic FH alterations were identified in 5 tumors (0.24%) and variants of uncertain significance (VUS) in 25 (1.2%). Germline testing established HLRCC in two patients whose FH alterations were first detected by tumor sequencing, including two variants initially reported as VUS on tumor testing but subsequently classified as pathogenic or likely pathogenic on germline analysis. These findings demonstrate that tumor-detected FH alterations, although rare, may reveal previously unrecognized HLRCC and highlight the importance of integrating tumor sequencing with clinical assessment and confirmatory germline testing.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-23T00:00:00+00:00",
+  "type": "Case Report",
+  "score": 0.82
+ },
+ "https://www.nature.com/articles/d41586-026-03924-0": {
+  "guid": "https://www.nature.com/articles/d41586-026-03924-0",
+  "title": "Squeaky sneakers and a big Schr\u00f6dinger\u2019s cat \u2014 the Nature Podcast highlights of 2026",
+  "link": "https://www.nature.com/articles/d41586-026-03924-0",
+  "abstract": "The team select some of their standout stories from the past 12 months. Listen to our reporters\u2019 podcast highlights of 2026.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-23T00:00:00+00:00",
+  "type": "",
+  "score": 0.36
+ },
+ "https://www.nature.com/articles/s41746-026-03604-3": {
+  "guid": "https://www.nature.com/articles/s41746-026-03604-3",
+  "title": "Artificial intelligence for differential diagnosis of testicular torsion and malignant tumors based on ultrasound images",
+  "link": "https://www.nature.com/articles/s41746-026-03604-3",
+  "abstract": "To develop and evaluate a dual-modality deep-learning model for differentiating testicular torsion from malignant testicular tumors in selected patients in whom infectious causes were considered unlikely. This retrospective multicenter study included 504 patients: 425 in the internal cohort and 79 in the external validation cohort. Each patient contributed paired grayscale and color Doppler ultrasound images. Dual-ASPP fused both modalities through cross-attention and was evaluated in a locked internal test cohort and an independent external cohort. A multi-reader study involving 12 junior and 4 senior physicians assessed performance with and without model assistance. In the internal cohort, Dual-ASPP achieved an accuracy of 0.940, sensitivity of 0.951, specificity of 0.929, AUC of 0.969 (95% CI, 0.929\u20130.997), and Brier score of 0.063. The corresponding external values were 0.810, 0.902, 0.711, 0.859 (95% CI, 0.770\u20130.936), and 0.183. AI-assisted reading was associated with improved diagnostic performance, particularly among junior physicians. Decision-curve analysis suggested potential net benefit, with a narrower favorable range externally. Dual-ASPP showed potential as an adjunctive tool in this selected two-class setting and may support junior physicians. Further studies in broader acute-scrotum populations and with counterbalanced reader designs may clarify its generalizability and clinical utility.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-23T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.48
+ },
+ "https://www.nature.com/articles/s41698-026-01811-5": {
+  "guid": "https://www.nature.com/articles/s41698-026-01811-5",
+  "title": "One-carbon metabolism\u2013high fibroblast predicts poor prognosis in colorectal cancer",
+  "link": "https://www.nature.com/articles/s41698-026-01811-5",
+  "abstract": "One-carbon metabolism is a key driver of tumor progression, but its role within the colorectal cancer (CRC) tumor microenvironment (TME) remains unclear. Through integrative analyses of bulk, single-cell, and spatial transcriptomic datasets, we identified a distinct one-carbon metabolism\u2013high fibroblast (OHF) population associated with poor prognosis in CRC. Single-cell RNA sequencing identified fibroblasts as the major TME population enriched for one-carbon metabolic pathways. OHF showed strong enrichment of inflammatory and iCAF-related signatures, including IL6/JAK/STAT signaling, and increased expression of pro-tumorigenic cytokines. OHF was also associated with enhanced epithelial\u2013mesenchymal transition (EMT) and increased activity of EMT-related transcription factors. Cell\u2013cell communication analysis predicted OHF\u2013T cell interactions through the CXCL12/CXCR4 axis, associated with T cell exhaustion and an immunosuppressive microenvironment. Spatial transcriptomic analyses further showed that OHF-enriched regions co-localized with elevated iCAFs signature, EMT activity, and T cell exhaustion. Notably, one-carbon metabolism\u2013high iCAFs were predominantly enriched in CMS1 and CMS4 subtypes. Together, these findings identify OHF as a stromal population associated with aggressive tumor features and suggest its potential contribution to tumor progression and immune evasion in CRC.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-23T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.98
+ },
+ "https://www.nature.com/articles/s41598-026-81804-3": {
+  "guid": "https://www.nature.com/articles/s41598-026-81804-3",
+  "title": "Resection and pathological response after neoadjuvant nivolumab plus chemotherapy for lung cancer in a Turkish Oncology Group (TOG) real-world study",
+  "link": "https://www.nature.com/articles/s41598-026-81804-3",
+  "abstract": "Neoadjuvant nivolumab plus platinum-based chemotherapy is standard care for resectable non-small cell lung cancer, but patients who start it and never undergo resection remain poorly characterized. We retrospectively analyzed 211 consecutive patients with clinical stage IB\u2013IIIB disease without EGFR, ALK or ROS1 alterations who started treatment at 28 Turkish Oncology Group centers, following each patient from the first cycle. Most patients (83.9%) had stage III disease; the objective response rate was 84.4%. Resection was performed in 132 patients (62.6%), of whom 39.4% had a pathological complete response, corresponding to 24.6% of all treated patients when non-resected patients were counted as non-responders. In baseline multivariable models, higher programmed death-ligand 1 expression was associated with major pathological response (odds ratio 2.25 per category, 95% confidence interval 1.24\u20134.08), and higher clinical T stage with lower odds of resection (odds ratio 0.55, 0.37\u20130.82). Of non-resected patients, 57.0% received thoracic radiotherapy, mostly chemoradiotherapy of unrecorded intent. Immune-related adverse events occurred in 17.5% (grade 3\u20134, 3.8%). At a median follow-up of 14.5&nbsp;months from treatment start, 24-month event-free and overall survival were 55.6% and 79.6%. More than one third of patients never underwent resection, and survival data remain immature.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-23T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.7
+ },
+ "https://www.nature.com/articles/s41419-026-09493-4": {
+  "guid": "https://www.nature.com/articles/s41419-026-09493-4",
+  "title": "Autophagy-driven Id2 degradation impairs cDC1 development in colorectal cancer",
+  "link": "https://www.nature.com/articles/s41419-026-09493-4",
+  "abstract": "Type 1 conventional dendritic cells (cDC1s) are indispensable for anti-tumor immunity through their capacity for antigen cross-presentation and activation of cytotoxic CD8\u207a T cells, yet their development is profoundly impaired in the tumor microenvironment. However, the mechanisms underlying cDC1 dysfunction in colorectal cancer (CRC) remain poorly defined. Here, by integrating single-cell RNA sequencing with analyses of clinical specimens and murine models, we systematically examined the effects of CRC on cDC1 differentiation and maintenance across peripheral blood, lymphoid tissues, and tumors. We observed a consistent reduction and dysfunction of cDC1s in CRC. Mechanistically, the CRC microenvironment promoted degradation of the lineage-defining transcription factor Id2 in dendritic cells (DCs) by suppressing mTORC1 activity and promoting autophagy. Autophagy facilitated Id2 protein loss by enabling Raptor, a core component of mTORC1, to directly sequester STAT3. Conditional deletion of Raptor in CD11c\u207a cells resulted in a marked decrease in cDC1s, establishing the essential role of the mTORC1/Raptor\u2013STAT3 axis in cDC1 development in vivo. Conversely, activation of mTORC1/STAT3 signaling and inhibition of autophagy stabilized Id2 expression and promoted cDC1 differentiation. Together, these findings identify autophagy-dependent Id2 degradation mediated by mTORC1/Raptor\u2013STAT3 signaling as a central mechanism driving cDC1 impairment in CRC, providing mechanistic insight into tumor-induced DC dysfunction.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-23T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.25
+ },
+ "https://www.nature.com/articles/d41586-026-03863-w": {
+  "guid": "https://www.nature.com/articles/d41586-026-03863-w",
+  "title": "Poor outcomes in colon cancer when tissue and cell state change together",
+  "link": "https://www.nature.com/articles/d41586-026-03863-w",
+  "abstract": "Features of the cell nucleus and tissue architecture have long predicted the outcome of colorectal cancer. It emerges that they co-evolve with cancer-cell state, with tissue fragmentation being associated with poor prognosis and the emergence of regenerative stem-cell states. Mechanically induced signalling controls cell-state diversification to drive cancer aggression. Mechanical compression remodels nuclear architecture to facilitate cell-state diversification in colorectal cancer.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-23T00:00:00+00:00",
+  "type": "",
+  "score": 0.88
+ },
+ "https://www.nature.com/articles/s41598-026-82354-4": {
+  "guid": "https://www.nature.com/articles/s41598-026-82354-4",
+  "title": "Diagnosing verbalized confidence in a medical vision-language model for selective prediction on colorectal histopathology patches",
+  "link": "https://www.nature.com/articles/s41598-026-82354-4",
+  "abstract": "Flagging uncertain histopathology patches for specialist review needs a confidence that is higher when the model is right. We test whether an open medical vision-language model emits one. MedGemma-27b-it and its base Gemma-3-27b-it were run zero-shot under one prompt on 10,004 PathMNIST validation patches and 7180 patches of a patient-disjoint external cohort. Both are too inaccurate to deploy (40.6% and 35.5%); the object of study is the confidence. MedGemma\u2019s verbalized confidence puts 96% of patches at one value; its confidence-correctness AUROC is 0.499 and 0.528, and routing by it moves selective-accuracy AUC by $$-\\,0.004$$ and $$+\\,0.037$$. Gemma-3 spreads its confidence over nine values, reaches AUROC 0.70, and gains $$+\\,0.114$$ and $$+\\,0.115$$. MedGemma\u2019s label-token probabilities do not rescue it: their validation advantage reverses where the top-20 alternatives include every class. On 1800-patch subsets of each cohort, stratified on correctness and reweighted to the full splits, agreement across five prompt variants beats random by $$+\\,0.123$$ and $$+\\,0.106$$, and wording-only paraphrases give $$+\\,0.100$$ and, externally and in direction only, $$+\\,0.054$$; agreement\u2019s external margins over confidence do not survive slide-level clustering. Under one restructured prompt variant, MedGemma\u2019s stated confidence routes ($$+\\,0.112$$, $$+\\,0.141$$), so the failure is tied to a prompt chosen for macro F1.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-23T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.48
+ },
+ "https://www.nature.com/articles/s41598-026-84990-2": {
+  "guid": "https://www.nature.com/articles/s41598-026-84990-2",
+  "title": "Synthetic lethality between histone methyltransferase EHMT2 (G9a) and ARID1A in ovarian endometrioid carcinoma",
+  "link": "https://www.nature.com/articles/s41598-026-84990-2",
+  "abstract": "Euchromatic histone lysine methyltransferase 2 (EHMT2)\u2014a histone H3 lysine9 methyltransferase\u2014is upregulated in various cancers and implicated in cancer progression. Additionally, EHMT2 regulates immune responses, including the activation of endogenous retroviruses (ERVs) and production of interferons (IFNs). Here, we investigated the antitumor effects of EHMT2 inhibition in ovarian endometrioid carcinoma (OEC), elucidating its role in the immune system. EHMT2 knockdown and inhibition induced apoptosis in OEC, although the response varied among different cell lines. Notably, ARID1A-mutant OEC exhibited higher sensitivity to EHMT2 inhibition. Furthermore, ARID1A knockdown in wild-type OEC cells enhanced the inhibitory effect of EHMT2 suppression. In ARID1A-deficient cells, EHMT2 inhibition increased the expression of ERV and type I IFNs. These results indicate that ARID1A-deficient OEC cells are selectively vulnerable to EHMT2 inhibition, and that this vulnerability is associated with enhanced activation of ERVs and type I interferon signaling. Whether this response is required for the anti-proliferative effect remains to be established. Our findings suggest that EHMT2 inhibitors may serve as potential therapeutic agents for ARID1A-mutated OEC.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-23T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.77
+ },
+ "https://www.nature.com/articles/s41467-026-81250-9": {
+  "guid": "https://www.nature.com/articles/s41467-026-81250-9",
+  "title": "RNF19B confers tumor resistance to T cell-based immunotherapy",
+  "link": "https://www.nature.com/articles/s41467-026-81250-9",
+  "abstract": "T cell-based immunotherapies have transformed cancer treatment, yet many tumors remain refractory. To identify genetic determinants of resistance, we perform genome-wide CRISPR activation screens in three cancer cell types challenged with antigen-matched chimeric antigen receptor (CAR) T cells. The screens converge on RNF19B, an E3 ubiquitin ligase, as a potent driver of cancer cell-intrinsic resistance to CAR-T cells. RNF19B overexpression promotes resistance in CAR-T xenograft models, whereas loss of endogenous Rnf19b enhances the efficacy of PD-L1 blockade in immunocompetent syngeneic models. Mechanistically, RNF19B destabilizes the interferon-\u03b3 receptor subunit IFNGR1, thereby blunting interferon-\u03b3 responsiveness, and concomitantly increases CAMKK2 protein abundance. Pharmacologic inhibition of CAMKK2 counteracts RNF19B-mediated resistance and synergizes with CAR-T treatment in xenograft models. Our findings identify RNF19B as a cancer cell-intrinsic resistance factor to T cell-mediated cytotoxicity and reveal CAMKK2 inhibition as a potential strategy to enhance CAR-T efficacy. Factors mediate the resistantce to cancer immunotherapy remains to be explored. The authors here perform genome-wide CRISPR activation screening and identify RNF19B as a tumor-intrinsic driver of resistance to CAR-T cell killing with the mechanism of destabilizing IFNGR1 and increasing CAMKK2 protein abundance.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-23T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.56
+ },
+ "https://www.nature.com/articles/s41598-026-84577-x": {
+  "guid": "https://www.nature.com/articles/s41598-026-84577-x",
+  "title": "Ten-year experience of cardiotoxicity after breast cancer radiotherapy: a systematic review and meta-analysis",
+  "link": "https://www.nature.com/articles/s41598-026-84577-x",
+  "abstract": "Radiotherapy is a cornerstone of breast cancer management, but even modern techniques may entail a residual risk of radiation-induced heart disease. We conducted a systematic review and meta-analysis to quantify the 10-year burden of major adverse cardiac events after breast cancer radiotherapy in relation to mean heart dose and left anterior descending artery dose, and to characterise the associated loss of MACE-free survival using restricted mean measures. We systematically searched PubMed, Embase, and Scopus from inception to 05 August 2026. Epidemiological observational studies and randomised controlled trials (RCTs) investigating radiotherapy-induced cardiotoxicity in patients with breast cancer, across all countries, settings, ethnicities, and sexes, that reported Kaplan\u2013Meier curves, statistical measures of association, or sufficient data for their calculation were included. Narrative reviews, editorials, commentaries, and letters were excluded. Overall, 8 studies (7 observational studies and 1 RCT) met the inclusion criteria for the systematic review, and 6 were synthesised in the quantitative meta-analysis using fixed-effect and restricted maximum likelihood (REML) random-effects models to estimate pooled hazard ratios (HRs) for mean heart dose (MHD) and left anterior descending (LAD) artery mean dose. Time-to-event data reconstructed from Kaplan\u2013Meier curves were analysed using Restricted Mean Cumulative Incidence (RMCI) and Restricted Mean Survival Time (RMST) over a 10-year horizon. Study quality was assessed with the modified Newcastle\u2013Ottawa Scale and the Revised Cochrane risk-of-bias tool (RoB 2), and certainty of evidence was evaluated using the GRADE framework. The pooled HR for major acute coronary events associated with MHD was 1.177 (95% CI: 1.029\u20131.346). For LAD mean dose, the pooled HR was 1.027 (95% CI: 1.007\u20131.047) under the fixed-effect model and 1.027 (95% CI: 1.007\u20131.048) under the REML model. Across reconstructed Kaplan\u2013Meier curves, the mean 10-year cumulative incidence of MACE was 23.9%, corresponding to a mean cumulative MACE burden of 1.168 years (area under the cumulative incidence curve: 116.8%\u00b7years) and a mean MACE-free survival (RMST) of 8.832 years (88.32% of the 10-year follow-up window). This meta-analysis suggests that breast radiotherapy is associated with a measurable 10-year burden of MACE, with cardiac risk estimates varying according to MHD and LAD exposure. Restricted mean analyses indicated a cumulative MACE burden of approximately 1 year over a 10-year horizon, although this metric reflects observed event burden rather than years of life lost specifically attributable to radiotherapy. These findings underscore the importance of minimising cardiac exposure, refining dosimetric constraints for the whole heart and LAD, and integrating cardioprotective strategies into treatment planning. The restricted mean framework offers a clinically interpretable metric to support individualised risk communication, though substantial between-study heterogeneity and the overall low certainty of evidence warrant cautious interpretation.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-23T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.58
+ },
+ "https://www.nature.com/articles/s41586-026-11460-0": {
+  "guid": "https://www.nature.com/articles/s41586-026-11460-0",
+  "title": "T cell responses distinguish oral dysplasia cases that progressed to cancer",
+  "link": "https://www.nature.com/articles/s41586-026-11460-0",
+  "abstract": "The factors that determine which oral premalignant lesions progress to cancer remain unclear. Immune responses to early lesions result in cancer immunoediting1, so variability in their nature and strength may influence risk of cancer progression. Here we show in a human retrospective cohort that T-cell-mediated immune responses arise in oral premalignant dysplasia years before invasive cancer develops and distinguish lesions that progress from those that do not. Progressing lesions were characterized by robust infiltration of CXCL13+ CD8+ T cells in proximity to dysplastic epithelial cells and macrophages expressing interferon-stimulated genes, including the T cell-recruiting chemokines CXCL9, CXCL10 and CXCL11. Infiltrating CXCL13+ CD8+ T cells were clonally expanded and persisted through malignant transformation. Over time, their frequency and transcriptional profile remained stable, whereas myeloid cells accumulated and basal epithelial cells upregulated an extracellular matrix-associated transcriptional program partly induced by interferon-\u03b3. The transition to invasive cancer was subsequently marked by tissue remodelling accompanied by a shift of the CXCL13+ CD8+ T cells from the epithelium to the underlying stroma. Our results provide evidence that interferon-\u03b3-driven immune signatures are detectable early and distinguish progressing oral lesions. T-cell-mediated immune responses arise in oral premalignant dysplasia years before invasive cancer develops and distinguishes lesions that progress from those that do not, providing evidence that interferon-\u03b3-driven immune signatures are detectable early.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-23T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.12
+ },
+ "https://www.nature.com/articles/s44573-026-00055-5": {
+  "guid": "https://www.nature.com/articles/s44573-026-00055-5",
+  "title": "Oncolytic viruses as immune ecosystem reprogrammers: from tumor killing to remodeling the tumor microenvironment",
+  "link": "https://www.nature.com/articles/s44573-026-00055-5",
+  "abstract": "Oncolytic viruses (OVs) have evolved from tumor-selective cytolytic agents into multifunctional platforms capable of reshaping the tumor microenvironment (TME). This review examines OVs through an immune-ecosystem reprogramming framework, defined as the coordinated alteration of interconnected cellular, molecular, stromal, vascular, metabolic, and spatial features that determine antitumor immunity. OV-mediated immunogenic tumor-cell death releases tumor antigens and danger signals, activates innate sensing and antigen presentation, and promotes recruitment and functional remodeling of T cells, natural killer cells, dendritic cells, and myeloid populations. Beyond immune cells, OVs can influence cancer-associated fibroblasts, extracellular matrix architecture, tumor vasculature, hypoxia, and metabolic constraints that regulate viral propagation and immune-cell function. Advances in viral engineering further enable localized delivery of cytokines, chemokines, checkpoint inhibitors, and immune engagers, providing opportunities for rational combination with checkpoint blockade, adoptive cell therapies, radiotherapy, chemotherapy, and cancer vaccines. However, biological remodeling does not invariably translate into clinical benefit. Potential contributing factors include heterogeneous viral permissiveness, restricted intratumoral dissemination, antiviral immunity, stromal barriers, and limitations in patient selection. Emerging single-cell and spatial technologies, biomarker-guided stratification, and programmable viral engineering may enable a transition toward precision ecosystem reprogramming. Collectively, OVs should be evaluated not only for their capacity to kill tumor cells but also for their potential to establish tumor ecosystems capable of sustaining antitumor immunity.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-23T00:00:00+00:00",
+  "type": "Review",
+  "score": 1.26
+ },
+ "https://www.nature.com/articles/s41598-026-85035-4": {
+  "guid": "https://www.nature.com/articles/s41598-026-85035-4",
+  "title": "Multiregional CT radiomics and clinical data for predicting benefit during immune checkpoint inhibitor-based therapy in advanced non-small cell lung cancer",
+  "link": "https://www.nature.com/articles/s41598-026-85035-4",
+  "abstract": "Immune checkpoint inhibitors (ICIs) have improved outcomes in advanced non-small cell lung cancer (NSCLC), yet treatment benefit remains heterogeneous and current biomarkers incompletely reflect tumor\u2013host interactions. We developed a noninvasive model integrating routine clinical data with pretreatment CT radiomics from the tumor core, peritumoral tissue, and background lung. Among 250 patients from two centers, 185 were used for model development and 65 for external evaluation. The combined logistic regression model incorporated 13 radiomic features together with smoking history, neutrophil and lymphocyte counts, and squamous cell carcinoma antigen. In the external cohort, the model achieved an area under the receiver operating characteristic curve of 0.859, showing higher observed discrimination than radiomic-only and clinical-only models and greater net benefit across most evaluated thresholds. Most retained features originated outside the tumor core, suggesting that host-lung characteristics contribute to prediction of clinical benefit. Exploratory radiogenomic analysis linked the imaging phenotype to proliferative and immune-response pathways. Multiregional CT radiomics may support pretreatment stratification for ICI-based therapy, although prospective multicenter validation and standardized imaging protocols are needed before clinical implementation.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-23T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.09
  }
 }
