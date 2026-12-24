@@ -30618,5 +30618,335 @@
   "date": "2026-12-24T00:00:00+00:00",
   "type": "Article",
   "score": 0.6
+ },
+ "https://www.cell.com/cell/fulltext/S0092-8674(26)01456-X?rss=yes": {
+  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01456-X?rss=yes",
+  "title": "Architectures of genetic therapy: Innovation in epilepsy",
+  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01456-X?rss=yes",
+  "abstract": "In a recent NEJM Correspondence, Dai et al. present a first-in-human trial using intrahippocampal delivery of an AAV-encoded inhibitory chemogenetic receptor, reducing seizure frequency by 92.6% in three adults with temporal lobe epilepsy. This Preview places the study within the broader context of emerging genetic approaches to epilepsy.",
+  "source": "Cell",
+  "date": "2026-12-24T00:00:00+00:00",
+  "type": "Preview",
+  "score": 0.34
+ },
+ "https://www.cell.com/cell/fulltext/S0092-8674(26)01455-8?rss=yes": {
+  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01455-8?rss=yes",
+  "title": "A vitamin checkpoint for antitumor CD8+ T cells",
+  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01455-8?rss=yes",
+  "abstract": "In this issue of Cell, Chen and colleagues identify vitamin B2 (VB2) competition as a mechanism of metabolic immune evasion. Differential expression of VB2 transporters between tumor cells and CD8\u207a T cells limits T cell nutrient uptake, weakens antioxidant defenses, and increases susceptibility to ferroptosis, revealing new opportunities to support antitumor immunity.",
+  "source": "Cell",
+  "date": "2026-12-24T00:00:00+00:00",
+  "type": "Preview",
+  "score": 1.37
+ },
+ "https://www.cell.com/cell/fulltext/S0092-8674(26)01396-6?rss=yes": {
+  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01396-6?rss=yes",
+  "title": "Inducing cancer ferroptosis with chemical probes in vivo",
+  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01396-6?rss=yes",
+  "abstract": "In this issue of Cell, Naowarojna et al. and Pan et al. report chemical probes for inducing ferroptosis in mouse cancer models. These probes will define cancer contexts for which ferroptosis may be an effective therapeutic approach and suggest that this mode of cell death can be safely and selectively triggered in tumors.",
+  "source": "Cell",
+  "date": "2026-12-24T00:00:00+00:00",
+  "type": "Preview",
+  "score": 1.2
+ },
+ "https://www.cell.com/cell/fulltext/S0092-8674(26)01457-1?rss=yes": {
+  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01457-1?rss=yes",
+  "title": "The gut microbiome: A window to the cancer-bearing host",
+  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01457-1?rss=yes",
+  "abstract": "In this issue of Cell, Yang et al. establish a large, real-world, pan-cancer microbiome cohort, distinguishing shared and cancer-specific microbial alterations and extending clinical relevance beyond immune checkpoint inhibitors. Their findings motivate prospective studies evaluating microbiome profiling to diagnose cancer-associated dysbiosis, refine prognostication, predict treatment-related toxicity, and guide therapeutic decisions.",
+  "source": "Cell",
+  "date": "2026-12-24T00:00:00+00:00",
+  "type": "Preview",
+  "score": 0.88
+ },
+ "https://www.cell.com/cell/fulltext/S0092-8674(26)01402-9?rss=yes": {
+  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01402-9?rss=yes",
+  "title": "A scent of safety in numbers",
+  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01402-9?rss=yes",
+  "abstract": "In this issue of Cell, Yuan et al. show that communal oviposition in locust depends on egg-associated bacteria producing a volatile that deters predators. Uncovering the molecular mechanisms underlying its production and detection across bacteria, locusts and ants, they reveal how microbial signals can couple reproductive coordination with offspring defense.",
+  "source": "Cell",
+  "date": "2026-12-24T00:00:00+00:00",
+  "type": "Preview",
+  "score": 0.1
+ },
+ "https://www.cell.com/cell/fulltext/S0092-8674(26)01411-X?rss=yes": {
+  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01411-X?rss=yes",
+  "title": "Habitat for immunity: How the gut environment shapes long-lived IgA responses to microbiota versus enteropathogens",
+  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01411-X?rss=yes",
+  "abstract": "This review covers the development and biology of IgA, the antibody most abundant and critical for mucosal immunity. Further, a model is proposed for making long-lived IgA plasma cells that may help with the development of vaccines toward durable, sterilizing mucosal immunity.",
+  "source": "Cell",
+  "date": "2026-12-24T00:00:00+00:00",
+  "type": "Review",
+  "score": 0.57
+ },
+ "https://www.cell.com/cell/fulltext/S0092-8674(26)01204-3?rss=yes": {
+  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01204-3?rss=yes",
+  "title": "Metazoan lagging-strand DNA synthesis is distributive",
+  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01204-3?rss=yes",
+  "abstract": "Single-molecule imaging reveals that metazoan lagging-strand DNA synthesis is distributive, and it relies on the repeated recruitment of Pol \u03b1 and Pol \u03b4 rather than their stable replisome association, thereby uncoupling leading- and lagging-strand synthesis.",
+  "source": "Cell",
+  "date": "2026-10-22T00:00:00+00:00",
+  "type": "Short article",
+  "score": 1.07
+ },
+ "https://www.cell.com/cell/fulltext/S0092-8674(26)01200-6?rss=yes": {
+  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01200-6?rss=yes",
+  "title": "A bioavailable GPX4 inhibitor for ferroptosis induction in vivo and tumor suppression",
+  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01200-6?rss=yes",
+  "abstract": "Selective pharmacological induction of ferroptosis in vivo has remained difficult. By developing the bioavailable GPX4 inhibitor KY0418, this work links systemic ferroptosis induction to tissue metabolic remodeling and demonstrates context-dependent suppression of tumor progression, including metastatic spread.",
+  "source": "Cell",
+  "date": "2026-10-21T00:00:00+00:00",
+  "type": "Short article",
+  "score": 1.77
+ },
+ "https://www.cell.com/cell/fulltext/S0092-8674(26)01141-4?rss=yes": {
+  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01141-4?rss=yes",
+  "title": "Mitochondria-targeted tetraoxanes initiate lipid peroxidation to drive ferroptosis and tumor suppression",
+  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01141-4?rss=yes",
+  "abstract": "Pan et al. report tetraoxane-containing compounds WMK-1/2 as first-generation mitochondrial lipid peroxidation inducers that bypass GPX4- and retinol-mediated defenses to trigger a distinct \u201cmito-ferroptosis\u201d sub-pathway, demonstrating potent bioavailable tumor-suppressive activity across multiple in vivo models.",
+  "source": "Cell",
+  "date": "2026-10-15T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.78
+ },
+ "https://www.cell.com/cell/fulltext/S0092-8674(26)01186-4?rss=yes": {
+  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01186-4?rss=yes",
+  "title": "Cell-state-specific metabolic networks govern ferroptosis versus apoptosis in small cell lung cancer",
+  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01186-4?rss=yes",
+  "abstract": "SCLC cell states dictate how cancer cells respond to metabolic stress, revealing how metabolic plasticity determines whether the cells undergo ferroptosis or apoptosis.",
+  "source": "Cell",
+  "date": "2026-10-23T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.22
+ },
+ "https://www.cell.com/cell/fulltext/S0092-8674(26)01122-0?rss=yes": {
+  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01122-0?rss=yes",
+  "title": "Cancer competition for vitamin B2 creates metabolic checkpoint for T cell ferroptosis",
+  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01122-0?rss=yes",
+  "abstract": "A CRISPR screen of solute carriers reveals that T cells depend on SLC52A3 for VB2 uptake, whereas tumors preferentially exploit SLC52A2 to outcompete them, thereby driving T cell ferroptosis. Enforced SLC52A3 overexpression in T cells reverses this metabolic competition and enhances their antitumor activity.",
+  "source": "Cell",
+  "date": "2026-10-06T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.74
+ },
+ "https://www.cell.com/cell/fulltext/S0092-8674(26)01139-6?rss=yes": {
+  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01139-6?rss=yes",
+  "title": "Fatty acid desaturation controls cellular fate decisions between senescence and ferroptosis",
+  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01139-6?rss=yes",
+  "abstract": "Polyunsaturated fatty acid metabolism shapes cell fate decisions: loss of DGLA favors senescence, whereas DGLA repletion triggers ferroptosis.",
+  "source": "Cell",
+  "date": "2026-11-02T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.08
+ },
+ "https://www.cell.com/cell/fulltext/S0092-8674(26)01142-6?rss=yes": {
+  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01142-6?rss=yes",
+  "title": "Cellular self-organization orchestrates ferroptosis propagation",
+  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01142-6?rss=yes",
+  "abstract": "Local cell-cell interactions give rise to emergent cellular patterns that encode ferroptosis-sensitive and -resistant fates and establish polarized lipid organization within cells. These coupled biochemical and biophysical properties enable self-organized cell populations to orient and confine otherwise isotropic, unbounded ferroptosis propagation, revealing a systems-level mechanism that regulates collective cell fate.",
+  "source": "Cell",
+  "date": "2026-10-15T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.89
+ },
+ "https://www.cell.com/cell/fulltext/S0092-8674(26)01126-8?rss=yes": {
+  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01126-8?rss=yes",
+  "title": "A non-canonical function of glutathione to suppress ferroptosis via FSP1",
+  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01126-8?rss=yes",
+  "abstract": "Glutathione (GSH) robustly defends against ferroptosis independently of GPX4. FSP1 utilizes GSH to reduce ubiquinone and subsequently inhibits ferroptosis, which is distinct from the NAD(P)H-FAD axis. Targeting the FSP1-GSH axis efficiently alleviated ferroptosis-induced tissue injury.",
+  "source": "Cell",
+  "date": "2026-10-06T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.24
+ },
+ "https://www.cell.com/cell/fulltext/S0092-8674(26)01389-9?rss=yes": {
+  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01389-9?rss=yes",
+  "title": "An engineered probiotic synthesizes stercobilinogen for MASH therapy",
+  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01389-9?rss=yes",
+  "abstract": "Discovery of a previously uncultured stercobilinogen-producing gut bacterium leads to the elucidation of a four-step bilirubin-to-stercobilinogen biosynthetic pathway involving cross-phyletic bacterial cooperation. These findings guide the engineering of a stercobilinogen-producing bacterium with potential applications in MASH.",
+  "source": "Cell",
+  "date": "2026-11-30T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.3
+ },
+ "https://www.cell.com/cell/fulltext/S0092-8674(26)01390-5?rss=yes": {
+  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01390-5?rss=yes",
+  "title": "Gut microbial enzyme activity reveals MASH-protective metabolites",
+  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01390-5?rss=yes",
+  "abstract": "A microbial enzyme activity evaluation platform identified AspLCA and stercobilinogen as protective metabolites for MASH. AspLCA inhibits the intestinal NEU3-ceramide axis, whereas stercobilinogen targets microbial sig-SBG to selectively enrich P. distasonis, revealing distinct mechanisms for alleviating MASH.",
+  "source": "Cell",
+  "date": "2026-11-30T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.2
+ },
+ "https://www.cell.com/cell/fulltext/S0092-8674(26)01194-3?rss=yes": {
+  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01194-3?rss=yes",
+  "title": "A microbiome-bile acid axis mediates protection from chronic liver disease in females",
+  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01194-3?rss=yes",
+  "abstract": "isoUDCA, a female-enriched bile acid produced by a gut bacterial consortium favored by estrogen, promotes hepatic cholesterol handling and bile acid metabolism through SREBP2-STARD4-CYP7B1 signaling, thereby alleviating chronic liver injury.",
+  "source": "Cell",
+  "date": "2026-10-19T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.49
+ },
+ "https://www.cell.com/cell/fulltext/S0092-8674(26)01115-3?rss=yes": {
+  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01115-3?rss=yes",
+  "title": "Gut microbiota primes stroke severity via the AHR in intestinal dendritic cells",
+  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01115-3?rss=yes",
+  "abstract": "Indole-producing Escherichia coli worsens ischemic stroke through the activation of aryl hydrocarbon receptor signaling in dendritic cells. Limiting AHR signaling in DCs promotes gut-derived DC migration to the meninges, expands meningeal regulatory T cells, and reduces neuroinflammation. This microbiota-AHR axis offers a promising therapeutic target.",
+  "source": "Cell",
+  "date": "2026-09-29T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.32
+ },
+ "https://www.cell.com/cell/fulltext/S0092-8674(26)01078-0?rss=yes": {
+  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01078-0?rss=yes",
+  "title": "Microbiome signatures linked to cancer and treatment adverse events in a real-world cohort",
+  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01078-0?rss=yes",
+  "abstract": "In a large, real-world mixed-cancer cohort, analyses accounting for comorbidities and additional confounders indicate that most microbiome alterations are shared across cancers rather than specific to individual cancers. Distinct associations are limited to a subset of cancers and, in separate analyses, to age of onset and specific treatment-related adverse events.",
+  "source": "Cell",
+  "date": "2026-09-29T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.86
+ },
+ "https://www.cell.com/cell/fulltext/S0092-8674(26)01185-2?rss=yes": {
+  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01185-2?rss=yes",
+  "title": "Multi-omics atlas of chronic exercise",
+  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01185-2?rss=yes",
+  "abstract": "A 22-tissue multi-omics atlas of chronic exercise is generated, detailing tissue-, sex-, and time-dependent molecular adaptations and cell-type-specific epigenetic remodeling in skeletal muscle. The atlas reveals coordinated transcriptomic, epigenetic, proteomic, and metabolic remodeling across the body.",
+  "source": "Cell",
+  "date": "2026-10-15T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.15
+ },
+ "https://www.cell.com/cell/fulltext/S0092-8674(26)01117-7?rss=yes": {
+  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01117-7?rss=yes",
+  "title": "The pyrin inflammasome senses OCTN2-mediated uptake of extracellular \u029f-carnitine from muscle injury or ingestion",
+  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01117-7?rss=yes",
+  "abstract": "\u029f-Carnitine is a nonproteinogenic amino acid highly abundant in myocytes, and both excess ingestion of myocytes and myocyte necrosis are associated with systemic inflammation. Here, we find that the pyrin inflammasome senses extracellular \u029f-carnitine through the high-affinity carnitine transporter OCTN2 (SLC22A5) and this leads to IL-1\u03b2-mediated inflammation. Our findings position OCTN2 as a potential target to reduce inflammation from exogenous or endogenous sources of extracellular \u029f-carnitine.",
+  "source": "Cell",
+  "date": "2026-10-19T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.54
+ },
+ "https://www.cell.com/cell/fulltext/S0092-8674(26)01124-4?rss=yes": {
+  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01124-4?rss=yes",
+  "title": "Cargo crosslinking nucleates AP-1 lattice formation",
+  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01124-4?rss=yes",
+  "abstract": "Cargo has traditionally been viewed as a passive substrate of coat-mediated transport. Cryo-EM reveals that cargo containing tandem sorting motifs directly promotes higher-order adaptor assembly by bridging AP-1 complexes, enabling efficient trafficking and neuronal development in zebrafish.",
+  "source": "Cell",
+  "date": "2026-09-28T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.47
+ },
+ "https://www.cell.com/cell/fulltext/S0092-8674(26)01337-1?rss=yes": {
+  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01337-1?rss=yes",
+  "title": "CD19 CAR T cell therapy alters disease-associated immune signatures in multiple sclerosis",
+  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01337-1?rss=yes",
+  "abstract": "In a preliminary case series of five individuals with multiple sclerosis, CD19 CAR T cell therapy is associated with the expansion of CAR T cells in the CSF and sustained reductions in CSF disease biomarkers, providing preliminary evidence for compartment-specific immunomodulation beyond peripheral B cell depletion.",
+  "source": "Cell",
+  "date": "2026-11-19T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.6
+ },
+ "https://www.cell.com/cell/fulltext/S0092-8674(26)01340-1?rss=yes": {
+  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01340-1?rss=yes",
+  "title": "RNA folding drives species-dependent host mRNA partitioning in Ebola virus condensates",
+  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01340-1?rss=yes",
+  "abstract": "Viral condensates are increasingly recognized as hubs for viral replication, but how they interact with host RNAs is poorly understood. This study reveals that Ebola virus condensates selectively recruit and stabilize host mRNAs, reshaping antiviral gene expression in ways that differ between humans and bats.",
+  "source": "Cell",
+  "date": "2026-11-19T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.58
+ },
+ "https://www.cell.com/cell/fulltext/S0092-8674(26)01080-9?rss=yes": {
+  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01080-9?rss=yes",
+  "title": "Salicylic acid engages central metabolic regulators SnRK1 and TOR to govern immunity by differential phosphorylation of NPR1",
+  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01080-9?rss=yes",
+  "abstract": "The immune signal SA triggers metabolic changes to activate SnRK1 while inhibiting TOR. These central metabolic kinases antagonistically phosphorylate the key immune regulator NPR1, thereby coupling cellular metabolic state to systemic acquired resistance.",
+  "source": "Cell",
+  "date": "2026-09-30T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.16
+ },
+ "https://www.cell.com/cell/fulltext/S0092-8674(26)01324-3?rss=yes": {
+  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01324-3?rss=yes",
+  "title": "Evolutionary repurposing of a pore-forming toxin drives epithelial remodeling during terrestrial adaptation",
+  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01324-3?rss=yes",
+  "abstract": "In African lungfish, an evolutionarily repurposed pore-forming toxin, Protop-CrTX-A, switches its source of secretion from goblet cells to infiltrating granulocytes during estivation, driving epithelial remodeling associated with adaptation to terrestrial life.",
+  "source": "Cell",
+  "date": "2026-11-17T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.3
+ },
+ "https://www.cell.com/cell/fulltext/S0092-8674(26)01345-0?rss=yes": {
+  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01345-0?rss=yes",
+  "title": "Neural correlates of facial recognition in a social wasp",
+  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01345-0?rss=yes",
+  "abstract": "Like humans and other primates, whose brains contain face cells within visual processing regions, the brains of the paper wasp species Polistes fuscatus, whose members recognize social partners by their unique facial markings, contain \u201cwasp cells\u201d within the lateral protocerebrum. And like wasps during social recognition, these cells differentiate between facial patterns.",
+  "source": "Cell",
+  "date": "2026-11-23T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.07
+ },
+ "https://www.cell.com/cell/fulltext/S0092-8674(26)01201-8?rss=yes": {
+  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01201-8?rss=yes",
+  "title": "In vivo Gene Writing with engineered retrotransposons",
+  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01201-8?rss=yes",
+  "abstract": "Computational reconstruction, screening, and engineering of non-LTR retrotransposons uncovers elements, termed Gene Writers, that enable stable transgene integration in human cells using all-RNA delivery. After extensive characterization and optimization, Gene Writers is deployed to generate functional CAR-T cells in vivo in a humanized mouse model.",
+  "source": "Cell",
+  "date": "2026-10-21T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.02
+ },
+ "https://www.cell.com/cell/fulltext/S0092-8674(26)01123-2?rss=yes": {
+  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01123-2?rss=yes",
+  "title": "SPARCS enables scalable recovery of complex image-based phenotypes for genetic screening",
+  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01123-2?rss=yes",
+  "abstract": "Current genetic screens face a trade-off between scaling to large mutant libraries and measuring information-rich phenotypes. SPARCS automates laser microdissection to enable pooled forward genetic screens for complex image-based phenotypes at scale. By physically recovering individual mutants, SPARCS supports multimodal profiling of hits beyond genotyping, including via mass spectrometry-based proteomics.",
+  "source": "Cell",
+  "date": "2026-10-06T00:00:00+00:00",
+  "type": "Resource",
+  "score": 1.4
+ },
+ "https://www.nature.com/articles/s41556-026-02143-z": {
+  "guid": "https://www.nature.com/articles/s41556-026-02143-z",
+  "title": "Hyperactivation of oncogenic STAT5 signalling suppresses initiation of acute lymphoblastic leukaemia",
+  "link": "https://www.nature.com/articles/s41556-026-02143-z",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-24T00:00:00+00:00",
+  "type": "",
+  "score": 0.76
+ },
+ "https://www.nature.com/articles/s41564-026-02578-y": {
+  "guid": "https://www.nature.com/articles/s41564-026-02578-y",
+  "title": "Of chocolate, bugs and chemotherapy",
+  "link": "https://www.nature.com/articles/s41564-026-02578-y",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-24T00:00:00+00:00",
+  "type": "",
+  "score": 0.46
+ },
+ "https://www.nature.com/articles/s43587-026-01249-1": {
+  "guid": "https://www.nature.com/articles/s43587-026-01249-1",
+  "title": "Mitochondrial ATR restrains tBID to evade apoptosis in senescent cells, driving age-associated tumorigenesis",
+  "link": "https://www.nature.com/articles/s43587-026-01249-1",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-24T00:00:00+00:00",
+  "type": "",
+  "score": 1.79
+ },
+ "https://www.nature.com/articles/s41564-026-02555-5": {
+  "guid": "https://www.nature.com/articles/s41564-026-02555-5",
+  "title": "Human gut microbiome alterations during cancer chemotherapy are diet dependent",
+  "link": "https://www.nature.com/articles/s41564-026-02555-5",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-24T00:00:00+00:00",
+  "type": "",
+  "score": 0.73
  }
 }
