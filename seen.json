@@ -30568,5 +30568,55 @@
   "date": "2026-12-23T00:00:00+00:00",
   "type": "Article",
   "score": 1.09
+ },
+ "https://www.nature.com/articles/s41392-026-03164-8": {
+  "guid": "https://www.nature.com/articles/s41392-026-03164-8",
+  "title": "Lymph node immune suppression: targeting a macrophage-derived inhibitor of antitumor T cell expansion",
+  "link": "https://www.nature.com/articles/s41392-026-03164-8",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-24T00:00:00+00:00",
+  "type": "Research Highlight",
+  "score": 1.37
+ },
+ "https://www.nature.com/articles/s41598-026-82893-w": {
+  "guid": "https://www.nature.com/articles/s41598-026-82893-w",
+  "title": "Prognostic value of mRNA measurable residual disease during and after high-risk neuroblastoma treatment: systematic review and meta-analysis",
+  "link": "https://www.nature.com/articles/s41598-026-82893-w",
+  "abstract": "Assessment of residual disease may refine prognosis in high-risk neuroblastoma. This systematic review and meta-analysis evaluated messenger RNA (mRNA) measurable residual disease (MRD) during and after treatment. PubMed, Embase and Web of Science were searched. Evidence from 74 reports was organised by sampling time, specimen source, outcome and effect scale. End-of-induction bone marrow analyses used adjusted hazard ratios (HRs) for study-defined categorical MRD contrasts. The exploratory event-free survival analysis included two cohorts (278 patients; HR 1.98, 95% confidence interval [CI] 0.98\u20134.01). The overall survival analysis included three cohorts (308 patients; HR 2.12, 95% CI 0.75\u20135.93). All contributing study estimates indicated poorer outcomes with higher MRD, although pooled CIs included unity. Marker-substitution analyses retained this direction. The certainty of evidence was very low for both survival outcomes. In a prospective study, five-year relapse-free survival among patients with low residual burden on metaiodobenzylguanidine (MIBG) imaging was 28% with positive MRD versus 60% with negative MRD. Incremental predictive performance was not evaluated in this subgroup. End-of-induction bone marrow mRNA-MRD warrants prospective validation as a prognostic marker alongside imaging-based response assessment.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-24T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.64
+ },
+ "https://www.nature.com/articles/s41420-026-03496-y": {
+  "guid": "https://www.nature.com/articles/s41420-026-03496-y",
+  "title": "ITCH-mediated ubiquitination of DLAT drives cuproptosis resistance in anaplastic thyroid carcinoma",
+  "link": "https://www.nature.com/articles/s41420-026-03496-y",
+  "abstract": "Anaplastic thyroid carcinoma (ATC) is a highly aggressive endocrine malignancy with limited therapeutic options. Cuproptosis, a copper-dependent mitochondrial proteotoxic cell death pathway, offers a potential vulnerability for aggressive tumors, but the mechanisms underlying cuproptosis resistance in ATC remain unclear. Here, we identify the HECT-type E3 ubiquitin ligase ITCH as an oncogenic suppressor of cuproptosis in ATC. ITCH was upregulated in ATC tissues and associated with metastatic progression and poor overall survival. Functionally, ITCH promoted ATC cell proliferation, clonogenic growth, and xenograft tumor progression. Mechanistically, ITCH directly interacted with dihydrolipoamide S-acetyltransferase (DLAT), a central lipoylated effector of cuproptosis, through its WW and HECT domains, whereas the E2/catalytic region and a PHYY motif within DLAT contributed to ITCH recognition. ITCH promoted C830-dependent K48-linked ubiquitination of DLAT at K245, leading to proteasomal degradation of DLAT and reducing the DLAT pool available for copper-induced oligomerization. ITCH depletion stabilized DLAT, enhanced ES-Cu-induced DLAT oligomerization and DLAT accumulation, and restored cuproptosis sensitivity. Pharmacological inhibition of ITCH with clomipramine further potentiated ES-Cu-induced cuproptosis and suppressed ATC tumor growth in vivo. Collectively, our findings reveal that the ITCH\u2013DLAT ubiquitination axis drives cuproptosis resistance and support targeting ITCH to enhance copper ionophore-based therapy in ATC.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-24T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.55
+ },
+ "https://www.nature.com/articles/s41392-026-02893-0": {
+  "guid": "https://www.nature.com/articles/s41392-026-02893-0",
+  "title": "Type 2 diabetes-driven metabolic reprogramming reshapes the colorectal cancer ecosystem",
+  "link": "https://www.nature.com/articles/s41392-026-02893-0",
+  "abstract": "Type 2 diabetes mellitus (T2DM) aggravates colorectal cancer (CRC), yet how systemic metabolic stress rewires the tumor microenvironment remains incompletely defined. We integrated iTRAQ proteomics, single-cell RNA sequencing, and multiplex immunofluorescence in CRC with or without T2DM. In the independent tissue microarray cohort, compared with NDM-CRC, DM-CRC was also associated with significantly shorter disease-free survival. Proteomics corroborated matrix activation, proangiogenic signaling, immune dysregulation, and oxidative/lipid metabolic reprogramming in diabetic CRC. Single-cell analysis revealed a diabetes-specific metabolic\u2013proliferative cancer cell subtype driven by SREBF1, which exhibited concurrent activation of glycolysis, oxidative phosphorylation, and lipid metabolism. The stroma was dominated by BHLHE41-regulated MMP1\u207a fibroblasts with profibrotic and inflammatory outputs, and the expansion of ESM1+ tip endothelial cells was characterized by mTORC1 activation and weakened junctional integrity. The immune composition shifted toward suppression, with enrichment of IFIT2\u207a neutrophils, CXCL5\u207a M2-like macrophages, LAG3\u207a exhausted CD8\u207a T cells, and TNFRSF4\u207a Tregs. Ligand\u2013receptor mapping revealed a diabetes-selective signaling architecture centered on TGF-\u03b2 and MPZL1 that strengthens fibroblast\u2012endothelial\u2013immune crosstalk and converges on malignant cells, coupling structural remodeling to metabolic adaptation. Overall, T2DM imprints a fibrotic, high-flux, and immune-restricted CRC ecosystem and reveals that a BHLHE41-regulated TGF-\u03b2 and MPZL1 signaling network is a plausible therapeutic entry point that warrants prospective validation.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-24T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.09
+ },
+ "https://www.nature.com/articles/s41598-026-85379-x": {
+  "guid": "https://www.nature.com/articles/s41598-026-85379-x",
+  "title": "PolypGuard: a confidence-guided selective refinement framework for robust colorectal polyp classification",
+  "link": "https://www.nature.com/articles/s41598-026-85379-x",
+  "abstract": "Colorectal cancer is a leading cause of cancer-related mortality worldwide, making early detection of colorectal polyps crucial for improving patient outcomes. Despite advances in deep learning, reliable binary polyp classification remains challenging due to flat, diminutive, and low-contrast lesions that closely resemble surrounding mucosal tissue. Existing methods rely on a single global analysis, reducing confidence and missing ambiguous cases. This paper proposes PolypGuard, an adaptive two-stage deep learning framework that combines efficient global screening with targeted local refinement. The first stage employs a Swin Transformer for whole-image classification while generating activation and uncertainty maps. A combined entropy-uncertainty score estimates prediction confidence, forwarding only uncertain samples for further analysis. In the second stage, confidence-guided region selection identifies the most informative regions for detailed refinement using ZoomNeXt, enabling improved capture of subtle textural patterns, fine boundaries, and small morphological variations overlooked during global analysis. Predictions from both stages are then adaptively fused to produce the final classification. By invoking computationally intensive refinement only when necessary, PolypGuard balances diagnostic accuracy with computational efficiency. Experiments on the Hyper-Kvasir dataset demonstrate superior precision, F1-score, and overall classification performance compared with recent state-of-the-art methods while maintaining efficient inference suitable for practical computer-aided colorectal cancer screening.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-24T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.6
  }
 }
