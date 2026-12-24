@@ -879,26 +879,6 @@
   "type": "",
   "score": 0.61
  },
- "https://www.nature.com/articles/s43018-026-01242-y": {
-  "guid": "https://www.nature.com/articles/s43018-026-01242-y",
-  "title": "Unraveling the lexicon of complex mutational phenomena in human cancers",
-  "link": "https://www.nature.com/articles/s43018-026-01242-y",
-  "abstract": "Nature Cancer, Published online: 25 September 2026; doi:10.1038/s43018-026-01242-y Alexandrov and colleagues summarize the current understanding of complex mutational phenomena in human cancers and their associations with therapy and clinical outcomes.",
-  "source": "Nature Cancer",
-  "date": "2026-09-25T00:00:00+00:00",
-  "type": "",
-  "score": 1.08
- },
- "https://www.nature.com/articles/s43018-026-01238-8": {
-  "guid": "https://www.nature.com/articles/s43018-026-01238-8",
-  "title": "Stroke drives glioma progression through the emergence of tumor-associated astrocytes with reduced Ca 2+ activity",
-  "link": "https://www.nature.com/articles/s43018-026-01238-8",
-  "abstract": "Nature Cancer, Published online: 25 September 2026; doi:10.1038/s43018-026-01238-8 Lee and colleagues report that ischemic stroke induces the generation of an astrocytic population that, through reduced calcium signaling, favors the recruitment of tumor-associated macrophages, thereby promoting glioma invasion in preclinical models.",
-  "source": "Nature Cancer",
-  "date": "2026-09-25T00:00:00+00:00",
-  "type": "",
-  "score": 1.3
- },
  "https://www.nature.com/articles/s41568-026-00984-2": {
   "guid": "https://www.nature.com/articles/s41568-026-00984-2",
   "title": "Boosting CAR T cell efficacy in cancer with metabolic insights from design to diet",
@@ -19668,26 +19648,6 @@
   "date": "2026-11-02T00:00:00+00:00",
   "type": "Article",
   "score": 0.82
- },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)01065-2?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01065-2?rss=yes",
-  "title": "Single-cell visual proteomics of a minimal bacterium reveals structural coordination of gene expression machineries",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01065-2?rss=yes",
-  "abstract": "Cryo-electron tomography (cryo-ET) resolves and quantifies an almost complete view of bacterial translation, revealing how gene expression machineries coordinate across the processes of transcription, translation, and membrane engagement directly within a minimal bacterium.",
-  "source": "Cell",
-  "date": "2026-09-25T00:00:00+00:00",
-  "type": "Article",
-  "score": 0.43
- },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)01066-4?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01066-4?rss=yes",
-  "title": "In-cell discovery and characterization of a non-canonical bacterial protein translocation-folding complex",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01066-4?rss=yes",
-  "abstract": "In-cell cryo-electron tomography (cryo-ET) combined with proteomics, integrative structural modeling, and bioinformatics enables discovery and functional annotation of uncharacterized proteins. In the minimal bacterium Mycoplasma pneumoniae, this reveals a complex that links Sec-based protein translocation and extracellular folding, capable of supporting both co- and post-translational pathways.",
-  "source": "Cell",
-  "date": "2026-09-25T00:00:00+00:00",
-  "type": "Article",
-  "score": 0.54
  },
  "https://www.cell.com/cell/fulltext/S0092-8674(26)01263-8?rss=yes": {
   "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01263-8?rss=yes",
