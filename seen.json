@@ -2749,16 +2749,6 @@
   "type": "Preview",
   "score": 2.45
  },
- "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00426-5?rss=yes": {
-  "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00426-5?rss=yes",
-  "title": "The wu wei of brain metastases: When the gift of a pause is also a vulnerability",
-  "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00426-5?rss=yes",
-  "abstract": "In this issue of Cancer Cell, Garc\u00eda-G\u00f3mez et al. show that brain-seeding cancer cells exploit an MXD4-dependent proliferative pause that enables survival under stress before metastatic outgrowth. By restraining MYC and activating protective stress responses, this pause becomes an Achilles\u2019 heel, potentially targetable to eradicate micrometastases before clinical relapse.",
-  "source": "Cancer Cell",
-  "date": "2026-09-28T00:00:00+00:00",
-  "type": "Preview",
-  "score": 1.75
- },
  "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00396-X?rss=yes": {
   "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00396-X?rss=yes",
   "title": "Beyond BMI: The diet-microbiome context of the obesity paradox",
@@ -2778,16 +2768,6 @@
   "date": "2026-10-12T00:00:00+00:00",
   "type": "Review",
   "score": 0.82
- },
- "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00399-5?rss=yes": {
-  "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00399-5?rss=yes",
-  "title": "A transient MXD4-dependent proliferative pause enables survival of brain micrometastases",
-  "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00399-5?rss=yes",
-  "abstract": "Garc\u00eda-G\u00f3mez et al. identify a transient state, termed the proliferative pause, that enables the survival of micrometastases during vascular co-option by buffering organ-imposed stress. Targeting vulnerabilities associated with this state suppresses metastatic progression and relapse, revealing opportunities for preventive intervention.",
-  "source": "Cancer Cell",
-  "date": "2026-09-28T00:00:00+00:00",
-  "type": "Article",
-  "score": 1.97
  },
  "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00425-3?rss=yes": {
   "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00425-3?rss=yes",
@@ -9228,16 +9208,6 @@
   "date": "2026-10-29T00:00:00+00:00",
   "type": "Perspective",
   "score": 0.1
- },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)01073-1?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01073-1?rss=yes",
-  "title": "Opposing functions of gut immunomodulatory metabolites on CAR-T therapy",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01073-1?rss=yes",
-  "abstract": "Gut microbial taxonomy alone is a poor predictor of CAR-T cell therapy outcome. Instead, specific gut immunomodulatory metabolites exert opposing effects on CAR-T cell function and tumor control, identifying microbial metabolism as a potential target to predict and improve CAR-T cell outcomes.",
-  "source": "Cell",
-  "date": "2026-09-28T00:00:00+00:00",
-  "type": "Article",
-  "score": 1.0
  },
  "https://www.cell.com/cell/fulltext/S0092-8674(26)01203-1?rss=yes": {
   "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01203-1?rss=yes",
@@ -25639,16 +25609,6 @@
   "type": "Resource",
   "score": 1.09
  },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)01074-3?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01074-3?rss=yes",
-  "title": "Non-invasive control of gene editing in vivo by photoswitchable Cas12f and focused ultrasound",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01074-3?rss=yes",
-  "abstract": "Remote activation of a single-AAV-deliverable photoswitchable Cas12f system enables precise spatial and temporal control of genome editing in deep tissues without surgery or implanted devices.",
-  "source": "Cell",
-  "date": "2026-09-28T00:00:00+00:00",
-  "type": "Resource",
-  "score": 1.18
- },
  "https://www.nature.com/articles/s43018-026-01318-9": {
   "guid": "https://www.nature.com/articles/s43018-026-01318-9",
   "title": "A foundation model integrates spatial proteomics datasets",
@@ -30829,16 +30789,6 @@
   "type": "Article",
   "score": 0.54
  },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)01124-4?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01124-4?rss=yes",
-  "title": "Cargo crosslinking nucleates AP-1 lattice formation",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01124-4?rss=yes",
-  "abstract": "Cargo has traditionally been viewed as a passive substrate of coat-mediated transport. Cryo-EM reveals that cargo containing tandem sorting motifs directly promotes higher-order adaptor assembly by bridging AP-1 complexes, enabling efficient trafficking and neuronal development in zebrafish.",
-  "source": "Cell",
-  "date": "2026-09-28T00:00:00+00:00",
-  "type": "Article",
-  "score": 0.47
- },
  "https://www.cell.com/cell/fulltext/S0092-8674(26)01337-1?rss=yes": {
   "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01337-1?rss=yes",
   "title": "CD19 CAR T cell therapy alters disease-associated immune signatures in multiple sclerosis",
@@ -31088,5 +31038,25 @@
   "date": "2026-12-23T00:00:00+00:00",
   "type": "",
   "score": 0.92
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.17.772930v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.17.772930v1?rss=1",
+  "title": "Fusion genes are common, ctDNA-detectable drivers of resistance, and n-of-1 amplification-related CRISPR dependencies in breast cancer",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.17.772930v1?rss=1",
+  "abstract": "Breast cancer is typically viewed as a disease driven by point mutations and copy-number alterations, with gene fusions considered rare. To more comprehensively investigate fusions in metastatic breast cancer (MBC), we integrated whole-transcriptome RNA sequencing of 466 frozen metastatic biopsies, fusion-sensitive circulating tumor DNA profiling of 973 samples from 454 patients with hormone receptor-positive/HER2-negative MBC, and genome-scale CRISPR screens to infer functional relevance. High-confidence, cancer-specific fusion RNAs were common, detected in 89% of patients (65% with an in-frame coding fusion). Most fusion pairs were private but converged on recurrent partner genes and functional architectures, including loss-of-function rearrangements involving tumor suppressors, truncal fusions shared across metastatic sites that may represent unusually stable therapeutic targets, and potentially targetable fusions. ESR1 rearrangements, most predicted to truncate the ligand-binding domain, were the most recurrent plasma-detected rearrangement (9.9% cumulatively)--likely missed because of historically insensitive assays and their late emergence. Partners of outlier-expressed, n-of-1 fusions were enriched for gene-level CRISPR dependencies in breast cancer cell lines (1.8-fold over expression- and copy-number-matched genes), but these dependencies concentrated at amplified loci, whereas guides that cut kinase fusions of genes rearranged in patients were dependencies in other lineages. These findings indicate that fusion RNAs and related rearrangements are common, biologically structured features of breast cancer--supporting systematic fusion-aware profiling and further mechanistic studies to uncover private therapeutic targets and resistance mechanisms.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-26T00:00:00+00:00",
+  "type": "",
+  "score": 1.29
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.17.774897v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.17.774897v1?rss=1",
+  "title": "Characterization of the Tumor Immune Microenvironment in the Subcutaneous MOC2 Model of Head and Neck Squamous Cell Carcinoma",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.17.774897v1?rss=1",
+  "abstract": "Background The subcutaneous MOC2 model is widely used in preclinical head and neck squamous cell carcinoma, but its growth kinetics, humane endpoints, and immune microenvironment have not been characterized concurrently in the same animals. We integrated these parameters to establish a baseline for designing and interpreting future treatment studies. Methods MOC2 cells (5 x 105) were implanted subcutaneously in the flanks of 23 female C57BL/6 mice across three independent cohorts. Tumor volumes were measured at least twice weekly, and humane endpoint causes were recorded. Tumor-volume functions were evaluated using mixed-effects models, with model fit and estimation performance assessed using Akaike Information Criterion and cross-validation. Tumor-infiltrating immune cells were profiled by flow cytometry in 16 mice and compared between slow- and fast-growing tumors, defined by the cohort median growth rate, with correction across 31 immune parameters. Results All 23 mice developed tumors, with 78.3% having measurable tumors by days 10-14. An exponential model best described growth, with a doubling time of 5.1 days (95% CI, 4.3-6.2) and estimated times to 500, 1,000, and 2,000 mm3 of 22.8, 27.9, and 33.0 days; growth rates differed significantly between cohorts (p < 0.001). Ulceration accounted for 11 of 15 humane endpoints across an 11-fold range of tumor volumes (129.9-1,414.8 mm3), whereas three mice reached the 2,000 mm3 limit. Among tumor-infiltrating leukocytes, T-cell frequencies ranged from 1.59% to 80.4% of CD45.2+ cells. Nine of 31 immune parameters differed between slow- and fast-growing tumors after correction; the CD8+ effector score discriminated the groups with an AUC of 0.98. Conclusions MOC2 flank tumors engraft reliably and grow exponentially, but growth varies between experiments, and ulceration, rather than tumor volume, limits most studies. Lower T-cell effector-marker expression was associated with faster growth. These data provide a baseline for planning treatment studies, including enrollment criteria, study duration, and expected attrition.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-26T00:00:00+00:00",
+  "type": "",
+  "score": 1.31
  }
 }
