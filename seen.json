@@ -869,16 +869,6 @@
   "type": "",
   "score": 1.14
  },
- "https://www.nature.com/articles/s43018-026-01239-7": {
-  "guid": "https://www.nature.com/articles/s43018-026-01239-7",
-  "title": "From task-specific tools to a universal foundation model for cytology",
-  "link": "https://www.nature.com/articles/s43018-026-01239-7",
-  "abstract": "Nature Cancer, Published online: 29 September 2026; doi:10.1038/s43018-026-01239-7 Cytology is required for cancer screening and cancer diagnosis, yet most artificial intelligence systems assist cytology at individual tasks and specific specimen types. We developed CROWN, a universal foundation model for cytology that has the potential to support a broad spectrum of diagnostic applications across organs, diseases and clinical settings.",
-  "source": "Nature Cancer",
-  "date": "2026-09-29T00:00:00+00:00",
-  "type": "",
-  "score": 0.61
- },
  "https://www.nature.com/articles/s41568-026-00984-2": {
   "guid": "https://www.nature.com/articles/s41568-026-00984-2",
   "title": "Boosting CAR T cell efficacy in cancer with metabolic insights from design to diet",
@@ -25549,16 +25539,6 @@
   "type": "Article",
   "score": 0.92
  },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)01081-0?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01081-0?rss=yes",
-  "title": "Spatial evolution of a cachexia-promoting microenvironment in pancreatic cancer",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01081-0?rss=yes",
-  "abstract": "Pancreatic cancer cachexia is accompanied by progressive assembly of a spatially organized tumor-macrophage-fibroblast niche. Reciprocal signaling among the cellular populations in the niche is associated with muscle wasting and cachexia progression.",
-  "source": "Cell",
-  "date": "2026-09-29T00:00:00+00:00",
-  "type": "Article",
-  "score": 1.14
- },
  "https://www.cell.com/cell/fulltext/S0092-8674(26)01064-0?rss=yes": {
   "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01064-0?rss=yes",
   "title": "Rare k-mers reveal centromere haplogroups underlying human diversity and cancer translocations",
@@ -30748,26 +30728,6 @@
   "date": "2026-10-19T00:00:00+00:00",
   "type": "Article",
   "score": 0.49
- },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)01115-3?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01115-3?rss=yes",
-  "title": "Gut microbiota primes stroke severity via the AHR in intestinal dendritic cells",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01115-3?rss=yes",
-  "abstract": "Indole-producing Escherichia coli worsens ischemic stroke through the activation of aryl hydrocarbon receptor signaling in dendritic cells. Limiting AHR signaling in DCs promotes gut-derived DC migration to the meninges, expands meningeal regulatory T cells, and reduces neuroinflammation. This microbiota-AHR axis offers a promising therapeutic target.",
-  "source": "Cell",
-  "date": "2026-09-29T00:00:00+00:00",
-  "type": "Article",
-  "score": 0.32
- },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)01078-0?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01078-0?rss=yes",
-  "title": "Microbiome signatures linked to cancer and treatment adverse events in a real-world cohort",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01078-0?rss=yes",
-  "abstract": "In a large, real-world mixed-cancer cohort, analyses accounting for comorbidities and additional confounders indicate that most microbiome alterations are shared across cancers rather than specific to individual cancers. Distinct associations are limited to a subset of cancers and, in separate analyses, to age of onset and specific treatment-related adverse events.",
-  "source": "Cell",
-  "date": "2026-09-29T00:00:00+00:00",
-  "type": "Article",
-  "score": 0.86
  },
  "https://www.cell.com/cell/fulltext/S0092-8674(26)01185-2?rss=yes": {
   "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01185-2?rss=yes",
