@@ -31088,5 +31088,45 @@
   "date": "2026-12-28T00:00:00+00:00",
   "type": "",
   "score": 0.75
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.23.776359v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.23.776359v1?rss=1",
+  "title": "Isoform-specific dysregulation of gelsolin in acute myeloid leukaemia and its association with antigen-presentation and inflammatory transcriptional programmes",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.23.776359v1?rss=1",
+  "abstract": "Background: Gelsolin (GSN) is a calcium-dependent actin-severing protein expressed as a cytoplasmic (cGSN) and a secreted plasma (pGSN) isoform from a single gene. Its expression pattern and associated molecular programmes in acute myeloid leukaemia (AML) remain poorly characterised, and cytoplasmic gelsolin has not been studied in AML patients. Methods: cGSN and pGSN mRNA were quantified by isoform-specific RT-qPCR in bone marrow from 87 children with newly diagnosed AML and 30 control bone-marrow samples and related to risk group, baseline haematological parameters and overall survival. In the paediatric TARGET-AML bone-marrow RNA-seq cohort, patients in the highest and lowest quartiles of GSN expression were compared by limma-voom, followed by gene-set enrichment analysis, Spearman correlation, and survival and relapse analysis. Selected GSN-associated genes were examined by RT-qPCR in patient bone marrow. Results: cGSN mRNA was about threefold higher and pGSN mRNA about 40-fold lower in AML than in control bone marrow. Neither isoform differed across risk groups, correlated with blast percentage, haemoglobin, platelet or leucocyte counts, or was associated with overall survival. In TARGET-AML, GSN expression was higher in AML than in healthy bone marrow and was highest in t(8;21) and inv(16) AML. Between GSN-high and GSN-low AML, 421 genes were differentially expressed (304 up, 117 down; |log2FC| > 1.5, FDR < 0.05), including LOXL3, PLD4 and IGFBP7. GSN-high AML was enriched for phagocytosis, lysosomal and neutrophil-granule programmes and, less strongly, MHC class II antigen presentation. GSN correlated positively with LOXL3, IGFBP7, GNPDA1, PLD4 and HSPB1, only weakly with NR4A3 and not with NR4A1 or SGK1. In patient bone marrow, all eight genes correlated positively with cGSN. GSN expression was not associated with overall survival or relapse. Conclusion: AML shows a reciprocal, isoform-specific dysregulation of gelsolin, with cytoplasmic gelsolin up-regulated and plasma gelsolin suppressed. High GSN expression marks a mature myeloid, phagocytic transcriptional state rather than a prognostic subgroup.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-29T00:00:00+00:00",
+  "type": "",
+  "score": 0.8
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.23.775276v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.23.775276v1?rss=1",
+  "title": "N-Acetyl-Cysteine supplementation improves intestinal health but fails to ameliorate skeletal muscle wasting in a murine model of PDAC",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.23.775276v1?rss=1",
+  "abstract": "Skeletal muscle wasting (SMW) is a debilitating co-morbidity associated with pancreatic ductal adenocarcinoma (PDAC). Currently, the etiology of SMW is unknown but is characterized as a metabolic syndrome that is frequently compounded by intestinal damage and malabsorption in patients with PDAC. Here, we show that a validated non-metastatic murine KCKO model of PDAC-associated SMW experiences significant perturbations to intestinal health, with reductions in colon length and increases in fecal moisture content. We find that levels of glutathione (GSH), an antioxidant shown to support whole-body metabolism, were significantly decreased in the intestines of tumor-bearing animals compared to controls. Transcriptional profiling of intestinal tissue revealed a reduction in genes associated with GSH production. Supplementation of PDAC animals with N-Acetyl-Cysteine (NAC), which has been shown to enhance GSH synthesis, resulted in improved intestinal health, including improved morphology, and rescue of colon length and fecal moisture content. Despite improved intestinal health, mice receiving NAC did not exhibit attenuation of SMW outcomes or improved overall survival. These data indicate that while PDAC tumors promote intestinal distress, it is not associated with the development of PDAC-associated SMW. Nonetheless, the addition of antioxidant therapy to standard of care treatment may alleviate intestinal dysfunction and potentially improve quality of life.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-29T00:00:00+00:00",
+  "type": "",
+  "score": 1.11
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.23.776406v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.23.776406v1?rss=1",
+  "title": "Profilin1 depletion promotes epithelial-to-mesenchymal-like morphological transition and invasive progression of ductal carcinoma in situ",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.23.776406v1?rss=1",
+  "abstract": "Ductal Carcinoma in situ (DCIS) is an early-stage non-invasive sub-type of breast neoplasm which can progress to invasive ductal carcinoma (IDC). Transforming growth factor beta (TGFb) signaling-driven epithelial-to-mesenchymal transition (EMT) is a key driver of DCIS-to-IDC progression in human breast cancer. The present study investigates the role of actin-binding protein profilin1 (Pfn1) in DCIS progression. First, by quantitative multiplexed immunohistochemistry of tissue samples representing different stages of disease progression in human breast cancer, we demonstrate that Pfn1 expression is reduced as early as the DCIS stage of breast cancer. Our findings from spatial analyses of Pfn1 expression of the IDC tumor microenvironment suggest that tumor cells with a lower range of Pfn1 expression are better primed for stromal infiltration as individual cells. In vitro and in vivo studies reveal that triggering Pfn1 depletion promotes an EMT-like morphological transition in DCIS cells. Transcriptomic profiling studies further suggest that loss of Pfn1 promotes a TGFb-dependent EMT-inducing genetic program in DCIS cells via stimulating P38MAPK activation. Collectively, these findings suggest that Pfn1 downregulation could be an important molecular event for EMT-driven invasive progression of DCIS.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-29T00:00:00+00:00",
+  "type": "",
+  "score": 0.86
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.28.777066v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.28.777066v1?rss=1",
+  "title": "Expression variation analysis of STAT3 signalling pathway in blood plasma of triple-negative breast cancer patients",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.28.777066v1?rss=1",
+  "abstract": "Background. Triple-negative breast cancer (TNBC) is the most aggressive subtype of breast cancer with the lowest 5-year survival rate. Standard treatment often involves chemotherapy, however, up to 50% TNBC patients develop resistance. Examination of liquid biopsy samples collected during cancer treatment can help to non-invasively understand and monitor the effectiveness of treatment. Methods. In total 94 patients with confirmed stage II-III disease were admitted and treated in the National Cancer Institute between 2019 and 2022. Six potential gene expression biomarkers were analysed using reverse transcription quantitative PCR (RT-qPCR) in paired blood plasma samples collected before and after neoadjuvant chemotherapy. Results. Expression of R-RAS-2, BCL-2, NFIB and STAT3 was significantly lower after neoadjuvant chemotherapy (Benjamini-Hochberg-adjusted P, BH P [\u2264] 0.002), with R-RAS-2 decreasing 2,06 times while ALDH1A1 and UPF3A did not change significantly. Conclusions. Neoadjuvant chemotherapy in TNBC was accompanied by a consistent decrease in circulating R-RAS-2, BCL-2, NFIB and STAT3 expression, suggesting that plasma gene expression reflects treatment-related changes. However, the predictive value of these genes for treatment outcome was not confirmed, and larger prospective studies with independent validation are needed",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-29T00:00:00+00:00",
+  "type": "",
+  "score": 0.87
  }
 }
