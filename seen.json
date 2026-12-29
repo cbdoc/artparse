@@ -2739,16 +2739,6 @@
   "type": "Preview",
   "score": 2.45
  },
- "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00396-X?rss=yes": {
-  "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00396-X?rss=yes",
-  "title": "Beyond BMI: The diet-microbiome context of the obesity paradox",
-  "link": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00396-X?rss=yes",
-  "abstract": "In Nature, Desharnais et al. show that in diverse mouse models, anti-PD-1 sensitivity is more closely linked to diet-microbiome-metabolite ecosystem than to obesity-associated metabolic dysfunction. Their findings reinforce body mass index (BMI) as an incomplete proxy for host biology and suggest strategies to improve anti-PD-1 efficacy without inducing obesity.",
-  "source": "Cancer Cell",
-  "date": "2026-09-30T00:00:00+00:00",
-  "type": "Spotlight",
-  "score": 1.27
- },
  "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00424-1?rss=yes": {
   "guid": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00424-1?rss=yes",
   "title": "Toward the next generation of CAR T cell therapies for cancer",
@@ -9238,16 +9228,6 @@
   "date": "2026-10-14T00:00:00+00:00",
   "type": "Correction",
   "score": 0.08
- },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)01188-8?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01188-8?rss=yes",
-  "title": "Global, site-resolved analysis of ubiquitylation occupancy and turnover rate reveals systems properties",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01188-8?rss=yes",
-  "abstract": "(Cell 187, 2875\u20132892.e1\u2013e10; May 23, 2024)",
-  "source": "Cell",
-  "date": "2026-09-30T00:00:00+00:00",
-  "type": "Correction",
-  "score": 0.62
  },
  "https://www.nature.com/articles/s41409-026-03077-8": {
   "guid": "https://www.nature.com/articles/s41409-026-03077-8",
@@ -30768,16 +30748,6 @@
   "date": "2026-11-19T00:00:00+00:00",
   "type": "Article",
   "score": 0.58
- },
- "https://www.cell.com/cell/fulltext/S0092-8674(26)01080-9?rss=yes": {
-  "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01080-9?rss=yes",
-  "title": "Salicylic acid engages central metabolic regulators SnRK1 and TOR to govern immunity by differential phosphorylation of NPR1",
-  "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01080-9?rss=yes",
-  "abstract": "The immune signal SA triggers metabolic changes to activate SnRK1 while inhibiting TOR. These central metabolic kinases antagonistically phosphorylate the key immune regulator NPR1, thereby coupling cellular metabolic state to systemic acquired resistance.",
-  "source": "Cell",
-  "date": "2026-09-30T00:00:00+00:00",
-  "type": "Article",
-  "score": 0.16
  },
  "https://www.cell.com/cell/fulltext/S0092-8674(26)01324-3?rss=yes": {
   "guid": "https://www.cell.com/cell/fulltext/S0092-8674(26)01324-3?rss=yes",
