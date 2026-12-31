@@ -30418,5 +30418,25 @@
   "date": "2026-12-30T00:00:00+00:00",
   "type": "",
   "score": 1.71
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.19.774894v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.19.774894v1?rss=1",
+  "title": "Chronic necrotizing inflammation in pulmonary tuberculosis drives maladaptive epithelial regeneration to a premalignant basal-like state",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.19.774894v1?rss=1",
+  "abstract": "Progression of tuberculosis (TB) in the lungs despite active systemic immunity is a central but poorly understood factor in the extraordinary evolutionary success of Mycobacterium tuberculosis (Mtb), which spreads among humans via aerosol from damaged lungs. Using sst1-susceptible mice, which develop human-like necrotic pulmonary TB lesions, we previously showed that progression depends on lung parenchyma and like human TB may lead to lung cancer. Here, we defined lung epithelial state transitions across a spectrum of TB lesion severity using multiplex immunohistochemistry and spatial transcriptomics. Alveolar epithelial cells survived within PTB lesions and adopted a persistent transitional state resembling SPC+KRT8HI damage-associated progenitors. With lesion progression, these cells lost SPC, gained KRT19 and CLDN4, associated with repair and premalignancy, and manifested proliferative, inflammatory and hypoxia responses. Exuberant inflammation and necrosis in advanced PTB lesions induced squamous remodeling of the surrounding epithelium. Spatial transcriptomic analysis identified 10 epithelial subpopulations within lesions, and trajectory analysis suggested a stepwise path from AT2-derived transitional cells through proliferating basal-like cells to differentiated squamous cells forming KRT5+ P63+ pods. Pod formation was associated with NOTCH, HIF1, and WNT4 activation, whereas differentiated cells expressed Sprr2d/f, Cd274, Ido1, Arg1, and neutrophil chemokines, consistent with a dysplastic immunoregulatory epithelium. In humans, we detected KRT8+ and KRT19+ cells by immunostaining in resected TB lungs, and squamous gene modules from mouse lesions were enriched in bronchial premalignant lesions. These findings suggest that necrotizing TB inflammation activates lung regeneration and diverts it toward a premalignant trajectory, which may create a niche favoring Mtb and identifies aberrant epithelial regeneration as a potential therapeutic target.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-30T00:00:00+00:00",
+  "type": "",
+  "score": 1.18
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.18.775375v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.18.775375v1?rss=1",
+  "title": "Allele-Selective Targeting of OXA1L Exploits Collateral Allelic Imbalance in Cancer",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.18.775375v1?rss=1",
+  "abstract": "Copy-number alterations at chr14q11-13 occur in over 15% of human cancers, resulting in collateral loss of heterozygosity or allelic imbalance of the essential mitochondrial insertase OXA1L. Using a common OXA1L polymorphism encoding a C-terminal serine repeat expansion (4S to 5S), we demonstrate that allele-specific disruption exploits this imbalance to selectively kill cancer cells lacking the alternative allele while sparing diploid heterozygous cells. To translate this vulnerability, we identified allele-selective OXA1L (ASO) inhibitors that preferentially induce proteolysis of the 5S isoform, depleting select respiratory proteins and partially inhibiting oxidative phosphorylation. This residual respiration supports electron transport chain-coupled dihydroorotate dehydrogenase (DHODH) activity and enhanced de novo pyrimidine biosynthesis in 5S-expressing cells, a requirement for ASO-induced toxicity that results in disproportionate pyrimidine pool expansion, nuclear DNA damage and cell death. Conversely, increased reliance on pyrimidine salvage creates a reciprocal vulnerability to pyrimidine antimetabolites in both 4S-expressing cells and cells with acquired ASO resistance through amplification of the 4S allele. This extends to patient tumors, where 4S enrichment is associated with improved survival following pyrimidine antimetabolite treatment relative to other therapeutic classes. Together, these findings establish OXA1L as a pharmacologically actionable collateral vulnerability and suggest a precision therapeutic strategy for cancers harboring chr14q alterations.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2026-12-30T00:00:00+00:00",
+  "type": "",
+  "score": 2.29
  }
 }
