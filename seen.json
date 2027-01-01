@@ -30548,5 +30548,65 @@
   "date": "2026-12-31T00:00:00+00:00",
   "type": "",
   "score": 1.16
+ },
+ "https://www.nature.com/articles/s41392-026-03131-3": {
+  "guid": "https://www.nature.com/articles/s41392-026-03131-3",
+  "title": "Circulating tumor cells: evolving landscape of biomarkers and targets in precision oncology",
+  "link": "https://www.nature.com/articles/s41392-026-03131-3",
+  "abstract": "Circulating tumor cells (CTCs) are rare cancer cells released from primary and metastatic lesions into the bloodstream, and their abundance is associated with adverse clinical outcomes. CTCs constitute a heterogeneous and dynamic population, only a minority of which possess the biological fitness required to complete the metastatic cascade and establish distant lesions. Their metastatic competence is sustained by interconnected signaling networks regulating epithelial-mesenchymal plasticity, stemness, metabolic reprogramming, resistance to anoikis, oxidative stress, and ferroptosis. CTCs also interact with platelets, neutrophils, macrophages, lymphocytes, erythrocytes, and circulating stromal cells, forming protective niches that promote immune evasion, survival in the circulation, vascular arrest, extravasation, and organ-specific colonization. As intact and potentially viable liquid biopsy components, CTCs offer unique opportunities for molecular and functional characterization through multi-omic profiling. These features support their application in prognosis, treatment monitoring, minimal residual disease assessment, resistance profiling, and therapeutic stratification. Their viability also enables the establishment of short-term cultures, stable cell lines, organoids, and xenografts for mechanistic studies and drug-sensitivity testing. Nevertheless, clinical translation remains constrained by their rarity, phenotypic heterogeneity, limited standardization, and low efficiency and long generation time of CTC-derived models. In the future, integrating CTC enumeration, molecular profiling, and functional modeling with circulating tumor DNA analysis could unlock the full potential of liquid biopsy by combining cellular and functional insights with a broader representation of the tumor genomic landscape. This complementary approach may provide a more comprehensive view of tumor heterogeneity and evolution, identify emerging resistance, and expose actionable vulnerabilities for precision oncology.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-31T00:00:00+00:00",
+  "type": "Review Article",
+  "score": 1.31
+ },
+ "https://www.nature.com/articles/s44560-026-00010-z": {
+  "guid": "https://www.nature.com/articles/s44560-026-00010-z",
+  "title": "A multiplexed genome engineering and single-cell framework reveals KrasG12D evolutionary traits in ovarian cancer",
+  "link": "https://www.nature.com/articles/s44560-026-00010-z",
+  "abstract": "KRAS codon 12 mutations are common in human cancers, with G12D predominating in ovarian carcinomas, yet the basis of this selective advantage remains unclear. Here, we developed a multiplexed EPI-Multi-gRNAs-SpCas9-MMLV system to introduce diverse Kras codon 12 edits with Trp53 and Pten deletion in syngeneic ID8 cells, enabling pooled in vivo allele competition. Serial transplantation and competitive assays showed progressive G12D enrichment and clonal dominance over G12A, G12V, and G12R. By combining full-length single-cell RNA sequencing (scRNA-seq) with targeted amplification of the Kras codon 12 region, we generated mutation-resolved single-cell profiles and projected them onto high-throughput 3\u2019 scRNA-seq tumor atlas. This analysis identified a stemness-enriched, hyper-replicative subpopulation with elevated uracil DNA glycosylase expression, termed the KRAS-Primed Evolutionary State (KPES). KPES was conserved across experimental models of KRAS-driven tumor evolution. Histone deacetylase inhibition suppressed KPES programs and reduced tumor burden in vivo, suggesting a potential druggable vulnerability in preclinical models.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-30T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.94
+ },
+ "https://www.nature.com/articles/s41594-026-01966-6": {
+  "guid": "https://www.nature.com/articles/s41594-026-01966-6",
+  "title": "Saturation genome editing of BRCA1 helps identify friend or foe",
+  "link": "https://www.nature.com/articles/s41594-026-01966-6",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-29T00:00:00+00:00",
+  "type": "Research Highlight",
+  "score": 1.53
+ },
+ "https://www.nature.com/articles/s41392-026-03151-z": {
+  "guid": "https://www.nature.com/articles/s41392-026-03151-z",
+  "title": "Beyond tumor specificity: local T-cell activation as a driver of antitumor immunity",
+  "link": "https://www.nature.com/articles/s41392-026-03151-z",
+  "abstract": "",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-28T00:00:00+00:00",
+  "type": "Research Highlight",
+  "score": 1.27
+ },
+ "https://www.nature.com/articles/s41467-026-80706-2": {
+  "guid": "https://www.nature.com/articles/s41467-026-80706-2",
+  "title": "Effect of organised prostate cancer testing in men on diagnostic waiting times, testing frequency, and tests performance: A mixed-methods study",
+  "link": "https://www.nature.com/articles/s41467-026-80706-2",
+  "abstract": "Opportunistic prostate cancer testing is often unstructured and inequitable. This explanatory sequential mixed-methods study evaluates the impact of the Organised Prostate Cancer Testing (OPT) programme in men on diagnostic efficiency and health system performance in Sweden. Analysing population-based data from 22,936 men, we find that OPT is associated with 55% reduction in time from elevated prostate-specific antigen to magnetic resonance imaging (MRI) (adjusted time ratio [aTR] 0.45;0.40\u20130.50) and 63% reduction in time from suspicious MRI to biopsy (aTR 0.37;0.28\u20130.50). Furthermore, MRI compliance increases to 95% compared with 36% in the unorganised setting. Qualitative findings from 68 participants and healthcare providers corroborate these efficiency gains, showing that reduced waiting times provide psychosocial reassurance. However, parallel opportunistic testing frequency and unmet need for personalised supportive care persist. Here, we show that while organised programmes substantially improve diagnostic efficiency and structural equity, addressing behavioural barriers and individual informational needs remains essential for successful large-scale implementation of cancer screening programmes. There is a need for further evidence on the effectiveness of Organised Prostate Cancer (PCa) Testing programme in improving health system performance and its advantage over Opportunist prostate cancer testing. Here the authors show that organised and structurally coherent PCa testing can accelerate diagnosis, improve adherence to diagnostic investigations and provide psychological benefits by reducing waiting times compared to opportunistic testing.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-28T00:00:00+00:00",
+  "type": "Article",
+  "score": 0.57
+ },
+ "https://www.nature.com/articles/s41392-026-02900-4": {
+  "guid": "https://www.nature.com/articles/s41392-026-02900-4",
+  "title": "Co-culturing lung cancer organoids and lymphocytes derived from malignant serous effusion potentially implements personalized immunotherapy",
+  "link": "https://www.nature.com/articles/s41392-026-02900-4",
+  "abstract": "Identifying patients with lung cancer who will respond to immunotherapy remains a significant challenge. Organoid-lymphocyte co-culture represents a potentially valuable tool for improving patient selection. Between October 31, 2021, and May 31, 2024, a total of 339 specimens were collected from 204 patients with advanced lung cancer for organoid culture, and a co-culture system of patient-derived lung cancer organoids (LCOs) and malignant serous effusion-derived lymphocytes was established. Olink proteomics, flow cytometry analysis and single-cell RNA sequencing indicated the presence of anti-tumor immune activity and supported the functional efficacy of the co-culture system. Chi-square analysis revealed a statistically significant association between the sample type and success of establishment (P\u2009=\u20090.015). In samples with matched clinical regimens, receiver operating characteristic analysis based on cell viability reduction identified a diagnostic threshold of &gt;31.93%, yielding an area under the curve of 0.765 (P\u2009=\u20090.009), with 66.67% sensitivity and 72.73% specificity. Our findings indicated that, using the co-culture system of LCOs and pleural fluid-derived lymphocytes, the concordance between drug sensitivity and clinical efficacy was 78.6% for immunotherapy and 70.0% for targeted therapy or chemotherapy. Notably, drug sensitivity testing in the established co-culture system demonstrated high concordance with observed clinical efficacy and may be implemented in personalized immunotherapy.",
+  "source": "Cancer : nature.com subject feeds",
+  "date": "2026-12-28T00:00:00+00:00",
+  "type": "Article",
+  "score": 1.85
  }
 }
