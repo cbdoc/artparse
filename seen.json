@@ -30608,5 +30608,25 @@
   "date": "2026-12-28T00:00:00+00:00",
   "type": "Article",
   "score": 1.85
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.21.775856v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.21.775856v1?rss=1",
+  "title": "The Lime Mouse: a new tool for whole body to single cell analysis of the TGF\u03b2/activin signaling landscape in homeostasis and disease",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.21.775856v1?rss=1",
+  "abstract": "TGF{beta}s regulate homeostasis, but their diverse, context-dependent effects complicate therapeutic targeting in disease. To interrogate TGF{beta} responses from whole animal to single cells, we generated the Lime reporter mouse, in which a strong SMAD3-binding element drives green fluorescent protein expression in response to TGF{beta}s and activins, but not bone morphogenetic proteins. Signaling cells were visualized in vivo and ex vivo, and cells with high reporter activity were readily isolated for molecular analyses, revealing enrichment for canonical TGF {beta} target genes. Whole-body epifluorescence imaging and immunohistochemistry of nearly 50 adult tissues identified prominent activity in vasculature, cartilage and secretory tissues, establishing a reference for disease studies. Single-cell RNA sequencing of the three major mammary epithelial subtypes revealed shared and lineage-specific TGF{beta}-regulated transcriptional programs in cells with high reporter activity. The Lime mouse thus provides a versatile platform for investigating context-dependent TGF{beta}/activin pathway activity at high resolution across cell types in homeostasis and disease.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2027-01-01T00:00:00+00:00",
+  "type": "",
+  "score": 1.03
+ },
+ "https://www.biorxiv.org/content/10.64898/2026.12.21.775120v1?rss=1": {
+  "guid": "https://www.biorxiv.org/content/10.64898/2026.12.21.775120v1?rss=1",
+  "title": "Extracellular vesicles bearing short macrophage colony-stimulating factor restrain tumor progression by skewing the immune microenvironment",
+  "link": "https://www.biorxiv.org/content/10.64898/2026.12.21.775120v1?rss=1",
+  "abstract": "Extracellular Vesicles (EVs) transfer molecular cargo to recipient cells to modulate their physiology. We previously showed that EVs from triple-negative breast cancer cells expose the macrophage colony-stimulating factor CSF1 and promote monocyte differentiation toward a pro-inflammatory macrophage phenotype associated with improved patient survival. Here, we aimed to exploit this observation by exploring the anti-tumor therapeutic potential of CSF1-bearing EVs. The CSF1 gene encodes two main isoforms short (S-CSF1) and long (L-CSF1) sharing the same CSF1-receptor-binding domain but differing in glycosylation and proteolytic processing. Using engineered HEK293 cells expressing each isoform separately, we showed that both associate with EVs but through distinct modalities: S-CSF1 is stably incorporated as a transmembrane molecule, whereas the cleaved L-CSF1 extracellular domain associates non-covalently with secreted EVs. In vitro, EVs containing either isoform induced monocyte differentiation into macrophages but with different patterns of cytokine secretion. In two syngeneic mouse tumor models, intratumoral injection of S-CSF1-EVs drastically reduced local tumor growth. It also reduced spontaneous metastasis to the lungs in the model where this occurred. Before any visible effect on tumor growth, combined flow cytometry, cytokine array and single-cell RNA sequencing showed that S-CSF1-EVs injection reshaped the tumor immune microenvironment in a specific manner: interferon responses in myeloid cells and stem-like T cells became more prominent than in L-CSF1-EV-treated tumors, and cytokines and gene-expression signatures predicted pro-inflammatory immune responses. Intratumoral S-CSF1-EV treatment also reduced the growth of more advanced tumors. Our findings therefore unravel a distinct immune reprogramming induced by S-CSF1-EVs that shapes the tumor immune microenvironment to promote therapeutic anti-tumor responses.",
+  "source": "bioRxiv Subject Collection: Cancer Biology",
+  "date": "2027-01-01T00:00:00+00:00",
+  "type": "",
+  "score": 1.33
  }
 }
